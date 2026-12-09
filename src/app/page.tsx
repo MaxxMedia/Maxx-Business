@@ -21,8 +21,8 @@ export default function HomePage() {
         id="block-6966266a4d053"
         fullHeight
         borderBottomWhite
-        aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
         videoSrc="/wp-content/uploads/2026/03/Website-1920x1080-All-Stock-LOOP-Creative-CL.mp4"
+        overlayOpacity={0.45}
         wideCol
         heading={{ level: 1, text: 'Creating Powerful Human Experiences' }}
         description="Rapiergroup brings people together and moves brands forward. We’re an award-winning agency delivering integrated events, experiences and exhibitions across the globe."

@@ -23,15 +23,15 @@ export default function HeroBanner({
   return (
     <section
       id={id}
-      className={`relative flex items-center overflow-hidden pt-[7.563rem] pb-8 text-white xl:pt-20 xl:pb-8 ${
-        fullHeight ? 'h-screen' : ''
+      className={`relative isolate flex w-full items-center overflow-hidden pt-[7.563rem] pb-12 text-white xl:pt-28 xl:pb-12 ${
+        fullHeight ? 'min-h-screen' : aspectRatioClass
       } ${borderBottomWhite ? 'border-b border-rapier-muted-border' : ''} ${
         alignFull ? 'mx-[calc(50%-50vw)] w-screen max-w-[100vw]' : ''
-      } ${aspectRatioClass}`}
+      }`}
       style={backgroundColor ? { backgroundColor } : undefined}
     >
       {(videoSrc || image) && (
-        <div className="hero-banner__background absolute left-0 top-0 -z-[1] h-full w-full">
+        <div className="hero-banner__background absolute inset-0 z-0 h-full w-full">
           {videoSrc && (
             <video autoPlay muted loop playsInline className="h-full w-full object-cover">
               <source src={videoSrc} type="video/mp4" />
