@@ -108,13 +108,11 @@ export default function SiteHeader() {
                 href="/"
               >
                 <img
-                  src="/wp-content/themes/rapier-theme/assets/img/logos/rapiergroup.svg"
-                  alt="Rapiergroup"
-                  width={200}
-                  height={35}
-                  className="h-auto max-w-full"
-                  fetchPriority="low"
-                  loading="lazy"
+                  src="/images/maxx-logo.png"
+                  alt="MAXX"
+                  width={2106}
+                  height={747}
+                  className="h-10 w-auto max-w-full object-contain"
                   decoding="async"
                 />
               </Link>

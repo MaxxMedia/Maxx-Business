@@ -88,7 +88,17 @@ export default function SiteFooter() {
 
               <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
                 <div className="mb-8 md:mb-0">
-                  <h3 className="mb-4 text-[clamp(1.125rem,2.5vw,1.8125rem)] font-semibold">Rapiergroup</h3>
+                  <Link href="/" className="mb-4 inline-block" aria-label="MAXX home">
+                    <img
+                      src="/images/maxx-logo.png"
+                      alt="MAXX"
+                      width={2106}
+                      height={747}
+                      className="h-10 w-auto max-w-full object-contain"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </Link>
                   <address className="mb-0 font-light not-italic leading-[1.8] opacity-80">
                     <p>
                       The Old Barn
