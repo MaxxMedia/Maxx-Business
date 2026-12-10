@@ -38,7 +38,7 @@ export default function NewsArticleTemplate({ post }: { post: NewsEntry }) {
       url: window.location.href,
       title: document.title,
       text: document.title,
-      via: 'rapiergroup',
+      via: 'Maxx Business Media ',
     };
     const query = Object.entries(paramsDef)
       .map(([k, paramName]) => (values[k] ? `${paramName}=${encodeURIComponent(values[k])}` : ''))
@@ -96,7 +96,7 @@ export default function NewsArticleTemplate({ post }: { post: NewsEntry }) {
               <div className="flex flex-wrap items-center gap-[0.65rem]" aria-label="Post social links">
                 <span>Share </span>
                 <a
-                  href={`mailto:?body=https://rapiergroup.com/news/${post.slug}/`}
+                  href={`mailto:?body=https://Maxx Business Media .com/news/${post.slug}/`}
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center transition-all duration-200 hover:-translate-y-0.5 hover:opacity-90"
                 >
@@ -230,7 +230,7 @@ export default function NewsArticleTemplate({ post }: { post: NewsEntry }) {
                       <div className="text-[0.92rem] leading-[1.6] text-rapier-whitish [&_a]:font-bold [&_a]:text-white [&_a]:underline [&_h4]:mb-3 [&_h4]:text-[1.05rem] [&_h4]:leading-[1.35] [&_h4]:text-white">
                         <h4>No spam, we promise! You will only receive essential emails.</h4>
                         <p>
-                          Rapiergroup uses the contact information you provide to us to contact you about
+                          Maxx Business Media  uses the contact information you provide to us to contact you about
                           our products and services. You may unsubscribe from these communications at any
                           time. For information on how to unsubscribe, as well as our privacy practices and
                           commitment to protecting your privacy, please review our{' '}

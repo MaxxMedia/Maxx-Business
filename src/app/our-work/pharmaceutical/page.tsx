@@ -97,7 +97,7 @@ export default function OurWorkPharmaceuticalPage() {
           {
             slug: 'alk-at-eaaci-2026',
             title: 'ALK at EAACI',
-            cardImage: '/wp-content/uploads/2026/06/ALK-EAACI-Rapiergroup-6-1024x676.jpg',
+            cardImage: '/wp-content/uploads/2026/06/ALK-EAACI-Maxx Business Media -6-1024x676.jpg',
             cardAlt: 'ALK Eaaci Rapier Group',
           },
           {
@@ -118,15 +118,15 @@ export default function OurWorkPharmaceuticalPage() {
         heading="Frequently Asked Questions"
         items={[
           {
-            question: 'What pharmaceutical conferences and events does Rapiergroup organise?',
+            question: 'What pharmaceutical conferences and events does Maxx Business Media  organise?',
             answer: (
               <>
-                <p>Rapiergroup organises pharmaceutical conferences, healthcare congresses, advisory boards, investigator meetings, product launches, medical education programmes, internal meetings and stakeholder engagement events for organisations operating across the life sciences sector.</p>
+                <p>Maxx Business Media  organises pharmaceutical conferences, healthcare congresses, advisory boards, investigator meetings, product launches, medical education programmes, internal meetings and stakeholder engagement events for organisations operating across the life sciences sector.</p>
               </>
             ),
           },
           {
-            question: 'Can Rapiergroup manage pharmaceutical events in compliance with industry regulations?',
+            question: 'Can Maxx Business Media  manage pharmaceutical events in compliance with industry regulations?',
             answer: (
               <>
                 <p>Yes. We understand the importance of governance, transparency and compliance within the pharmaceutical sector. Our teams work closely with clients to agree the requirements for each programme and incorporate them into event planning, delegate management, communications, supplier coordination and on-site delivery.</p>
@@ -142,7 +142,7 @@ export default function OurWorkPharmaceuticalPage() {
             ),
           },
           {
-            question: 'Can Rapiergroup deliver international pharmaceutical conferences?',
+            question: 'Can Maxx Business Media  deliver international pharmaceutical conferences?',
             answer: (
               <>
                 <p>Yes. We manage pharmaceutical and healthcare events across multiple countries, coordinating venues, registration, suppliers, production teams and delegate experiences to support clear, coordinated delivery.</p>
@@ -190,10 +190,10 @@ export default function OurWorkPharmaceuticalPage() {
             ),
           },
           {
-            question: 'Why choose Rapiergroup as a pharmaceutical conference organiser?',
+            question: 'Why choose Maxx Business Media  as a pharmaceutical conference organiser?',
             answer: (
               <>
-                <p>Rapiergroup combines conference expertise, audience engagement, event technology and robust project management to deliver high-quality pharmaceutical and healthcare events that support learning, collaboration and meaningful stakeholder engagement.</p>
+                <p>Maxx Business Media  combines conference expertise, audience engagement, event technology and robust project management to deliver high-quality pharmaceutical and healthcare events that support learning, collaboration and meaningful stakeholder engagement.</p>
               </>
             ),
           },
@@ -201,7 +201,7 @@ export default function OurWorkPharmaceuticalPage() {
             question: 'What should pharmaceutical companies look for in a conference organiser?',
             answer: (
               <>
-                <p>Pharmaceutical organisations should look for proven event expertise, strong governance, experience managing complex stakeholder groups, effective event technology, international delivery capability and a clear focus on measurable outcomes. Rapiergroup brings all of these capabilities together within a single integrated delivery team.</p>
+                <p>Pharmaceutical organisations should look for proven event expertise, strong governance, experience managing complex stakeholder groups, effective event technology, international delivery capability and a clear focus on measurable outcomes. Maxx Business Media  brings all of these capabilities together within a single integrated delivery team.</p>
               </>
             ),
           },
@@ -214,7 +214,7 @@ export default function OurWorkPharmaceuticalPage() {
             ),
           },
           {
-            question: 'How does Rapiergroup’s Human First approach support pharmaceutical and healthcare events?',
+            question: 'How does Maxx Business Media ’s Human First approach support pharmaceutical and healthcare events?',
             answer: (
               <>
                 <p>Our Human First approach puts the needs of delegates, healthcare professionals and wider stakeholder groups at the centre of every decision. We combine clear communication, thoughtful attendee journeys, accessible experiences and appropriate technology to help people engage with complex information while maintaining the governance and professionalism these events require.</p>

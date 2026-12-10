@@ -6,7 +6,7 @@ import FaqAccordionBlock from '@/components/blocks/FaqAccordionBlock';
 
 export const metadata: Metadata = {
   title: 'UK Based Automotive Events Agency',
-  description: 'Rapiergroup are the UK’s leading Automotive Event Agency, helping car manufacturers increase their value in Conferences and Exhibitions in London and the UK',
+  description: 'Maxx Business Media  are the UK’s leading Automotive Event Agency, helping car manufacturers increase their value in Conferences and Exhibitions in London and the UK',
 };
 
 export default function OurWorkAutomotivePage() {
@@ -99,7 +99,7 @@ export default function OurWorkAutomotivePage() {
           {
             slug: 'denza-flash-charging-showcase',
             title: 'DENZA Flash Charging Showcase',
-            cardImage: '/wp-content/uploads/2026/07/DENZA-Rapiergroup-Flash-Charging-4-1024x676.jpg',
+            cardImage: '/wp-content/uploads/2026/07/DENZA-Maxx Business Media -Flash-Charging-4-1024x676.jpg',
             cardAlt: 'DENZA cars and a FLASH charger outside',
           },
           {
@@ -156,7 +156,7 @@ export default function OurWorkAutomotivePage() {
         heading="Frequently Asked Questions"
         items={[
           {
-            question: 'What automotive events does Rapiergroup deliver?',
+            question: 'What automotive events does Maxx Business Media  deliver?',
             answer: (
               <>
                 <p>We deliver product launches, media events, press drives, dealer conferences, exhibitions, ride and drive programmes, training events and sponsorship activations.</p>
@@ -164,7 +164,7 @@ export default function OurWorkAutomotivePage() {
             ),
           },
           {
-            question: 'Can Rapiergroup manage vehicle launch events?',
+            question: 'Can Maxx Business Media  manage vehicle launch events?',
             answer: (
               <>
                 <p>Yes. We deliver automotive product launches, media experiences and customer engagement programmes across the UK and internationally.</p>
@@ -188,7 +188,7 @@ export default function OurWorkAutomotivePage() {
             ),
           },
           {
-            question: 'How does Rapiergroup support automotive brands?',
+            question: 'How does Maxx Business Media  support automotive brands?',
             answer: (
               <>
                 <p>We help automotive brands engage media, dealers, customers and stakeholders through strategic events, exhibitions, experiential campaigns and integrated digital solutions.</p>
@@ -196,7 +196,7 @@ export default function OurWorkAutomotivePage() {
             ),
           },
           {
-            question: 'Can Rapiergroup manage media, dealer and customer registration for automotive events?',
+            question: 'Can Maxx Business Media  manage media, dealer and customer registration for automotive events?',
             answer: (
               <>
                 <p>Yes. We can create tailored registration and communication journeys for different audience groups, supporting invitations, attendance management, schedules, guest information and on-site check-in for media, dealers, customers and internal stakeholders.</p>
@@ -204,7 +204,7 @@ export default function OurWorkAutomotivePage() {
             ),
           },
           {
-            question: 'Can Rapiergroup deliver automotive exhibitions and trade show activations?',
+            question: 'Can Maxx Business Media  deliver automotive exhibitions and trade show activations?',
             answer: (
               <>
                 <p>Yes. We design and manage exhibition stands, hospitality environments, sponsorship activations and visitor engagement programmes at leading automotive events.</p>
@@ -220,7 +220,7 @@ export default function OurWorkAutomotivePage() {
             ),
           },
           {
-            question: 'Why choose Rapiergroup as an automotive event agency?',
+            question: 'Why choose Maxx Business Media  as an automotive event agency?',
             answer: (
               <>
                 <p>We combine automotive sector experience with creative expertise, event technology and specialist delivery to create experiences that drive awareness, engagement and advocacy.</p>
@@ -228,7 +228,7 @@ export default function OurWorkAutomotivePage() {
             ),
           },
           {
-            question: 'How does Rapiergroup’s Human First approach improve automotive events?',
+            question: 'How does Maxx Business Media ’s Human First approach improve automotive events?',
             answer: (
               <>
                 <p>Our Human First approach designs the experience around the needs of drivers, customers, retailers, media and other audience groups. From registration and communications to vehicle interactions, route planning and on-site support, we make each touchpoint clear, accessible and relevant while helping people connect with the vehicle and the brand.</p>

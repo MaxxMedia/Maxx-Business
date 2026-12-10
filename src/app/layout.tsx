@@ -7,15 +7,15 @@ import 'swiper/css/bundle';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Rapiergroup | Creating Powerful Human Experiences',
+  title: 'Maxx Business Media  | Creating Powerful Business Connections',
   description:
-    'Rapiergroup creates powerful human experiences by connecting people and brands. We deliver events, exhibitions, virtual events and more.',
+    'Maxx Business Media  Creating Powerful Business Connections by connecting industries and brands. We deliver events, exhibitions, virtual events and more.',
   icons: {
     icon: [
-      { url: '/wp-content/uploads/2026/02/cropped-rapiergroup-favicon-150x150.jpg', sizes: '32x32' },
-      { url: '/wp-content/uploads/2026/02/cropped-rapiergroup-favicon-300x300.jpg', sizes: '192x192' },
+      { url: '/wp-content/uploads/2026/02/cropped-Maxx Business Media -favicon-150x150.jpg', sizes: '32x32' },
+      { url: '/wp-content/uploads/2026/02/cropped-Maxx Business Media -favicon-300x300.jpg', sizes: '192x192' },
     ],
-    apple: '/wp-content/uploads/2026/02/cropped-rapiergroup-favicon-300x300.jpg',
+    apple: '/wp-content/uploads/2026/02/cropped-Maxx Business Media -favicon-300x300.jpg',
   },
 };
 

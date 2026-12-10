@@ -14,7 +14,7 @@ import LogoCarouselBlock from '@/components/blocks/LogoCarouselBlock';
 
 export const metadata: Metadata = {
   title: 'Professional Events Organisers',
-  description: 'The UK\'s leading Professional Event Organisers and Event Management team that allows you to focus on your business. Allow Rapiergroup to manage your events in London and across the UK',
+  description: 'The UK\'s leading Professional Event Organisers and Event Management team that allows you to focus on your business. Allow Maxx Business Media  to manage your events in London and across the UK',
 };
 
 export default function OurWorkEventsPage() {
@@ -51,7 +51,7 @@ export default function OurWorkEventsPage() {
         rightChildren={
           <>
             <p><strong>Events are opportunities to create meaningful human experiences, moments that connect, celebrate and communicate.</strong></p>
-            <p>With decades of experience, Rapiergroup designs and delivers events that are clear, engaging and strategically aligned.</p>
+            <p>With decades of experience, Maxx Business Media  designs and delivers events that are clear, engaging and strategically aligned.</p>
           </>
         }
       />
@@ -149,7 +149,7 @@ export default function OurWorkEventsPage() {
           {
             slug: 'denza-flash-charging-showcase',
             title: 'DENZA Flash Charging Showcase',
-            cardImage: '/wp-content/uploads/2026/07/DENZA-Rapiergroup-Flash-Charging-4-1024x676.jpg',
+            cardImage: '/wp-content/uploads/2026/07/DENZA-Maxx Business Media -Flash-Charging-4-1024x676.jpg',
             cardAlt: 'DENZA cars and a FLASH charger outside',
           },
           {
@@ -194,7 +194,7 @@ export default function OurWorkEventsPage() {
         id="block-6989aee90018d"
         backgroundColor="#1e1a27"
       >
-        <h2 className="text-center"><span style={{ color: '#ffffff' }}>Why choose Rapiergroup?</span></h2>
+        <h2 className="text-center"><span style={{ color: '#ffffff' }}>Why choose Maxx Business Media ?</span></h2>
       </SingleColumnBlock>
       <ThreeColumnsBlock
         id="block-6967cd52f073c"
@@ -249,7 +249,7 @@ export default function OurWorkEventsPage() {
         heading="Frequently Asked Questions"
         items={[
           {
-            question: 'What event management services does Rapiergroup provide?',
+            question: 'What event management services does Maxx Business Media  provide?',
             answer: (
               <>
                 <p>We provide end-to-end event management services including strategy, creative development, venue sourcing, production, registration, logistics, delegate communications and on-site delivery.</p>
@@ -257,7 +257,7 @@ export default function OurWorkEventsPage() {
             ),
           },
           {
-            question: 'What types of corporate events can Rapiergroup organise?',
+            question: 'What types of corporate events can Maxx Business Media  organise?',
             answer: (
               <>
                 <p>We deliver conferences, product launches, awards ceremonies, hospitality programmes, employee engagement events, leadership meetings, customer events and experiential activations.</p>
@@ -265,7 +265,7 @@ export default function OurWorkEventsPage() {
             ),
           },
           {
-            question: 'Can Rapiergroup manage events across the UK and internationally?',
+            question: 'Can Maxx Business Media  manage events across the UK and internationally?',
             answer: (
               <>
                 <p>Yes. We manage events throughout the UK and globally, coordinating venues, suppliers, production teams and delegate experiences.</p>
@@ -297,7 +297,7 @@ export default function OurWorkEventsPage() {
             ),
           },
           {
-            question: 'How does Rapiergroup support more sustainable events?',
+            question: 'How does Maxx Business Media  support more sustainable events?',
             answer: (
               <>
                 <p>We consider sustainability across venue selection, travel, production, materials, catering, waste and supplier choices. Where required, we can also support measurement and reporting to help clients understand performance and identify opportunities for improvement.</p>
@@ -313,7 +313,7 @@ export default function OurWorkEventsPage() {
             ),
           },
           {
-            question: 'Why work with Rapiergroup for event management?',
+            question: 'Why work with Maxx Business Media  for event management?',
             answer: (
               <>
                 <p>Our combination of creative thinking, specialist delivery and measurable outcomes helps organisations create events that deliver clear value.</p>
@@ -321,7 +321,7 @@ export default function OurWorkEventsPage() {
             ),
           },
           {
-            question: 'How does Rapiergroup make events more accessible and inclusive?',
+            question: 'How does Maxx Business Media  make events more accessible and inclusive?',
             answer: (
               <>
                 <p>Accessibility is considered throughout planning, from venue selection and registration to communications, content, production and the on-site experience. We work with clients to understand audience requirements and identify appropriate adjustments for each event.</p>
@@ -329,7 +329,7 @@ export default function OurWorkEventsPage() {
             ),
           },
           {
-            question: 'What information should I provide when briefing Rapiergroup about an event?',
+            question: 'What information should I provide when briefing Maxx Business Media  about an event?',
             answer: (
               <>
                 <p>A useful initial brief includes the event objectives, target audience, preferred location or format, approximate timings, anticipated attendance, available budget and any known creative, production, technology or reporting requirements. If some details are still undecided, we can help shape the brief and identify the questions that need to be answered.</p>
@@ -337,7 +337,7 @@ export default function OurWorkEventsPage() {
             ),
           },
           {
-            question: 'What does Rapiergroup’s Human First approach mean for event management?',
+            question: 'What does Maxx Business Media ’s Human First approach mean for event management?',
             answer: (
               <>
                 <p>It means designing every event around the people who will experience it. We consider audience needs, accessibility, communications, content and every practical touchpoint from the outset, using insight, creativity and technology to remove friction and create experiences that feel relevant, inclusive and worthwhile.</p>
@@ -361,7 +361,7 @@ export default function OurWorkEventsPage() {
           {
             slug: '',
             title: 'DENZA Flash Charging Showcase',
-            image: '/wp-content/uploads/2026/07/DENZA-Rapiergroup-Flash-Charging-4.jpg',
+            image: '/wp-content/uploads/2026/07/DENZA-Maxx Business Media -Flash-Charging-4.jpg',
             alt: 'DENZA cars and a FLASH charger outside',
           },
           {

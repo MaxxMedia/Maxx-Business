@@ -27,11 +27,11 @@ export async function generateMetadata({
   const res = await fetchJobPostingBySlug(slug);
   if (res.backendUnavailable || !res.data) {
     return {
-      title: 'Careers | Rapiergroup',
+      title: 'Careers | Maxx Business Media ',
     };
   }
   return {
-    title: `${res.data.title} | Careers - Rapiergroup`,
+    title: `${res.data.title} | Careers - Maxx Business Media `,
     description: res.data.summary,
   };
 }
@@ -193,7 +193,7 @@ export default async function CareerDetailPage({
                 Interested in this role?
               </h3>
               <p className="mb-6 text-[0.98rem] leading-[1.6] text-rapier-whitish">
-                Rapiergroup is an Employee Ownership Trust where every team member shares in our success.
+                Maxx Business Media  is an Employee Ownership Trust where every team member shares in our success.
               </p>
 
               <div className="mb-6 space-y-2.5 border-y border-white/15 py-4 text-[0.95rem]">

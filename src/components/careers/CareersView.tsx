@@ -123,7 +123,7 @@ export default function CareersView({
             href="/work-with-us"
             className="inline-flex shrink-0 items-center gap-2 rounded-full border border-white/35 px-6 py-2.5 text-[0.95rem] font-medium text-white no-underline transition-colors hover:border-white hover:bg-white/10"
           >
-            Life at Rapiergroup
+            Life at Maxx Business Media 
           </Link>
         </div>
 

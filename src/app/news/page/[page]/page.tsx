@@ -16,8 +16,8 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { page } = await params;
   return {
-    title: `News & insights - Page ${page} - Rapiergroup`,
-    description: 'Latest news, insights and awards from Rapiergroup.',
+    title: `News & insights - Page ${page} - Maxx Business Media `,
+    description: 'Latest news, insights and awards from Maxx Business Media .',
   };
 }
 
@@ -41,11 +41,11 @@ export default async function NewsPaginatedPage({
           id="block-696e663bd1ea1"
           aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
           image={{
-            src: '/wp-content/uploads/2026/03/Rapiergroup_Services.jpg',
+            src: '/wp-content/uploads/2026/03/Maxx Business Media _Services.jpg',
             alt: 'Sibos closing event',
             width: '2072',
             height: '1000',
-            srcSet: '/wp-content/uploads/2026/03/Rapiergroup_Services.jpg 2072w',
+            srcSet: '/wp-content/uploads/2026/03/Maxx Business Media _Services.jpg 2072w',
             sizes: '100vw',
           }}
           overlayOpacity={0.7}

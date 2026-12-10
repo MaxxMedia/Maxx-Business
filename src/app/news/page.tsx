@@ -7,9 +7,9 @@ import NewsBackendNotice from '@/app/news/_components/NewsBackendNotice';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'News - Rapiergroup',
+  title: 'News - Maxx Business Media ',
   description:
-    'Latest news, insights and updates from Rapiergroup – a global creative agency delivering award‑winning events, exhibitions and live experiences.',
+    'Latest news, insights and updates from Maxx Business Media  – a global creative agency delivering award‑winning events, exhibitions and live experiences.',
 };
 
 export default async function NewsPage() {
@@ -33,11 +33,11 @@ export default async function NewsPage() {
         id="block-696e663bd1ea1"
         aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
         image={{
-          src: '/wp-content/uploads/2026/03/Rapiergroup_Services.jpg',
+          src: '/wp-content/uploads/2026/03/Maxx Business Media _Services.jpg',
           alt: 'Sibos closing event',
           width: '2072',
           height: '1000',
-          srcSet: '/wp-content/uploads/2026/03/Rapiergroup_Services.jpg 2072w',
+          srcSet: '/wp-content/uploads/2026/03/Maxx Business Media _Services.jpg 2072w',
           sizes: '100vw',
         }}
         overlayOpacity={0.7}

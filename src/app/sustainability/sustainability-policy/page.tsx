@@ -3,8 +3,8 @@ import HeroBanner from '@/components/blocks/HeroBanner';
 import SingleColumnBlock from '@/components/blocks/SingleColumnBlock';
 
 export const metadata: Metadata = {
-  title: 'Sustainability Policy | Rapiergroup',
-  description: 'Rapiergroup\'s full sustainability policy details our commitment to sustainable events and exhibitions.',
+  title: 'Sustainability Policy | Maxx Business Media ',
+  description: 'Maxx Business Media \'s full sustainability policy details our commitment to sustainable events and exhibitions.',
 };
 
 export default function SustainabilitySustainabilityPolicyPage() {
@@ -30,7 +30,7 @@ export default function SustainabilitySustainabilityPolicyPage() {
         backgroundColor="#1e1a27"
       >
         <h1><span style={{ color: '#ffffff' }}><strong>Net Zero by 2050<br />{' '}</strong></span></h1>
-        <p><span style={{ color: '#e6e6e7' }}><strong>Rapiergroup’s sustainability policy is designed as a comprehensive framework to guide our team, clients, and partners towards our environmental goals. By actioning our commitments, we will incorporate sustainability throughout our business practices to be Net Zero by 2050.</strong></span></p>
+        <p><span style={{ color: '#e6e6e7' }}><strong>Maxx Business Media ’s sustainability policy is designed as a comprehensive framework to guide our team, clients, and partners towards our environmental goals. By actioning our commitments, we will incorporate sustainability throughout our business practices to be Net Zero by 2050.</strong></span></p>
         <p>Our policy outlines our key commitments around:</p>
         <ul>
           <li><p>Stakeholder collaboration</p></li>
@@ -45,12 +45,12 @@ export default function SustainabilitySustainabilityPolicyPage() {
         <h1><span style={{ color: '#ffffff' }}>Our key objectives</span></h1>
         <p>&nbsp;</p>
         <h3><span style={{ color: '#ffffff' }}><b>Stakeholder Collaboration</b></span></h3>
-        <p>Acknowledging that meaningful change can only happen when we all work together, Rapiergroup prioritises collaboration with both internal and external stakeholders.</p>
+        <p>Acknowledging that meaningful change can only happen when we all work together, Maxx Business Media  prioritises collaboration with both internal and external stakeholders.</p>
         <p>We commit to empowering employees through education to foster a climate-conscious culture.</p>
         <p>As members of isla, we will support our staff with training and resources as well as participating in networking opportunities to build our knowledge through peer-to-peer learning.</p>
         <p>We endeavour to share these learnings with clients and our supply chain while fostering two-way communication, taking on board feedback and knowledge from our partners.</p>
         <h3><span style={{ color: '#ffffff' }}><b>Sustainable Procurement</b></span></h3>
-        <p>Our environmental impact extends beyond Rapiergroup and into our supply chain. We are actively diversifying our roster of suppliers, prioritising partners who align with our standards for quality, value, and sustainability.</p>
+        <p>Our environmental impact extends beyond Maxx Business Media  and into our supply chain. We are actively diversifying our roster of suppliers, prioritising partners who align with our standards for quality, value, and sustainability.</p>
         <p>Our first priority is to audit our existing suppliers and develop a procurement policy that enforces our sustainability criteria. The insights gained from this process will be used to introduce a weighted scoring system to help us prioritise suppliers who demonstrate strong commitments to sustainability, diversity, and ethical practices.</p>
         <h3><span style={{ color: '#ffffff' }}><b>Circular Economy</b></span></h3>
         <p>The Circular Economy is a system aimed at eliminating waste and ensuring the continual use of resources.</p>

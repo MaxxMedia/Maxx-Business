@@ -15,9 +15,9 @@ import { fetchJobPostings } from '@/lib/api';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'Work For Us | Rapiergroup - Building Empowered Teams',
+  title: 'Work For Us | Maxx Business Media  - Building Empowered Teams',
   description:
-    'We’ve have learned from our team to make Rapiergroup a great place to work. Happy employees deliver the best experiences for our clients. Learn more here.',
+    'We’ve have learned from our team to make Maxx Business Media  a great place to work. Happy employees deliver the best experiences for our clients. Learn more here.',
 };
 
 const VACANCY_FILTER_OPTIONS = [
@@ -120,16 +120,16 @@ export default async function WorkWithUsPage() {
         id="block-6980d106d2c83"
         aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
         image={{
-          src: '/wp-content/uploads/2026/03/Rapiergroup-team.jpg',
-          alt: 'Rapiergroup team members',
+          src: '/wp-content/uploads/2026/03/Maxx Business Media -team.jpg',
+          alt: 'Maxx Business Media  team members',
           width: '2048',
           height: '745',
-          srcSet: '/wp-content/uploads/2026/03/Rapiergroup-team.jpg 2048w',
+          srcSet: '/wp-content/uploads/2026/03/Maxx Business Media -team.jpg 2048w',
           sizes: '100vw',
         }}
         overlayOpacity={0.5}
         wideCol
-        heading={{ level: 2, text: 'Working at Rapiergroup' }}
+        heading={{ level: 2, text: 'Working at Maxx Business Media ' }}
         cta={{ label: 'View our current vacancies', href: '#vacancies' }}
       />
       <SingleColumnBlock
@@ -138,14 +138,14 @@ export default async function WorkWithUsPage() {
         pb24
       >
         <h4><span style={{ color: '#f2c418' }}>Work for us</span></h4>
-        <h1><span style={{ color: '#fff' }}><strong>Join the Rapiergroup team</strong></span></h1>
+        <h1><span style={{ color: '#fff' }}><strong>Join the Maxx Business Media  team</strong></span></h1>
       </SingleColumnBlock>
       <TwoColumnsBlock
         id="block-6980d106d34ab"
         backgroundColor="#05010f"
         leftChildren={
           <>
-            <p>At Rapiergroup, we believe in creating extraordinary experiences through collaboration, creativity and commitment. Joining our team means working alongside passionate professionals who thrive on delivering exceptional events and experiences for world-class brands. We value curiosity, innovation and integrity, empowering every individual to grow, contribute, and make a real impact in an environment that celebrates ideas and rewards initiative.</p>
+            <p>At Maxx Business Media , we believe in creating extraordinary experiences through collaboration, creativity and commitment. Joining our team means working alongside passionate professionals who thrive on delivering exceptional events and experiences for world-class brands. We value curiosity, innovation and integrity, empowering every individual to grow, contribute, and make a real impact in an environment that celebrates ideas and rewards initiative.</p>
           </>
         }
         rightChildren={
@@ -158,11 +158,11 @@ export default async function WorkWithUsPage() {
         id="block-6a86e38bc42b4"
         innerBorder
         mediaType="image"
-        src="/wp-content/uploads/2026/03/Rapiergroup_Team.jpg"
-        alt="Rapiergroup team members"
+        src="/wp-content/uploads/2026/03/Maxx Business Media _Team.jpg"
+        alt="Maxx Business Media  team members"
         width="2048"
         height="745"
-        srcSet="/wp-content/uploads/2026/03/Rapiergroup_Team.jpg 2048w"
+        srcSet="/wp-content/uploads/2026/03/Maxx Business Media _Team.jpg 2048w"
         sizes="auto, (max-width: 2048px) 100vw, 2048px"
       />
       <VacanciesBlock
@@ -170,7 +170,7 @@ export default async function WorkWithUsPage() {
         title="Our current vacancies"
         description={
           <>
-            <p>Join a team where creativity meets collaboration. At Rapiergroup, we’re passionate about delivering exceptional experiences and empowering our people to thrive.</p>
+            <p>Join a team where creativity meets collaboration. At Maxx Business Media , we’re passionate about delivering exceptional experiences and empowering our people to thrive.</p>
             <div className="mt-5">
               <Link
                 href="/careers"
@@ -228,7 +228,7 @@ export default async function WorkWithUsPage() {
         heading="What it’s like to work here"
         intro={
           <>
-            <p>At Rapiergroup, we’ve listened to our team to understand what makes this a great place to work – because happy people create the best experiences for our clients. Team feedback tells us it’s our straightforward, fun approach and positive culture that make us a joy to work with. We’re committed to creating an environment where people genuinely enjoy coming to work.</p>
+            <p>At Maxx Business Media , we’ve listened to our team to understand what makes this a great place to work – because happy people create the best experiences for our clients. Team feedback tells us it’s our straightforward, fun approach and positive culture that make us a joy to work with. We’re committed to creating an environment where people genuinely enjoy coming to work.</p>
           </>
         }
         bottom={
@@ -240,7 +240,7 @@ export default async function WorkWithUsPage() {
         cards={[
           {
             slideDirection: 'left',
-            photoSrc: '/wp-content/uploads/2026/03/Kerry-Rapiergroup.jpg',
+            photoSrc: '/wp-content/uploads/2026/03/Kerry-Maxx Business Media .jpg',
             photoAlt: 'Kerry Oldern Mentern',
             quote: (
               <>
@@ -252,11 +252,11 @@ export default async function WorkWithUsPage() {
           },
           {
             slideDirection: 'left',
-            photoSrc: '/wp-content/uploads/2026/02/Phil_Armstrong-Rapiergroup.jpg',
+            photoSrc: '/wp-content/uploads/2026/02/Phil_Armstrong-Maxx Business Media .jpg',
             photoAlt: 'Phil Armstrong',
             quote: (
               <>
-                <p>“Rapiergroup do things in the way I believe things should be done; with honesty, encouragement, integrity, and an open-minded approach.”</p>
+                <p>“Maxx Business Media  do things in the way I believe things should be done; with honesty, encouragement, integrity, and an open-minded approach.”</p>
               </>
             ),
             name: 'Phil Armstrong',
@@ -268,7 +268,7 @@ export default async function WorkWithUsPage() {
             photoAlt: 'Natalie Parker',
             quote: (
               <>
-                <p>“After six years at Rapiergroup, I’ve grown not just in my career but as a person. Building trusted relationships, overcoming challenges with calm confidence, and creating meaningful moments that truly matter.”</p>
+                <p>“After six years at Maxx Business Media , I’ve grown not just in my career but as a person. Building trusted relationships, overcoming challenges with calm confidence, and creating meaningful moments that truly matter.”</p>
               </>
             ),
             name: 'Natalie Parker',
@@ -276,11 +276,11 @@ export default async function WorkWithUsPage() {
           },
           {
             slideDirection: 'right',
-            photoSrc: '/wp-content/uploads/2026/03/Rajvi-Rapiergroup.jpg',
-            photoAlt: 'Rajvi from Rapiergroup',
+            photoSrc: '/wp-content/uploads/2026/03/Rajvi-Maxx Business Media .jpg',
+            photoAlt: 'Rajvi from Maxx Business Media ',
             quote: (
               <>
-                <p>“At Rapiergroup, I get to push creative boundaries through 3D and spatial design, turning concepts into impactful physical environments.”</p>
+                <p>“At Maxx Business Media , I get to push creative boundaries through 3D and spatial design, turning concepts into impactful physical environments.”</p>
               </>
             ),
             name: 'Rajvi Patel',
@@ -294,7 +294,7 @@ export default async function WorkWithUsPage() {
         heading="Our values and culture"
         intro={
           <>
-            <p><span style={{ color: '#e6e6e7' }}>Our people live and breathe our core values every day, shaping the positive, collaborative culture that makes Rapiergroup such a great place to work.</span></p>
+            <p><span style={{ color: '#e6e6e7' }}>Our people live and breathe our core values every day, shaping the positive, collaborative culture that makes Maxx Business Media  such a great place to work.</span></p>
           </>
         }
         items={[
@@ -400,7 +400,7 @@ export default async function WorkWithUsPage() {
         }
         rightChildren={
           <>
-            <p><img src="/wp-content/uploads/2026/06/Emma_Rapiergroup.jpg" alt="" width="620" height="620" srcSet="/wp-content/uploads/2026/06/Emma_Rapiergroup.jpg 620w" sizes="auto, (max-width: 620px) 100vw, 620px" loading="lazy" decoding="async" className="h-auto max-w-full" /></p>
+            <p><img src="/wp-content/uploads/2026/06/Emma_Maxx Business Media .jpg" alt="" width="620" height="620" srcSet="/wp-content/uploads/2026/06/Emma_Maxx Business Media .jpg 620w" sizes="auto, (max-width: 620px) 100vw, 620px" loading="lazy" decoding="async" className="h-auto max-w-full" /></p>
           </>
         }
         rightNoMarginBottom
@@ -408,11 +408,11 @@ export default async function WorkWithUsPage() {
       <FullWidthMediaBlock
         id="block-6a86e38bc4970"
         mediaType="image"
-        src="/wp-content/uploads/2026/03/Luke-Snowden-Rapiergroup.jpg"
-        alt="Rapiergroup team members"
+        src="/wp-content/uploads/2026/03/Luke-Snowden-Maxx Business Media .jpg"
+        alt="Maxx Business Media  team members"
         width="2048"
         height="745"
-        srcSet="/wp-content/uploads/2026/03/Luke-Snowden-Rapiergroup.jpg 2048w"
+        srcSet="/wp-content/uploads/2026/03/Luke-Snowden-Maxx Business Media .jpg 2048w"
         sizes="auto, (max-width: 2048px) 100vw, 2048px"
       />
       <ContentCardSidebarBlock
@@ -432,7 +432,7 @@ export default async function WorkWithUsPage() {
             <p>&nbsp;</p>
             <h4>Privacy</h4>
             <p>By submitting your application—whether for a specific role or speculatively—you consent to us processing your personal and sensitive data. We’ll keep your details on file for up to 12 months.</p>
-            <p>For full details, please see our{' '}<span style={{ color: '#cdcccf' }}><a href="/wp-content/uploads/2026/02/Rapiergroup_Recruitment_Policy_May_2018.pdf">Recruitment Privacy Policy</a>.</span></p>
+            <p>For full details, please see our{' '}<span style={{ color: '#cdcccf' }}><a href="/wp-content/uploads/2026/02/Maxx Business Media _Recruitment_Policy_May_2018.pdf">Recruitment Privacy Policy</a>.</span></p>
           </>
         }
       />

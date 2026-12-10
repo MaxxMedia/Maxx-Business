@@ -5,8 +5,8 @@ import ScrollAnimatedServices from '@/components/blocks/ScrollAnimatedServices';
 import LogoCarouselBlock from '@/components/blocks/LogoCarouselBlock';
 
 export const metadata: Metadata = {
-  title: 'Global Event Management & Brand Experience Services | Rapiergroup',
-  description: 'Rapiergroup delivers end-to-end event and experience solutions, including consultancy, design, digital content and exhibition management worldwide.',
+  title: 'Global Event Management & Brand Experience Services | Maxx Business Media ',
+  description: 'Maxx Business Media  delivers end-to-end event and experience solutions, including consultancy, design, digital content and exhibition management worldwide.',
 };
 
 export default function WhatWeDoPage() {
@@ -62,7 +62,7 @@ export default function WhatWeDoPage() {
             href: '/our-work/conferences',
             description: (
               <>
-                <p>Turn pivotal moments into meaningful outcomes. Rapiergroup designs and delivers conferences end-to-end, blending strategy, content, creative, and seamless production so your audience gains clarity, energy and direction. With integrated capabilities across event production (from speaker support to programme design and hybrid streaming), logistics (venue, travel, accommodation), digital registration and onsite technology, plus ISO/GDPR‑aligned governance, we remove complexity and show impact through attendee tracking and outcomes‑focused reporting.</p>
+                <p>Turn pivotal moments into meaningful outcomes. Maxx Business Media  designs and delivers conferences end-to-end, blending strategy, content, creative, and seamless production so your audience gains clarity, energy and direction. With integrated capabilities across event production (from speaker support to programme design and hybrid streaming), logistics (venue, travel, accommodation), digital registration and onsite technology, plus ISO/GDPR‑aligned governance, we remove complexity and show impact through attendee tracking and outcomes‑focused reporting.</p>
               </>
             ),
             ctaLabel: 'Learn more',
@@ -77,7 +77,7 @@ export default function WhatWeDoPage() {
             href: '/our-work/professional-exhibition-organisers',
             description: (
               <>
-                <p>Make every square metre work harder. From content development and design & build to staff preparation, live show management and experiential engagement, Rapiergroup creates exhibition environments that attract, involve and convert. Programme management, data and analytics and actionable insights ensure your presence aligns with commercial goals, helping you capture attention on the day and long‑term value.</p>
+                <p>Make every square metre work harder. From content development and design & build to staff preparation, live show management and experiential engagement, Maxx Business Media  creates exhibition environments that attract, involve and convert. Programme management, data and analytics and actionable insights ensure your presence aligns with commercial goals, helping you capture attention on the day and long‑term value.</p>
               </>
             ),
             ctaLabel: 'Learn more',
@@ -107,7 +107,7 @@ export default function WhatWeDoPage() {
             href: '/our-work/sponsorship-activation',
             description: (
               <>
-                <p>Unlock new revenue and amplify reach. From income planning and forecasting to stakeholder management and end‑to‑end activation and fulfilment, Rapiergroup builds sponsorship programmes that add value for partners and audiences. Integrated project management, strategy and data & analytics ensure clear deliverables, transparent performance, and measurable return on every package.</p>
+                <p>Unlock new revenue and amplify reach. From income planning and forecasting to stakeholder management and end‑to‑end activation and fulfilment, Maxx Business Media  builds sponsorship programmes that add value for partners and audiences. Integrated project management, strategy and data & analytics ensure clear deliverables, transparent performance, and measurable return on every package.</p>
               </>
             ),
             ctaLabel: 'Learn more',

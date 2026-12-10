@@ -7,9 +7,9 @@ import { fetchJobDepartments, fetchJobPostings } from '@/lib/api';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'Careers | Rapiergroup - Join Our Team',
+  title: 'Careers | Maxx Business Media  - Join Our Team',
   description:
-    'Explore current career opportunities at Rapiergroup across project delivery, 3D & spatial design, event technology, and live experiences.',
+    'Explore current career opportunities at Maxx Business Media  across project delivery, 3D & spatial design, event technology, and live experiences.',
 };
 
 export default async function CareersPage() {
@@ -24,16 +24,16 @@ export default async function CareersPage() {
         id="careers-hero"
         aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
         image={{
-          src: '/wp-content/uploads/2026/03/Rapiergroup-team.jpg',
-          alt: 'Rapiergroup team members',
+          src: '/wp-content/uploads/2026/03/Maxx Business Media -team.jpg',
+          alt: 'Maxx Business Media  team members',
           width: '2048',
           height: '745',
-          srcSet: '/wp-content/uploads/2026/03/Rapiergroup-team.jpg 2048w',
+          srcSet: '/wp-content/uploads/2026/03/Maxx Business Media -team.jpg 2048w',
           sizes: '100vw',
         }}
         overlayOpacity={0.6}
         wideCol
-        heading={{ level: 1, text: 'Careers at Rapiergroup' }}
+        heading={{ level: 1, text: 'Careers at Maxx Business Media ' }}
         description="Build extraordinary human experiences with an employee-owned global agency."
       />
 

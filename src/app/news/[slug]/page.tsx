@@ -15,7 +15,7 @@ export async function generateMetadata({
   const res = await fetchNewsPostBySlug(slug);
   if (res.backendUnavailable || !res.data) {
     return {
-      title: 'News - Rapiergroup',
+      title: 'News - Maxx Business Media ',
     };
   }
   return {

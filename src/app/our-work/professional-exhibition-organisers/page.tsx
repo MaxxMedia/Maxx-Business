@@ -51,7 +51,7 @@ export default function OurWorkProfessionalExhibitionOrganisersPage() {
         rightChildren={
           <>
             <p><strong>Exhibitions are dynamic spaces where brands connect with audiences and achieve commercial objectives.</strong></p>
-            <p>With more than 30 years’ experience, Rapiergroup delivers exhibition solutions that attract, engage and convert.</p>
+            <p>With more than 30 years’ experience, Maxx Business Media  delivers exhibition solutions that attract, engage and convert.</p>
           </>
         }
       />
@@ -155,7 +155,7 @@ export default function OurWorkProfessionalExhibitionOrganisersPage() {
           {
             slug: 'alk-at-eaaci-2026',
             title: 'ALK at EAACI',
-            cardImage: '/wp-content/uploads/2026/06/ALK-EAACI-Rapiergroup-6-1024x676.jpg',
+            cardImage: '/wp-content/uploads/2026/06/ALK-EAACI-Maxx Business Media -6-1024x676.jpg',
             cardAlt: 'ALK Eaaci Rapier Group',
           },
           {
@@ -206,7 +206,7 @@ export default function OurWorkProfessionalExhibitionOrganisersPage() {
         id="block-6989aee90018d"
         backgroundColor="#1e1a27"
       >
-        <h2 className="text-center"><span style={{ color: '#ffffff' }}>Why choose Rapiergroup?</span></h2>
+        <h2 className="text-center"><span style={{ color: '#ffffff' }}>Why choose Maxx Business Media ?</span></h2>
       </SingleColumnBlock>
       <ThreeColumnsBlock
         id="block-6967cd52f073c"
@@ -269,7 +269,7 @@ export default function OurWorkProfessionalExhibitionOrganisersPage() {
             ),
           },
           {
-            question: 'Does Rapiergroup provide exhibition stand design and build services?',
+            question: 'Does Maxx Business Media  provide exhibition stand design and build services?',
             answer: (
               <>
                 <p>Yes. We provide complete exhibition design and build services, from creative concepts and project management to production, installation and on-site support.</p>
@@ -277,7 +277,7 @@ export default function OurWorkProfessionalExhibitionOrganisersPage() {
             ),
           },
           {
-            question: 'Can Rapiergroup manage international exhibition programmes?',
+            question: 'Can Maxx Business Media  manage international exhibition programmes?',
             answer: (
               <>
                 <p>Yes. We support organisations exhibiting at trade shows, exhibitions and industry events worldwide through our experienced delivery teams and global supplier network.</p>
@@ -293,7 +293,7 @@ export default function OurWorkProfessionalExhibitionOrganisersPage() {
             ),
           },
           {
-            question: 'Can Rapiergroup manage a programme of exhibition stands across multiple events?',
+            question: 'Can Maxx Business Media  manage a programme of exhibition stands across multiple events?',
             answer: (
               <>
                 <p>Yes. We can create scalable exhibition programmes for brands attending multiple shows, coordinating design, production, storage, logistics, installation and on-site delivery to maintain consistency and improve efficiency across the programme.</p>
@@ -309,7 +309,7 @@ export default function OurWorkProfessionalExhibitionOrganisersPage() {
             ),
           },
           {
-            question: 'Does Rapiergroup offer sustainable exhibition solutions?',
+            question: 'Does Maxx Business Media  offer sustainable exhibition solutions?',
             answer: (
               <>
                 <p>Yes. We incorporate sustainable materials, modular design principles, carbon reduction initiatives and sustainability reporting into exhibition programmes.</p>
@@ -325,7 +325,7 @@ export default function OurWorkProfessionalExhibitionOrganisersPage() {
             ),
           },
           {
-            question: 'How does Rapiergroup’s Human First approach influence exhibition design?',
+            question: 'How does Maxx Business Media ’s Human First approach influence exhibition design?',
             answer: (
               <>
                 <p>Our Human First approach considers how people will discover, enter, navigate and interact with an exhibition space. We combine audience insight, clear storytelling and purposeful design to create environments that are welcoming, intuitive and engaging, helping brands start more meaningful conversations with visitors.</p>
@@ -355,7 +355,7 @@ export default function OurWorkProfessionalExhibitionOrganisersPage() {
           {
             slug: '',
             title: 'ALK at EAACI',
-            image: '/wp-content/uploads/2026/06/ALK-EAACI-Rapiergroup-6.jpg',
+            image: '/wp-content/uploads/2026/06/ALK-EAACI-Maxx Business Media -6.jpg',
             alt: 'ALK Eaaci Rapier Group',
           },
         ]}

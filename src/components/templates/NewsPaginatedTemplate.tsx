@@ -62,11 +62,11 @@ export default function NewsPaginatedTemplate({
         id="block-696e663bd1ea1"
         aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
         image={{
-          src: '/wp-content/uploads/2026/03/Rapiergroup_Services.jpg',
+          src: '/wp-content/uploads/2026/03/Maxx Business Media _Services.jpg',
           alt: 'Sibos closing event',
           width: '2072',
           height: '1000',
-          srcSet: '/wp-content/uploads/2026/03/Rapiergroup_Services.jpg 2072w',
+          srcSet: '/wp-content/uploads/2026/03/Maxx Business Media _Services.jpg 2072w',
           sizes: '100vw',
         }}
         overlayOpacity={0.7}

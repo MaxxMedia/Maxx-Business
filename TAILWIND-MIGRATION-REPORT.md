@@ -26,7 +26,7 @@
   - `@tailwindcss/turbopack`: `^4.3.5`
 - **Configuration:**
   - [next.config.ts](next.config.ts): Configured `turbopack.rules['*.css']` with `@tailwindcss/turbopack`.
-  - [src/app/globals.css](src/app/globals.css): Defined `@theme` tokens matching the original Rapiergroup palette (`rapier-primary` `#05010f`, `rapier-secondary` `#1e1a27`, `rapier-tertiary` `#37343f`, `rapier-purple` `#a97cca`, `rapier-dark-purple` `#6713d2`, `rapier-warm-yellow` `#f2c418`, `rapier-gold` `#fdb913`, `rapier-teal` `#58b7b2`, `rapier-pink` `#ac3c73`, `rapier-lighter-pink` `#cc208e`, `rapier-blue` `#262154`, etc.), custom breakpoints (`sm: 576px`, `md: 768px`, `lg: 992px`, `xl: 1200px`, `2xl: 1600px`), `Plus Jakarta Sans` & `Mulish` typography scale, `.site-container` / `.site-container-xl` utilities, and `.rapier-prose` / `.rapier-article-prose`.
+  - [src/app/globals.css](src/app/globals.css): Defined `@theme` tokens matching the original Maxx Business Media  palette (`rapier-primary` `#05010f`, `rapier-secondary` `#1e1a27`, `rapier-tertiary` `#37343f`, `rapier-purple` `#a97cca`, `rapier-dark-purple` `#6713d2`, `rapier-warm-yellow` `#f2c418`, `rapier-gold` `#fdb913`, `rapier-teal` `#58b7b2`, `rapier-pink` `#ac3c73`, `rapier-lighter-pink` `#cc208e`, `rapier-blue` `#262154`, etc.), custom breakpoints (`sm: 576px`, `md: 768px`, `lg: 992px`, `xl: 1200px`, `2xl: 1600px`), `Plus Jakarta Sans` & `Mulish` typography scale, `.site-container` / `.site-container-xl` utilities, and `.rapier-prose` / `.rapier-article-prose`.
 
 ---
 

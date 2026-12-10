@@ -6,7 +6,7 @@ import MasonryImageGrid from '@/components/blocks/MasonryImageGrid';
 import FaqAccordionBlock from '@/components/blocks/FaqAccordionBlock';
 
 export const metadata: Metadata = {
-  title: 'UK Based Aerospace & Defence Events Agency - Rapiergroup',
+  title: 'UK Based Aerospace & Defence Events Agency - Maxx Business Media ',
   description: 'Award-winning aerospace and defence events agency delivering conferences, exhibitions, air show activations, hospitality programmes and stakeholder engagement worldwide.',
 };
 
@@ -183,7 +183,7 @@ export default function OurWorkDefenceAndAerospacePage() {
         heading="Frequently Asked Questions"
         items={[
           {
-            question: 'What aerospace and defence events does Rapiergroup support?',
+            question: 'What aerospace and defence events does Maxx Business Media  support?',
             answer: (
               <>
                 <p>We support international air shows, defence exhibitions, stakeholder engagement programmes, leadership conferences, executive hospitality experiences and product launch events across global markets.</p>
@@ -191,7 +191,7 @@ export default function OurWorkDefenceAndAerospacePage() {
             ),
           },
           {
-            question: 'Does Rapiergroup provide exhibition stand design and build services?',
+            question: 'Does Maxx Business Media  provide exhibition stand design and build services?',
             answer: (
               <>
                 <p>Yes. We provide complete exhibition services including strategy, creative design, project management, production, logistics, build and on-site delivery.</p>
@@ -199,7 +199,7 @@ export default function OurWorkDefenceAndAerospacePage() {
             ),
           },
           {
-            question: 'Can Rapiergroup manage hospitality programmes at international air shows?',
+            question: 'Can Maxx Business Media  manage hospitality programmes at international air shows?',
             answer: (
               <>
                 <p>Absolutely. Our teams have extensive experience delivering executive hospitality, VIP guest management and customer engagement programmes at major aerospace and defence events.</p>
@@ -207,7 +207,7 @@ export default function OurWorkDefenceAndAerospacePage() {
             ),
           },
           {
-            question: 'Which aerospace and defence exhibitions has Rapiergroup worked at?',
+            question: 'Which aerospace and defence exhibitions has Maxx Business Media  worked at?',
             answer: (
               <>
                 <p>Our experience includes Farnborough International Airshow, Paris Air Show, Dubai Airshow, DSEI, IDEX and AUSA, as well as numerous international aerospace and defence programmes.</p>
@@ -215,7 +215,7 @@ export default function OurWorkDefenceAndAerospacePage() {
             ),
           },
           {
-            question: 'Does Rapiergroup support events in high-security and regulated environments?',
+            question: 'Does Maxx Business Media  support events in high-security and regulated environments?',
             answer: (
               <>
                 <p>Yes. Our teams have extensive experience delivering events within highly regulated and security-conscious environments. We understand the planning, logistics, stakeholder management and operational requirements needed to successfully deliver aerospace and defence events while maintaining exceptional attendee experiences.</p>
@@ -223,10 +223,10 @@ export default function OurWorkDefenceAndAerospacePage() {
             ),
           },
           {
-            question: 'Can Rapiergroup manage international air show and exhibition programmes?',
+            question: 'Can Maxx Business Media  manage international air show and exhibition programmes?',
             answer: (
               <>
-                <p>Yes. We support organisations exhibiting at major international events. Our services include exhibition stand design and build, hospitality management, delegate registration, event technology and on-site project delivery. Our extensive and trusted global supplier network ensures consistency in quality standards, value and local delivery in line with Rapiergroup’s sustainability strategy.</p>
+                <p>Yes. We support organisations exhibiting at major international events. Our services include exhibition stand design and build, hospitality management, delegate registration, event technology and on-site project delivery. Our extensive and trusted global supplier network ensures consistency in quality standards, value and local delivery in line with Maxx Business Media ’s sustainability strategy.</p>
               </>
             ),
           },
@@ -234,7 +234,7 @@ export default function OurWorkDefenceAndAerospacePage() {
             question: 'Do you have experience in defence industry AGM event management?',
             answer: (
               <>
-                <p>Yes. Rapiergroup has experience in defence industry AGM event management, delivering high-profile annual general meetings and stakeholder events that require meticulous planning, secure delegate handling and seamless event execution. Our services span venue sourcing, registration, communications, production, content delivery and on-site management, ensuring a professional experience for shareholders, board members and attendees.</p>
+                <p>Yes. Maxx Business Media  has experience in defence industry AGM event management, delivering high-profile annual general meetings and stakeholder events that require meticulous planning, secure delegate handling and seamless event execution. Our services span venue sourcing, registration, communications, production, content delivery and on-site management, ensuring a professional experience for shareholders, board members and attendees.</p>
               </>
             ),
           },

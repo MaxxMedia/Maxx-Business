@@ -10,8 +10,8 @@ import AwardsCarouselBlock from '@/components/blocks/AwardsCarouselBlock';
 import FullWidthMediaBlock from '@/components/blocks/FullWidthMediaBlock';
 
 export const metadata: Metadata = {
-  title: 'Rapiergroup | Creating Powerful Human Experiences',
-  description: 'Rapiergroup creates powerful human experiences by connecting people and brands. We deliver events, exhibitions, virtual events and more.',
+  title: 'Maxx Business Media  | Creating Powerful Business Connections',
+  description: 'Maxx Business Media  creates powerful human experiences by connecting people and brands. We deliver events, exhibitions, virtual events and more.',
 };
 
 export default function HomePage() {
@@ -24,9 +24,8 @@ export default function HomePage() {
         videoSrc="/wp-content/uploads/2026/03/Website-1920x1080-All-Stock-LOOP-Creative-CL.mp4"
         overlayOpacity={0.45}
         wideCol
-        heading={{ level: 1, text: 'Creating Powerful Human Experiences' }}
-        description="Rapiergroup brings people together and moves brands forward. We’re an award-winning agency delivering integrated events, experiences and exhibitions across the globe."
-        cta={{ label: 'Explore our work', href: '/our-work' }}
+        heading={{ level: 1, text: 'Creating Powerful Business Connections' }}
+description="Maxx Business Media connects industries through impactful exhibitions, conferences and media, creating opportunities for business growth, innovation and global partnerships."        cta={{ label: 'Explore our work', href: '/our-work' }}
       />
       <TwoColumnsBlock
         id="block-69663a243c5c2"
@@ -35,14 +34,14 @@ export default function HomePage() {
         showDivider
         leftChildren={
           <>
-            <h2><span style={{ color: '#ffffff' }}><strong>Connecting People and Brands</strong></span></h2>
+            <h2><span style={{ color: '#ffffff' }}><strong>Connecting Industries. Building Business Relationships.</strong></span></h2>
           </>
         }
         rightChildren={
           <>
-            <p>Everything we do is designed to connect people and brands in meaningful ways. We work in partnership with our clients, taking a consultative, human-first approach to strategy and creativity. The result is experiences that engage audiences, strengthen relationships and deliver measurable impact.</p>
+            <p>At Maxx Business Media, we bring businesses, industry leaders and professionals together through impactful exhibitions, conferences and industry-focused media. We work closely with our partners to understand their goals and create platforms that encourage collaboration, showcase innovation and generate meaningful business opportunities.</p>
             <p>&nbsp;</p>
-            <p><strong>Our services bring together strategy, creative design and event delivery to create impactful brand experiences. Explore how we support clients across every stage of the journey.</strong></p>
+            <p><strong>From exhibition planning and conference management to industry media and brand promotion, our services are designed to connect businesses, strengthen industry relationships and drive growth.</strong></p>
           </>
         }
         rightNoMarginBottom
@@ -53,11 +52,11 @@ export default function HomePage() {
         heading="Our services"
         cards={[
           {
-            title: 'Integrated live experiences',
+            title: 'Exhibitions & Trade Shows',
             href: '/our-work/integrated-live-experiences',
             description: (
               <>
-                <p>Complex, multi-venue, multi-day and global, this is where we excel. We unite show management, technical direction, stage and environment design, multimedia, registration and engagement to create seamless journeys across conferences, exhibitions and social programmes. The result: a smooth production ecosystem with creative clarity, operational precision and performance tracked through accurate analytics and reporting.</p>
+                <p>We conceptualise, plan and deliver industry-focused exhibitions and trade shows that bring businesses, manufacturers, technology providers and industry professionals together. From strategic planning and exhibitor management to marketing, visitor engagement and on-ground execution, we create platforms that showcase innovation, facilitate networking and generate valuable business opportunities.</p>
               </>
             ),
             ctaLabel: 'Learn more',
@@ -68,11 +67,11 @@ export default function HomePage() {
             imageHeight: '1596',
           },
           {
-            title: 'Conferences',
+            title: 'Conferences & Summits',
             href: '/our-work/conferences',
             description: (
               <>
-                <p>Turn pivotal moments into outcomes. Rapiergroup designs and delivers conferences end to end, blending strategy, content, creative and seamless production so audiences gain clarity and direction. With integrated event production, logistics, digital registration and onsite technology, plus ISO/GDPR-aligned governance, we remove complexity and demonstrate impact through attendee tracking and outcomes-focused reporting.</p>
+                <p>We organise industry-focused conferences, summits and business forums that bring together industry leaders, experts, decision-makers and professionals. From concept development and speaker coordination to programme management, sponsorships and event execution, we deliver engaging platforms for knowledge sharing, networking, collaboration and business growth.</p>
               </>
             ),
             ctaLabel: 'Learn more',
@@ -83,11 +82,11 @@ export default function HomePage() {
             imageHeight: '1596',
           },
           {
-            title: 'Exhibitions',
+            title: 'Industry Networking & Business Forums',
             href: '/our-work/professional-exhibition-organisers',
             description: (
               <>
-                <p>Make every square metre work harder. From content and design & build to staff preparation, live management and engagement, Rapiergroup creates exhibition environments that attract and convert. Programme management, data, analytics and insights ensure alignment with commercial goals, helping you capture attention and long-term value.</p>
+                <p>We create opportunities for meaningful business connections through industry networking events, B2B meetings and business forums. By bringing manufacturers, suppliers, technology providers and decision-makers together, we encourage collaboration, strengthen industry relationships and open doors to new business opportunities.</p>
               </>
             ),
             ctaLabel: 'Learn more',
@@ -102,7 +101,7 @@ export default function HomePage() {
             href: '/our-work/events',
             description: (
               <>
-                <p>When you need a moment to deliver more, whether that’s gala dinners, celebrations, media launches, building openings, hospitality or hybrid formats, we craft experiences that connect audiences to your story and objectives. Our multidisciplinary team leads production, logistics, creative, design and digital technology, backed by rigorous project management and clear ROI measurement.</p>
+                <p>We create and organise engaging public events and consumer-focused festivals that bring communities, brands and enthusiasts together. From fitness festivals and food festivals to pet exhibitions, dog shows and lifestyle events, we deliver exciting experiences that promote participation, entertainment, brand engagement and community connections.</p>
               </>
             ),
             ctaLabel: 'Learn more',
@@ -113,11 +112,11 @@ export default function HomePage() {
             imageHeight: '1596',
           },
           {
-            title: 'Sponsorship & Activation',
+            title: 'Sponsorship & Brand Partnerships',
             href: '/our-work/sponsorship-activation',
             description: (
               <>
-                <p>Unlock revenue and amplify reach. From planning to activation, Rapiergroup builds sponsorship programmes that deliver value for partners and audiences. Integrated project management, strategy and analytics ensure clear deliverables, transparent performance and measurable return on every package.</p>
+                <p>We connect brands with the right audiences through strategic sponsorship opportunities and brand partnerships across our exhibitions, conferences and festivals. From sponsorship planning and customised packages to brand visibility, promotional activities and on-ground activation, we help partners strengthen their market presence, engage target audiences and maximise business value.</p>
               </>
             ),
             ctaLabel: 'Learn more',
@@ -132,8 +131,8 @@ export default function HomePage() {
       <ImageGalleryBlock
         id="block-69724b5c621a1"
         backgroundColor="#05010f"
-        title="Case studies"
-        subtitle="It's our simple passion and purpose, and along with our niche, connecting people and brands, it keeps us focused on what we are all about."
+        title="Our Work"
+        subtitle="We bring industries and communities together through impactful exhibitions, conferences and festivals that create connections and opportunities."
         items={[
           {
             src: '/wp-content/uploads/2026/11/Sibos26_7.jpg',
@@ -189,7 +188,7 @@ export default function HomePage() {
       <LogoCarouselBlock
         id="block-696666e05458f"
         topBorderWhite
-        title="Trusted by global brands"
+        title="Trusted by global exhibitors"
         logos={[
           { src: '/wp-content/uploads/2026/03/024.png', alt: 'BCI logo' },
           { src: '/wp-content/uploads/2026/03/023.png', alt: 'Keve logo' },
@@ -221,26 +220,28 @@ export default function HomePage() {
         id="home-single-col"
         whiteBorder
       >
-        <h3 className="text-center">We’re an award-winning agency delivering integrated events, experiences and exhibitions across the globe.</h3>
-        <h3 className="text-center"><span style={{ color: '#f2c418' }}>We create Powerful Human Experiences, Connecting People and Brands.</span></h3>
+        <h3 className="text-center">We are a leading B2B exhibition, conference and media organisation, creating impactful business platforms across industries.</h3>
+        <h3 className="text-center"><span style={{ color: '#f2c418' }}>We bring industries together, connect businesses and create opportunities for growth.
+
+</span></h3>
       </SingleColumnBlock>
       <AwardsCarouselBlock
         id="block-69666f4d8cf5d"
         backgroundColor="#05010f"
         headerChildren={
           <>
-            <h2><span style={{ color: '#ffffff' }}><strong>Awards & Recognition</strong></span></h2>
-            <p>We’re delighted to have been recognised on behalf of our team<br />{' '}and our clients for several leading global industry awards.</p>
+            <h2><span style={{ color: '#ffffff' }}><strong>Our Commitment to Excellence</strong></span></h2>
+            <p>We are driven by a passion for bringing industries and communities together through professionally organised exhibitions, conferences and festivals that create meaningful connections and business opportunities.</p>
           </>
         }
         awards={[
-          {
-            level: 'silver',
-            colorClass: 'color-silver',
-            iconUrl: '/wp-content/themes/rapier-theme/assets/img/icons/award-icon.png',
-            title: 'EcoVadis 2026',
-            subtitle: 'Rapiergroup',
-          },
+          // {
+          //   level: 'silver',
+          //   colorClass: 'color-silver',
+          //   iconUrl: '/wp-content/themes/rapier-theme/assets/img/icons/award-icon.png',
+          //   title: 'EcoVadis 2026',
+          //   subtitle: 'Maxx Business Media ',
+          // },
           {
             level: 'finalist',
             colorClass: 'color-finalist',
@@ -309,7 +310,7 @@ export default function HomePage() {
             colorClass: 'color-silver',
             iconUrl: '/wp-content/themes/rapier-theme/assets/img/icons/award-icon.png',
             title: 'EcoVadis 2024',
-            subtitle: 'Rapiergroup',
+            subtitle: 'Maxx Business Media ',
           },
           {
             level: 'Top 100 Agency',
@@ -442,11 +443,11 @@ export default function HomePage() {
         id="block-6aec8bc6799ca"
         innerBorder
         mediaType="image"
-        src="/wp-content/uploads/2026/03/Rapiergroup-team.jpg"
-        alt="Rapiergroup team members"
+        src="/wp-content/uploads/2026/03/Maxx Business Media -team.jpg"
+        alt="Maxx Business Media  team members"
         width="2048"
         height="745"
-        srcSet="/wp-content/uploads/2026/03/Rapiergroup-team.jpg 2048w"
+        srcSet="/wp-content/uploads/2026/03/Maxx Business Media -team.jpg 2048w"
         sizes="auto, (max-width: 2048px) 100vw, 2048px"
       />
       <SingleColumnBlock
@@ -454,8 +455,15 @@ export default function HomePage() {
         backgroundColor="#1e1a27"
         pb24
       >
-        <h2 className="text-center"><strong><span style={{ color: '#ffffff' }}>Why Rapiergroup</span></strong></h2>
-        <p className="text-center">Rapiergroup brings together the{' '}<strong>most talented</strong>, driven individuals in the event industry, pulling together to achieve{' '}<strong>excellence</strong>. Here, employee culture means everything. By actively and sincerely nurturing the talent that comes through our door, we foster creativity and collaboration that exceeds our clients’ expectations on the smallest and largest projects.</p>
+        <h2 className="text-center"><strong><span style={{ color: '#ffffff' }}>Why Maxx Business Media </span></strong></h2>
+        <p className="text-center">
+  Maxx Business Media combines <strong>industry knowledge</strong>,{' '}
+  <strong>creativity</strong> and <strong>professional expertise</strong> to
+  deliver impactful exhibitions, conferences and public events. Our commitment
+  to quality, strong industry relationships and customer-focused approach
+  enables us to create valuable platforms that connect businesses, engage
+  communities and drive growth.
+</p>
       </SingleColumnBlock>
       <ButtonBlock
         id="block-69ba83f05f551"

@@ -122,7 +122,7 @@ export default function AdminDashboard() {
               Sign in
             </h1>
             <p className="m-0 text-sm text-rapier-whitish/80">
-              Manage Rapiergroup news articles and careers postings.
+              Manage Maxx Business Media  news articles and careers postings.
             </p>
           </div>
 
@@ -147,7 +147,7 @@ export default function AdminDashboard() {
                 autoComplete="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="admin@rapiergroup.com"
+                placeholder="admin@Maxx Business Media .com"
                 className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-3 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
               />
             </div>

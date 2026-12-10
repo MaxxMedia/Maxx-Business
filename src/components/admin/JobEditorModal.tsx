@@ -420,7 +420,7 @@ export default function JobEditorModal({
                 type="email"
                 value={applyEmail}
                 onChange={(e) => setApplyEmail(e.target.value)}
-                placeholder="careers@rapiergroup.com"
+                placeholder="careers@Maxx Business Media .com"
                 className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
               />
             </div>

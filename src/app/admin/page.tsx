@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import AdminDashboard from '@/components/admin/AdminDashboard';
 
 export const metadata: Metadata = {
-  title: 'Admin Dashboard | Rapiergroup',
+  title: 'Admin Dashboard | Maxx Business Media ',
   description: 'MAXX Business administration dashboard for news posts and job postings.',
   robots: {
     index: false,

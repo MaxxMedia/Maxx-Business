@@ -5,8 +5,8 @@ import { CommitmentBlock, FullwidthSplitBlock } from '@/components/blocks/TwoCol
 import GlobalNetworkBlock from '@/components/blocks/GlobalNetworkBlock';
 
 export const metadata: Metadata = {
-  title: 'Sustainability | Rapiergroup\'s approach to sustainability',
-  description: 'Rapiergroup delivers sustainable events with measurable impact through responsible, ethical and environmentally focused practices.',
+  title: 'Sustainability | Maxx Business Media \'s approach to sustainability',
+  description: 'Maxx Business Media  delivers sustainable events with measurable impact through responsible, ethical and environmentally focused practices.',
 };
 
 export default function SustainabilityPage() {
@@ -34,9 +34,9 @@ export default function SustainabilityPage() {
         heading="Award-winning conferences, events and exhibits across the globe"
         body={
           <>
-            <p><strong>The Rapiergroup team is committed to integrating true environmental and socially responsible actions into every project we undertake.</strong></p>
+            <p><strong>The Maxx Business Media  team is committed to integrating true environmental and socially responsible actions into every project we undertake.</strong></p>
             <p>Working in partnership, we can leave a positive legacy from our global projects for the planet and our people by reinventing corporate events.</p>
-            <p>Rapiergroup is living up to our agency promise of accountability, with environmental impact you can track. We achieved ISO 20121 accreditation in 2016, a management system standard designed to help organisations in the events industry improve the sustainability of their event related activities, products and services.</p>
+            <p>Maxx Business Media  is living up to our agency promise of accountability, with environmental impact you can track. We achieved ISO 20121 accreditation in 2016, a management system standard designed to help organisations in the events industry improve the sustainability of their event related activities, products and services.</p>
             <p>We are EcoVadis Silver Sustainability Accredited which places us in the top 15% of companies assessed by EcoVadis, recognising our efforts in reducing our carbon footprint, promoting fair labour practices and upholding ethical business standards.</p>
             <p>We also use TRACE, the definitive carbon measurement platform for sustainable events, to provide greater transparency and accountability on the environmental impact of event activities for live, hybrid, and digital events.</p>
           </>
@@ -50,7 +50,7 @@ export default function SustainabilityPage() {
             content: (
               <>
                 <h4><span style={{ color: '#f2c418' }}>Process</span></h4>
-                <p>Embed sustainability into Rapiergroup’s business operations and processes</p>
+                <p>Embed sustainability into Maxx Business Media ’s business operations and processes</p>
               </>
             ),
           },
@@ -60,7 +60,7 @@ export default function SustainabilityPage() {
             content: (
               <>
                 <h4><span style={{ color: '#f2c418' }}>Engagement</span></h4>
-                <p>Rapiergroup will prioritise true engagement – two-way conversations, education and collaboration with the Rapiergroup ecosystem</p>
+                <p>Maxx Business Media  will prioritise true engagement – two-way conversations, education and collaboration with the Maxx Business Media  ecosystem</p>
               </>
             ),
           },
@@ -105,7 +105,7 @@ export default function SustainabilityPage() {
         }}
         body={
           <>
-            <p>Building upon this foundation, our continued purpose and passion of ‘Creating Powerful Human Experiences’ will be sustained and enable us to continue to connect people and brands on a global scale.</p>
+            <p>Building upon this foundation, our continued purpose and passion of ‘Creating Powerful Business Connections’ will be sustained and enable us to continue to connect people and brands on a global scale.</p>
             <p>Our team’s open-minded, positive approach will enable us to utilise future innovations and technology to enhance our offering while always doing the right thing for our clients, partners, teams, and the planet.</p>
             <p>We deliver and manage sustainable award-winning conferences, events and exhibits across the globe.</p>
             <p>It all starts with a conversation.</p>
@@ -116,11 +116,11 @@ export default function SustainabilityPage() {
       <GlobalNetworkBlock
         id="block-6989f5a6b8551"
         backgroundColor="#1e1a27"
-        mapImageSrc="/wp-content/uploads/2026/02/Rapiergroup_Map-1-2-1.png"
+        mapImageSrc="/wp-content/uploads/2026/02/Maxx Business Media _Map-1-2-1.png"
         mapImageAlt="World Map"
       >
         <h2><strong><span style={{ color: '#f2c418' }}>Global, local, digital and physical</span></strong></h2>
-        <p>Rapiergroup have an extensive network of global partnerships with event suppliers and associates.</p>
+        <p>Maxx Business Media  have an extensive network of global partnerships with event suppliers and associates.</p>
         <p>Our global network covers all aspects of event delivery, to include:</p>
         <ul>
           <li><p>Exhibition build</p></li>

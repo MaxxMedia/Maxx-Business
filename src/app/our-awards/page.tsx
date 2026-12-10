@@ -3,7 +3,7 @@ import HeroBanner from '@/components/blocks/HeroBanner';
 import AwardsTimelineBlock from '@/components/blocks/AwardsTimelineBlock';
 
 export const metadata: Metadata = {
-  title: 'Our awards | Rapiergroup',
+  title: 'Our awards | Maxx Business Media ',
   description: 'We\'re delighted to have been recognised on behalf of our team and our clients for several leading global industry awards.',
 };
 
@@ -15,7 +15,7 @@ export default function OurAwardsPage() {
         aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
         image={{
           src: '/wp-content/uploads/2026/03/Awards.jpg',
-          alt: 'Awards shelf in Rapiergroup office',
+          alt: 'Awards shelf in Maxx Business Media  office',
           width: '2072',
           height: '1000',
           srcSet: '/wp-content/uploads/2026/03/Awards.jpg 2072w',
@@ -56,7 +56,7 @@ export default function OurAwardsPage() {
                 tierLabel: 'SILVER',
                 hasBadgeIcon: true,
                 title: 'EcoVadis 2026',
-                subtitle: 'Rapiergroup',
+                subtitle: 'Maxx Business Media ',
               },
               {
                 specialBadgeVariant: 'finalist',
@@ -146,7 +146,7 @@ export default function OurAwardsPage() {
                 tierLabel: 'SILVER',
                 hasBadgeIcon: true,
                 title: 'EcoVadis 2024',
-                subtitle: 'Rapiergroup',
+                subtitle: 'Maxx Business Media ',
               },
               {
                 specialLabelText: 'Top 100 Agency',

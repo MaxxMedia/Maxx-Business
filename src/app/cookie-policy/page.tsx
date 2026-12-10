@@ -5,8 +5,8 @@ import SingleColumnBlock from '@/components/blocks/SingleColumnBlock';
 import TableBlock from '@/components/blocks/TableBlock';
 
 export const metadata: Metadata = {
-  title: 'Cookie Policy - Rapiergroup',
-  description: 'Learn how Rapiergroup uses cookies to improve website performance, manage preferences and collect anonymous visitor insights securely.',
+  title: 'Cookie Policy - Maxx Business Media ',
+  description: 'Learn how Maxx Business Media  uses cookies to improve website performance, manage preferences and collect anonymous visitor insights securely.',
 };
 
 export default function CookiePolicyPage() {
@@ -48,7 +48,7 @@ export default function CookiePolicyPage() {
         <p>You can at any time change or withdraw your consent from the Cookie Declaration on our website.</p>
         <p>Learn more about who we are, how you can contact us and how we process personal data in our Privacy Policy.</p>
         <p>Please state your consent ID and date when you contact us regarding your consent.</p>
-        <p>Your consent applies to the following domains: rapiergroup.com</p>
+        <p>Your consent applies to the following domains: Maxx Business Media .com</p>
         <p>Your current state: Allow all.<br />{' '}Your consent ID: DMZF4qvnZt12qFNThXi5Vg5gCPduu1FsFxsEX/MHe5bEAEPkPw3LeQ==<br />{' '}Consent date: Thursday, November 13, 2025 at 05:25:01 PM GMT</p>
         <p><Link href="/cookie-policy">Change your consent</Link>{' '}|{' '}<Link href="/cookie-policy">Withdraw your consent</Link></p>
         <p>Cookie declaration last updated on 1/29/26 by{' '}<a href="https://www.cookiebot.com/">Cookiebot</a>:</p>
@@ -73,14 +73,14 @@ export default function CookiePolicyPage() {
             <tbody>
               <tr>
                 <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p>__cf_bm [x5]</p></td>
-                <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p><a href="https://legal.hubspot.com/privacy-policy" target="_blank" rel="noopener">HubSpot</a><br />{' '}landing.rapiergroup.com<br />{' '}rapiergroup.com<br /><a href="https://vimeo.com/privacy" target="_blank" rel="noopener">Vimeo</a></p></td>
+                <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p><a href="https://legal.hubspot.com/privacy-policy" target="_blank" rel="noopener">HubSpot</a><br />{' '}landing.Maxx Business Media .com<br />{' '}Maxx Business Media .com<br /><a href="https://vimeo.com/privacy" target="_blank" rel="noopener">Vimeo</a></p></td>
                 <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p>This cookie is used to distinguish between humans and bots. This is beneficial for the website, in order to make valid reports on the use of their website.</p></td>
                 <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p>1 day</p></td>
                 <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p>HTTP Cookie</p></td>
               </tr>
               <tr>
                 <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p>_cfuvid [x5]</p></td>
-                <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p><a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare</a><br /><a href="https://legal.hubspot.com/privacy-policy" target="_blank" rel="noopener">HubSpot</a><br />{' '}landing.rapiergroup.com<br /><a href="https://vimeo.com/privacy" target="_blank" rel="noopener">Vimeo</a></p></td>
+                <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p><a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare</a><br /><a href="https://legal.hubspot.com/privacy-policy" target="_blank" rel="noopener">HubSpot</a><br />{' '}landing.Maxx Business Media .com<br /><a href="https://vimeo.com/privacy" target="_blank" rel="noopener">Vimeo</a></p></td>
                 <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p>Pending</p></td>
                 <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p>Session</p></td>
                 <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p>HTTP Cookie</p></td>
@@ -101,7 +101,7 @@ export default function CookiePolicyPage() {
               </tr>
               <tr>
                 <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p>CookieConsent [x2]</p></td>
-                <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p>landing.rapiergroup.com{' '}<a href="https://www.cookiebot.com/goto/privacy-policy/" target="_blank" rel="noopener">Cookiebot</a></p></td>
+                <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p>landing.Maxx Business Media .com{' '}<a href="https://www.cookiebot.com/goto/privacy-policy/" target="_blank" rel="noopener">Cookiebot</a></p></td>
                 <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p>Stores the user’s cookie consent state for the current domain</p></td>
                 <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p>1 year</p></td>
                 <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p>HTTP Cookie</p></td>
@@ -122,7 +122,7 @@ export default function CookiePolicyPage() {
               </tr>
               <tr>
                 <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p>wpEmojiSettingsSupports</p></td>
-                <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p>rapiergroup.com</p></td>
+                <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p>Maxx Business Media .com</p></td>
                 <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p>This cookie is part of a bundle of cookies which serve the purpose of content delivery and presentation. The cookies keep the correct state of font, blog/picture sliders, color themes and other website settings.</p></td>
                 <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p>Session</p></td>
                 <td className="border border-white/20 bg-transparent px-4 py-3 text-white"><p>HTML Local Storage</p></td>

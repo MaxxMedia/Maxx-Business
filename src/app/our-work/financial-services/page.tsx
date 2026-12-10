@@ -164,15 +164,15 @@ export default function OurWorkFinancialServicesPage() {
         heading="Frequently Asked Questions"
         items={[
           {
-            question: 'What types of financial services events does Rapiergroup deliver?',
+            question: 'What types of financial services events does Maxx Business Media  deliver?',
             answer: (
               <>
-                <p>Rapiergroup delivers conferences, leadership summits, investor events, industry forums, fintech events, exhibitions, sponsorship activations and stakeholder engagement programmes for financial institutions, payment providers and fintech organisations. These events are designed to foster meaningful conversations, strengthen relationships and deliver measurable business outcomes.</p>
+                <p>Maxx Business Media  delivers conferences, leadership summits, investor events, industry forums, fintech events, exhibitions, sponsorship activations and stakeholder engagement programmes for financial institutions, payment providers and fintech organisations. These events are designed to foster meaningful conversations, strengthen relationships and deliver measurable business outcomes.</p>
               </>
             ),
           },
           {
-            question: 'Can Rapiergroup manage events for banks, fintechs and financial institutions?',
+            question: 'Can Maxx Business Media  manage events for banks, fintechs and financial institutions?',
             answer: (
               <>
                 <p>Yes. We help global banks, payment companies, fintech organisations and financial services brands create secure, engaging and professionally managed experiences. Our team delivers conferences, exhibitions and live events that balance regulatory requirements, stakeholder expectations and business objectives.</p>
@@ -191,12 +191,12 @@ export default function OurWorkFinancialServicesPage() {
             question: 'Do you organise investor conferences and leadership summits?',
             answer: (
               <>
-                <p>Yes. Rapiergroup delivers investor events, executive leadership summits, board-level meetings and industry forums that bring together senior decision-makers. We create environments that encourage productive conversations, knowledge sharing and stakeholder engagement while maintaining the professionalism expected within the financial services sector.</p>
+                <p>Yes. Maxx Business Media  delivers investor events, executive leadership summits, board-level meetings and industry forums that bring together senior decision-makers. We create environments that encourage productive conversations, knowledge sharing and stakeholder engagement while maintaining the professionalism expected within the financial services sector.</p>
               </>
             ),
           },
           {
-            question: 'Can Rapiergroup support large-scale financial services conferences?',
+            question: 'Can Maxx Business Media  support large-scale financial services conferences?',
             answer: (
               <>
                 <p>Yes. We have experience delivering major conferences, forums and exhibitions with complex stakeholder groups, multiple content streams and international audiences. Our integrated approach combines strategy, production, registration, logistics and event technology to support clear, coordinated delivery.</p>
@@ -228,7 +228,7 @@ export default function OurWorkFinancialServicesPage() {
             ),
           },
           {
-            question: 'How does Rapiergroup support fintech event programmes?',
+            question: 'How does Maxx Business Media  support fintech event programmes?',
             answer: (
               <>
                 <p>We help fintech organisations create conferences, thought leadership events, exhibitions and customer engagement experiences that showcase innovation, generate industry conversations and connect businesses with target audiences. Our approach combines creativity, technology and operational expertise.</p>
@@ -236,10 +236,10 @@ export default function OurWorkFinancialServicesPage() {
             ),
           },
           {
-            question: 'Why choose Rapiergroup as a financial services event management agency?',
+            question: 'Why choose Maxx Business Media  as a financial services event management agency?',
             answer: (
               <>
-                <p>Rapiergroup combines event expertise with an understanding of the financial services sector. We deliver conferences, forums, exhibitions and stakeholder events that are secure, accessible, strategically aligned and focused on measurable outcomes, helping organisations build trust, strengthen relationships and enhance their reputation.</p>
+                <p>Maxx Business Media  combines event expertise with an understanding of the financial services sector. We deliver conferences, forums, exhibitions and stakeholder events that are secure, accessible, strategically aligned and focused on measurable outcomes, helping organisations build trust, strengthen relationships and enhance their reputation.</p>
               </>
             ),
           },
@@ -247,7 +247,7 @@ export default function OurWorkFinancialServicesPage() {
             question: 'How should financial services organisations choose an event management agency?',
             answer: (
               <>
-                <p>Look for relevant sector experience, strong governance, secure audience management, creative and production capability, effective event technology and a proven approach to complex delivery. Rapiergroup brings these capabilities together to support banks, fintechs and financial organisations with conferences, exhibitions and stakeholder events designed to create meaningful engagement and measurable impact.</p>
+                <p>Look for relevant sector experience, strong governance, secure audience management, creative and production capability, effective event technology and a proven approach to complex delivery. Maxx Business Media  brings these capabilities together to support banks, fintechs and financial organisations with conferences, exhibitions and stakeholder events designed to create meaningful engagement and measurable impact.</p>
               </>
             ),
           },
@@ -260,7 +260,7 @@ export default function OurWorkFinancialServicesPage() {
             ),
           },
           {
-            question: 'How does Rapiergroup’s Human First approach improve financial services events?',
+            question: 'How does Maxx Business Media ’s Human First approach improve financial services events?',
             answer: (
               <>
                 <p>Our Human First approach focuses on creating trusted, accessible and relevant experiences for customers, investors, partners and employees. We use audience insight to shape clear communications, purposeful content and intuitive event journeys, helping complex financial topics feel easier to understand while supporting the security, governance and professionalism the sector demands.</p>

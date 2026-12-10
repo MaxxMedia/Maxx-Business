@@ -52,8 +52,7 @@ export default function SiteFooter() {
         <div className="mb-12 text-white">
           <p>
             <span>
-              We deliver and manage award-winning conferences, events and exhibits across the globe. If you have an
-              upcoming brief or RFP you would like to share or discuss, it would be great to hear from you!
+              Looking to exhibit, partner with us or explore new business opportunities? We would love to hear from you. Get in touch with Maxx Business Media to discuss exhibitions, conferences, sponsorships and event collaborations. Let's create meaningful connections and opportunities together.
             </span>
           </p>
         </div>
@@ -101,29 +100,28 @@ export default function SiteFooter() {
                   </Link>
                   <address className="mb-0 font-light not-italic leading-[1.8] opacity-80">
                     <p>
-                      The Old Barn
+                      T8 & T9, Swastik Manandi Arcade
                       <br />
-                      Unit 1, Hillside Farm
+                      Subedar Chatram Road
                       <br />
-                      Pepper Hill
+                      Seshadripuram
                       <br />
-                      Great Amwell
+                      Bengaluru
                       <br />
-                      Hertfordshire
+                      560020
                       <br />
-                      SG12 9FX
-                      <br />
-                      United Kingdom
+                      India
+                                          
                     </p>
                     <p>
-                      <strong>what3words address:</strong>{' '}
+                      <strong>Find us on Google Maps</strong>{' '}
                       <a
                         className="text-white no-underline hover:underline"
-                        href="https://what3words.com/hype.funded.fuel"
+                        href="https://maps.app.goo.gl/ZGPxc4H4zc6NMYmT6"
                         target="_blank"
                         rel="noopener noreferrer"
                       >
-                        ///hype.funded.fuel
+                        ///google map
                       </a>
                     </p>
                   </address>
@@ -137,7 +135,7 @@ export default function SiteFooter() {
                         href="tel:+44(0)1920 885100"
                         className="text-white no-underline opacity-80 transition-opacity duration-300 hover:opacity-100"
                       >
-                        +44(0)1920 885100
+                        +91  9148319993
                       </a>
                     </p>
                   </div>
@@ -145,25 +143,14 @@ export default function SiteFooter() {
                   <div className="mb-4">
                     <h3 className="mb-4 text-[clamp(1.125rem,2.5vw,1.8125rem)] font-semibold">Email us</h3>
                     <p className="mb-0">
-                      <strong>New business</strong>
+                     <strong>General enquiries</strong>
                     </p>
                     <p className="mb-0">
                       <a
-                        href="mailto:newbusiness@rapiergroup.com"
+                        href="mailto:info@maxxmedia.in"
                         className="text-white no-underline opacity-80 transition-opacity duration-300 hover:opacity-100"
                       >
-                        newbusiness@rapiergroup.com
-                      </a>
-                    </p>
-                    <p className="mb-0">
-                      <strong>General enquiries</strong>
-                    </p>
-                    <p className="mb-0">
-                      <a
-                        href="mailto:enquiries@rapiergroup.com"
-                        className="text-white no-underline opacity-80 transition-opacity duration-300 hover:opacity-100"
-                      >
-                        enquiries@rapiergroup.com
+                        info@maxxmedia.in
                       </a>
                     </p>
                   </div>
@@ -174,7 +161,7 @@ export default function SiteFooter() {
                     </h3>
                     <div className="flex gap-4">
                       <a
-                        href="https://www.instagram.com/rapiergroup"
+                        href="https://www.instagram.com/maxx_business_media_pvt_ltd/"
                         className="text-white opacity-80 transition-all duration-300 hover:-translate-y-[3px] hover:opacity-100"
                         rel="noopener noreferrer"
                         aria-label="Instagram"
@@ -187,7 +174,7 @@ export default function SiteFooter() {
                         />
                       </a>
                       <a
-                        href="https://www.linkedin.com/company/rapiergroup/"
+                        href="https://www.linkedin.com/company/maxx-business-media/"
                         className="text-white opacity-80 transition-all duration-300 hover:-translate-y-[3px] hover:opacity-100"
                         rel="noopener noreferrer"
                         aria-label="Linkedin"

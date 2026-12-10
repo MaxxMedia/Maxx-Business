@@ -51,7 +51,7 @@ export default function OurWorkConferencesPage() {
         rightChildren={
           <>
             <p><span style={{ color: '#e6e6e7' }}><strong>Conferences shape strategy, build alignment and inspire action.</strong></span></p>
-            <p>With more than three decades of experience, Rapiergroup delivers conferences that combine creative clarity, operational expertise and measurable impact.</p>
+            <p>With more than three decades of experience, Maxx Business Media  delivers conferences that combine creative clarity, operational expertise and measurable impact.</p>
           </>
         }
       />
@@ -181,7 +181,7 @@ export default function OurWorkConferencesPage() {
         id="block-6989aee90018d"
         backgroundColor="#1e1a27"
       >
-        <h2 className="text-center"><span style={{ color: '#ffffff' }}>Why choose Rapiergroup?</span></h2>
+        <h2 className="text-center"><span style={{ color: '#ffffff' }}>Why choose Maxx Business Media ?</span></h2>
       </SingleColumnBlock>
       <ThreeColumnsBlock
         id="block-6967cd52f073c"
@@ -244,7 +244,7 @@ export default function OurWorkConferencesPage() {
             ),
           },
           {
-            question: 'Can Rapiergroup organise international conferences?',
+            question: 'Can Maxx Business Media  organise international conferences?',
             answer: (
               <>
                 <p>Yes. We deliver conferences across the UK, Europe and internationally, managing logistics, suppliers, speakers, delegates and production teams worldwide.</p>
@@ -252,7 +252,7 @@ export default function OurWorkConferencesPage() {
             ),
           },
           {
-            question: 'What types of conferences does Rapiergroup deliver?',
+            question: 'What types of conferences does Maxx Business Media  deliver?',
             answer: (
               <>
                 <p>We organise leadership conferences, association congresses, annual meetings, dealer conferences, product launches, customer conferences and global summits.</p>
@@ -268,7 +268,7 @@ export default function OurWorkConferencesPage() {
             ),
           },
           {
-            question: 'Can Rapiergroup manage hybrid and virtual conferences?',
+            question: 'Can Maxx Business Media  manage hybrid and virtual conferences?',
             answer: (
               <>
                 <p>Yes. We integrate virtual and hybrid event solutions including live streaming, audience interaction, on-demand content and event platforms.</p>
@@ -284,7 +284,7 @@ export default function OurWorkConferencesPage() {
             ),
           },
           {
-            question: 'Can Rapiergroup support conference content and speaker management?',
+            question: 'Can Maxx Business Media  support conference content and speaker management?',
             answer: (
               <>
                 <p>Yes. We can support agenda development, speaker liaison, presentation management, rehearsals, production planning and content delivery, helping create a coherent programme that keeps delegates informed and engaged.</p>
@@ -300,7 +300,7 @@ export default function OurWorkConferencesPage() {
             ),
           },
           {
-            question: 'Why choose Rapiergroup as your conference organiser?',
+            question: 'Why choose Maxx Business Media  as your conference organiser?',
             answer: (
               <>
                 <p>With more than three decades of experience, ISO-accredited processes and specialist delivery, we help organisations deliver conferences that support engagement and measurable outcomes.</p>
@@ -308,7 +308,7 @@ export default function OurWorkConferencesPage() {
             ),
           },
           {
-            question: 'How does Rapiergroup’s Human First approach improve conferences?',
+            question: 'How does Maxx Business Media ’s Human First approach improve conferences?',
             answer: (
               <>
                 <p>Our Human First approach begins with the people attending, speaking and contributing. We shape content, communications, technology and the delegate journey around their needs, removing unnecessary friction and creating opportunities for meaningful participation, connection and learning throughout the conference.</p>

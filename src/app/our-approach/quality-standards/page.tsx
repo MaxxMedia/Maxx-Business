@@ -4,8 +4,8 @@ import HeroBanner from '@/components/blocks/HeroBanner';
 import SingleColumnBlock from '@/components/blocks/SingleColumnBlock';
 
 export const metadata: Metadata = {
-  title: 'Quality Standards - Rapiergroup',
-  description: 'Learn how Rapiergroup maintains the highest quality standards, ensuring consistency, compliance and excellence across every event, exhibition and experience.',
+  title: 'Quality Standards - Maxx Business Media ',
+  description: 'Learn how Maxx Business Media  maintains the highest quality standards, ensuring consistency, compliance and excellence across every event, exhibition and experience.',
 };
 
 export default function OurApproachQualityStandardsPage() {
@@ -31,7 +31,7 @@ export default function OurApproachQualityStandardsPage() {
         backgroundColor="#1e1a27"
       >
         <h1><span style={{ color: '#ffffff' }}><strong>A leader in the field of quality</strong></span></h1>
-        <p>Rapiergroup is committed to helping both our event and exhibitor clients as well as our suppliers comply with the regulations and ensure that processes are effective whilst not unnecessarily complicated.</p>
+        <p>Maxx Business Media  is committed to helping both our event and exhibitor clients as well as our suppliers comply with the regulations and ensure that processes are effective whilst not unnecessarily complicated.</p>
         <p>Whilst uptake across the industry has been mixed, we pride ourselves as a leader in this field and have taken the decision to apply the principles of the regulations to all of our projects across the globe, with the aim to continually raise the standards within the industry.</p>
         <h2><span style={{ color: '#ffffff' }}>We’re proud to have achieved and maintained six ISO quality standards</span></h2>
         <ul>

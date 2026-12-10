@@ -13,8 +13,8 @@ import ProjectGridBlock from '@/components/blocks/ProjectGridBlock';
 import LogoCarouselBlock from '@/components/blocks/LogoCarouselBlock';
 
 export const metadata: Metadata = {
-  title: 'Event Sponsorship Activation & Brand Experiences | Rapiergroup',
-  description: 'See how Rapiergroup brings sponsorships to life with innovative event strategies, experiential marketing and creative content that connects brands and people.',
+  title: 'Event Sponsorship Activation & Brand Experiences | Maxx Business Media ',
+  description: 'See how Maxx Business Media  brings sponsorships to life with innovative event strategies, experiential marketing and creative content that connects brands and people.',
 };
 
 export default function OurWorkSponsorshipActivationPage() {
@@ -172,7 +172,7 @@ export default function OurWorkSponsorshipActivationPage() {
         id="block-6989aee90018d"
         backgroundColor="#1e1a27"
       >
-        <h2 className="text-center"><span style={{ color: '#ffffff' }}>Why Choose Rapiergroup for Sponsorship?</span></h2>
+        <h2 className="text-center"><span style={{ color: '#ffffff' }}>Why Choose Maxx Business Media  for Sponsorship?</span></h2>
       </SingleColumnBlock>
       <ThreeColumnsBlock
         id="block-6967cd52f073c"
@@ -243,7 +243,7 @@ export default function OurWorkSponsorshipActivationPage() {
             ),
           },
           {
-            question: 'Can Rapiergroup help secure event sponsors?',
+            question: 'Can Maxx Business Media  help secure event sponsors?',
             answer: (
               <>
                 <p>Yes. We support sponsorship strategy, package creation, prospect identification, sales support and sponsor relationship management.</p>
@@ -259,7 +259,7 @@ export default function OurWorkSponsorshipActivationPage() {
             ),
           },
           {
-            question: 'Can Rapiergroup manage sponsorship rights and fulfilment?',
+            question: 'Can Maxx Business Media  manage sponsorship rights and fulfilment?',
             answer: (
               <>
                 <p>Yes. We can coordinate sponsorship assets, approvals, delivery deadlines, brand requirements and on-site fulfilment, helping organisers and sponsors understand what has been agreed and ensuring commitments are delivered consistently.</p>
@@ -283,7 +283,7 @@ export default function OurWorkSponsorshipActivationPage() {
             ),
           },
           {
-            question: 'Why choose Rapiergroup for sponsorship activation?',
+            question: 'Why choose Maxx Business Media  for sponsorship activation?',
             answer: (
               <>
                 <p>We combine commercial expertise, creative thinking and operational delivery to create sponsorship programmes that provide meaningful value for sponsors, organisers and audiences.</p>
@@ -291,7 +291,7 @@ export default function OurWorkSponsorshipActivationPage() {
             ),
           },
           {
-            question: 'How does Rapiergroup’s Human First approach make sponsorship activations more effective?',
+            question: 'How does Maxx Business Media ’s Human First approach make sponsorship activations more effective?',
             answer: (
               <>
                 <p>Our Human First approach begins with the value an activation should create for the audience, not simply the exposure it should generate for the sponsor. By aligning audience needs with sponsor objectives, we create relevant interactions that people choose to engage with, helping build stronger connections, better brand recall and more meaningful results.</p>

@@ -47,7 +47,7 @@ export default function NewsEditorModal({
   const [badge, setBadge] = useState(post?.badge ?? 'NEWS');
   const [status, setStatus] = useState<PostStatus>(post?.status ?? 'DRAFT');
   const [featured, setFeatured] = useState(post?.featured ?? false);
-  const [author, setAuthor] = useState(post?.author ?? 'Rapiergroup');
+  const [author, setAuthor] = useState(post?.author ?? 'Maxx Business Media ');
   const [publishedAt, setPublishedAt] = useState(
     post ? toDatetimeLocalValue(post.publishedAt) : toDatetimeLocalValue(new Date().toISOString())
   );
@@ -319,7 +319,7 @@ export default function NewsEditorModal({
                 type="text"
                 value={author}
                 onChange={(e) => setAuthor(e.target.value)}
-                placeholder="Rapiergroup"
+                placeholder="Maxx Business Media "
                 className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
               />
             </div>

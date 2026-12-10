@@ -4,7 +4,7 @@ import WorkGridBlock from '@/components/blocks/WorkGridBlock';
 import LogoCarouselBlock from '@/components/blocks/LogoCarouselBlock';
 
 export const metadata: Metadata = {
-  title: 'Our Work | Rapiergroup - See Our Work Around The World',
+  title: 'Our Work | Maxx Business Media  - See Our Work Around The World',
   description: 'See examples of our work from around the world. From major exhibitions to corporate conferences, in various industries. Learn more about our work here.',
 };
 
@@ -15,11 +15,11 @@ export default function OurWorkPage() {
         id="block-696e663bd1ea1"
         aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
         image={{
-          src: '/wp-content/uploads/2026/03/Rapiergroup_Services.jpg',
+          src: '/wp-content/uploads/2026/03/Maxx Business Media _Services.jpg',
           alt: 'Sibos closing event',
           width: '2072',
           height: '1000',
-          srcSet: '/wp-content/uploads/2026/03/Rapiergroup_Services.jpg 2072w',
+          srcSet: '/wp-content/uploads/2026/03/Maxx Business Media _Services.jpg 2072w',
           sizes: '100vw',
         }}
         overlayOpacity={0.7}
@@ -56,13 +56,13 @@ export default function OurWorkPage() {
           {
             slug: 'denza-flash-charging-showcase',
             title: 'DENZA Flash Charging Showcase',
-            cardImage: '/wp-content/uploads/2026/07/DENZA-Rapiergroup-Flash-Charging-4-1024x676.jpg',
+            cardImage: '/wp-content/uploads/2026/07/DENZA-Maxx Business Media -Flash-Charging-4-1024x676.jpg',
             cardAlt: 'DENZA cars and a FLASH charger outside',
           },
           {
             slug: 'alk-at-eaaci-2026',
             title: 'ALK at EAACI',
-            cardImage: '/wp-content/uploads/2026/06/ALK-EAACI-Rapiergroup-6-1024x676.jpg',
+            cardImage: '/wp-content/uploads/2026/06/ALK-EAACI-Maxx Business Media -6-1024x676.jpg',
             cardAlt: 'ALK Eaaci Rapier Group',
           },
           {

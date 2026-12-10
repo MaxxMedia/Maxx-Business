@@ -126,15 +126,15 @@ export default function OurWorkTechnologyPage() {
         heading="Frequently Asked Questions"
         items={[
           {
-            question: 'What types of technology events does Rapiergroup deliver?',
+            question: 'What types of technology events does Maxx Business Media  deliver?',
             answer: (
               <>
-                <p>Rapiergroup delivers technology conferences, user events, partner summits, product launches, industry forums, exhibitions, customer events and experiential brand activations. We help technology organisations bring complex innovations to life through engaging experiences that connect with customers, partners and stakeholders.</p>
+                <p>Maxx Business Media  delivers technology conferences, user events, partner summits, product launches, industry forums, exhibitions, customer events and experiential brand activations. We help technology organisations bring complex innovations to life through engaging experiences that connect with customers, partners and stakeholders.</p>
               </>
             ),
           },
           {
-            question: 'Can Rapiergroup manage global technology conferences and events?',
+            question: 'Can Maxx Business Media  manage global technology conferences and events?',
             answer: (
               <>
                 <p>Yes. We manage technology events across the UK and internationally, supporting clients with event strategy, venue sourcing, registration, production, content delivery, audience engagement and logistics for programmes of all sizes</p>
@@ -158,7 +158,7 @@ export default function OurWorkTechnologyPage() {
             ),
           },
           {
-            question: 'Can Rapiergroup deliver hybrid and virtual technology events?',
+            question: 'Can Maxx Business Media  deliver hybrid and virtual technology events?',
             answer: (
               <>
                 <p>Yes. We combine physical events with digital experiences including live streaming, virtual content delivery, networking tools and on-demand access, helping technology organisations reach global audiences.</p>
@@ -190,10 +190,10 @@ export default function OurWorkTechnologyPage() {
             ),
           },
           {
-            question: 'Why choose Rapiergroup as a technology event agency?',
+            question: 'Why choose Maxx Business Media  as a technology event agency?',
             answer: (
               <>
-                <p>Rapiergroup combines strategic thinking, creative expertise, event technology and specialist delivery to help technology brands engage audiences, demonstrate innovation and achieve measurable business outcomes.</p>
+                <p>Maxx Business Media  combines strategic thinking, creative expertise, event technology and specialist delivery to help technology brands engage audiences, demonstrate innovation and achieve measurable business outcomes.</p>
               </>
             ),
           },
@@ -201,12 +201,12 @@ export default function OurWorkTechnologyPage() {
             question: 'How should I choose an event agency for a technology conference or product launch?',
             answer: (
               <>
-                <p>Look for an agency with relevant sector experience, strong creative and technical capabilities, robust project management and evidence that it can deliver the required format and scale. Rapiergroup brings these disciplines together to create technology conferences, exhibitions and launch events focused on audience engagement and measurable business outcomes.</p>
+                <p>Look for an agency with relevant sector experience, strong creative and technical capabilities, robust project management and evidence that it can deliver the required format and scale. Maxx Business Media  brings these disciplines together to create technology conferences, exhibitions and launch events focused on audience engagement and measurable business outcomes.</p>
               </>
             ),
           },
           {
-            question: 'How does Rapiergroup’s Human First approach shape technology events?',
+            question: 'How does Maxx Business Media ’s Human First approach shape technology events?',
             answer: (
               <>
                 <p>Our Human First approach ensures technology supports the experience rather than becoming the experience. We start with the needs, behaviours and expectations of the audience, then use creative thinking, content and technology to make complex ideas easier to understand, interactions more intuitive and every touchpoint more meaningful.</p>

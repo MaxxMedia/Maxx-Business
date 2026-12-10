@@ -11,8 +11,8 @@ import AwardsCarouselBlock from '@/components/blocks/AwardsCarouselBlock';
 import TestimonialBlock from '@/components/blocks/TestimonialBlock';
 
 export const metadata: Metadata = {
-  title: 'Our Approach | Rapiergroup - What makes us unique?',
-  description: 'Explore how Rapiergroup delivers measurable results through honest, agile strategy and proven event delivery processes.',
+  title: 'Our Approach | Maxx Business Media  - What makes us unique?',
+  description: 'Explore how Maxx Business Media  delivers measurable results through honest, agile strategy and proven event delivery processes.',
 };
 
 export default function OurApproachPage() {
@@ -23,7 +23,7 @@ export default function OurApproachPage() {
         aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
         image={{
           src: '/wp-content/uploads/2026/02/image-9.png',
-          alt: 'Rapiergroup team at an event',
+          alt: 'Maxx Business Media  team at an event',
           width: '1728',
           height: '901',
           srcSet: '/wp-content/uploads/2026/02/image-9.png 1728w',
@@ -204,7 +204,7 @@ export default function OurApproachPage() {
         backgroundColor="#05010f"
         leftChildren={
           <>
-            <p>At Rapiergroup, we believe that great delivery starts with understanding — not assumptions. While selecting the right talent matters, it’s our collective approach, behaviours and mindset that shape strong relationships and successful outcomes.</p>
+            <p>At Maxx Business Media , we believe that great delivery starts with understanding — not assumptions. While selecting the right talent matters, it’s our collective approach, behaviours and mindset that shape strong relationships and successful outcomes.</p>
             <p>We take the time to understand your business, your customers and the wider context of your objectives. Without this insight, it’s impossible to build teams with the skills, consistency and depth required to deliver with confidence.</p>
           </>
         }
@@ -295,8 +295,8 @@ export default function OurApproachPage() {
             content: (
               <>
                 <h3>Sustainability</h3>
-                <p><span style={{ color: '#cdcccf' }}>Rapiergroup is dedicated to a sustainable future for the events and exhibition industry. We have worked with isla, an independent body founded by events professionals and industry leaders to implement our own sustainability strategy. isla brings together expertise from across the entire events sector and empowers agencies with the confidence, knowledge, and resources needed to confidently and consistently deliver sustainable events.</span></p>
-                <p><span style={{ color: '#cdcccf' }}>Rapiergroup is using{' '}<strong>TRACE</strong>, the definitive carbon measurement platform for sustainable events, powered by isla, the industry body driving events to a net zero future.</span></p>
+                <p><span style={{ color: '#cdcccf' }}>Maxx Business Media  is dedicated to a sustainable future for the events and exhibition industry. We have worked with isla, an independent body founded by events professionals and industry leaders to implement our own sustainability strategy. isla brings together expertise from across the entire events sector and empowers agencies with the confidence, knowledge, and resources needed to confidently and consistently deliver sustainable events.</span></p>
+                <p><span style={{ color: '#cdcccf' }}>Maxx Business Media  is using{' '}<strong>TRACE</strong>, the definitive carbon measurement platform for sustainable events, powered by isla, the industry body driving events to a net zero future.</span></p>
               </>
             ),
           },
@@ -307,7 +307,7 @@ export default function OurApproachPage() {
             content: (
               <>
                 <h3 className="text-left">Quality standards</h3>
-                <p className="text-left"><span style={{ color: '#cdcccf' }}>Rapiergroup is committed to helping both our event and exhibitor clients as well as our suppliers comply with the regulations and ensure that processes are effective whilst not unnecessarily complicated.</span></p>
+                <p className="text-left"><span style={{ color: '#cdcccf' }}>Maxx Business Media  is committed to helping both our event and exhibitor clients as well as our suppliers comply with the regulations and ensure that processes are effective whilst not unnecessarily complicated.</span></p>
                 <Link href="/our-approach/quality-standards" className="inline-block cursor-pointer rounded-full px-6 py-[0.375rem] lg:px-8 text-center text-[1.1875rem] leading-[1.5] no-underline transition-all duration-150 border border-rapier-purple bg-transparent text-white hover:bg-rapier-purple min-w-[200px]">Find out more about our ISO standards ›</Link>
               </>
             ),
@@ -329,7 +329,7 @@ export default function OurApproachPage() {
             colorClass: 'color-silver',
             iconUrl: '/wp-content/themes/rapier-theme/assets/img/icons/award-icon.png',
             title: 'EcoVadis 2026',
-            subtitle: 'Rapiergroup',
+            subtitle: 'Maxx Business Media ',
           },
           {
             level: 'finalist',
@@ -399,7 +399,7 @@ export default function OurApproachPage() {
             colorClass: 'color-silver',
             iconUrl: '/wp-content/themes/rapier-theme/assets/img/icons/award-icon.png',
             title: 'EcoVadis 2024',
-            subtitle: 'Rapiergroup',
+            subtitle: 'Maxx Business Media ',
           },
           {
             level: 'Top 100 Agency',
@@ -536,21 +536,21 @@ export default function OurApproachPage() {
           {
             photoSrc: '/wp-content/uploads/2026/03/Cisco-Live-World-of-Solutions-7.jpg',
             photoAlt: 'Exhibition stands at Cisco World of Solutions',
-            quote: 'The strength of the Rapiergroup team not only lies in their creativity but also on the work ethic and professionalism. I strongly recommend them to anyone who is looking to take their event to the next level.',
+            quote: 'The strength of the Maxx Business Media  team not only lies in their creativity but also on the work ethic and professionalism. I strongly recommend them to anyone who is looking to take their event to the next level.',
             clientName: 'Marketing Manager',
             clientCompany: 'Cisco Live World of Solutions​',
           },
           {
             photoSrc: '/wp-content/uploads/2026/03/PRI-in-Person-3.jpg',
             photoAlt: 'PRI in Person',
-            quote: 'You really get a sense of being in safe hands when working with Rapiergroup and I would not hesitate in recommending them to any event planner.',
+            quote: 'You really get a sense of being in safe hands when working with Maxx Business Media  and I would not hesitate in recommending them to any event planner.',
             clientName: 'Event Director',
             clientTitle: 'Principles for Responsible Investment',
           },
           {
             photoSrc: '/wp-content/uploads/2026/03/Motability-2.jpg',
             photoAlt: 'Motability Scheme Live',
-            quote: 'Working with Rapiergroup has elevated our programme through organised, engaging events, professional attention to detail, and proactive partnership that creates meaningful, accessible experiences.',
+            quote: 'Working with Maxx Business Media  has elevated our programme through organised, engaging events, professional attention to detail, and proactive partnership that creates meaningful, accessible experiences.',
             clientName: 'Events and Marketing Manager',
             clientTitle: 'Motability Operations',
           },

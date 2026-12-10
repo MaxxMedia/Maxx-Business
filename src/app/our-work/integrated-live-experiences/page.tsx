@@ -13,8 +13,8 @@ import ProjectGridBlock from '@/components/blocks/ProjectGridBlock';
 import LogoCarouselBlock from '@/components/blocks/LogoCarouselBlock';
 
 export const metadata: Metadata = {
-  title: 'Integrated Live Experiences | Rapiergroup',
-  description: 'Discover how Rapiergroup creates integrated experiences that connect brands with audiences through seamless, multi-channel marketing and communications.',
+  title: 'Integrated Live Experiences | Maxx Business Media ',
+  description: 'Discover how Maxx Business Media  creates integrated experiences that connect brands with audiences through seamless, multi-channel marketing and communications.',
 };
 
 export default function OurWorkIntegratedLiveExperiencesPage() {
@@ -51,7 +51,7 @@ export default function OurWorkIntegratedLiveExperiencesPage() {
         rightChildren={
           <>
             <p><strong>Integrated Live Experiences are where creative ambition meets operational rigour.</strong></p>
-            <p>Rapiergroup specialises in turning complex, multi‑venue, multi‑day and global briefs into connected, high‑impact experiences that engage audiences and deliver measurable results.</p>
+            <p>Maxx Business Media  specialises in turning complex, multi‑venue, multi‑day and global briefs into connected, high‑impact experiences that engage audiences and deliver measurable results.</p>
           </>
         }
       />
@@ -202,7 +202,7 @@ export default function OurWorkIntegratedLiveExperiencesPage() {
         id="block-6989aee90018d"
         backgroundColor="#1e1a27"
       >
-        <h2 className="text-center"><span style={{ color: '#ffffff' }}>Why choose Rapiergroup?</span></h2>
+        <h2 className="text-center"><span style={{ color: '#ffffff' }}>Why choose Maxx Business Media ?</span></h2>
       </SingleColumnBlock>
       <ThreeColumnsBlock
         id="block-6967cd52f073c"
@@ -274,7 +274,7 @@ export default function OurWorkIntegratedLiveExperiencesPage() {
             ),
           },
           {
-            question: 'Can Rapiergroup manage large-scale international live experiences?',
+            question: 'Can Maxx Business Media  manage large-scale international live experiences?',
             answer: (
               <>
                 <p>Yes. We deliver complex multi-day, multi-venue and international programmes, supported by a global supplier network and experienced project teams.</p>
@@ -282,7 +282,7 @@ export default function OurWorkIntegratedLiveExperiencesPage() {
             ),
           },
           {
-            question: 'How does Rapiergroup measure the success of a live experience?',
+            question: 'How does Maxx Business Media  measure the success of a live experience?',
             answer: (
               <>
                 <p>We measure attendee engagement, participation, lead generation, sustainability performance, audience satisfaction and business outcomes, providing detailed post-event reporting and recommendations.</p>
@@ -298,15 +298,15 @@ export default function OurWorkIntegratedLiveExperiencesPage() {
             ),
           },
           {
-            question: 'Why choose Rapiergroup for integrated live experiences?',
+            question: 'Why choose Maxx Business Media  for integrated live experiences?',
             answer: (
               <>
-                <p>Clients choose Rapiergroup because we bring strategy, creativity, technology and delivery together under one team, ensuring consistency, efficiency and measurable results.</p>
+                <p>Clients choose Maxx Business Media  because we bring strategy, creativity, technology and delivery together under one team, ensuring consistency, efficiency and measurable results.</p>
               </>
             ),
           },
           {
-            question: 'How does Rapiergroup manage an integrated live experience from brief to delivery?',
+            question: 'How does Maxx Business Media  manage an integrated live experience from brief to delivery?',
             answer: (
               <>
                 <p>We bring strategy, creative, production, technology and logistics together within one coordinated project team. This creates clear accountability, consistent decision-making and a connected attendee journey from initial planning through to post-event evaluation.</p>
@@ -322,7 +322,7 @@ export default function OurWorkIntegratedLiveExperiencesPage() {
             ),
           },
           {
-            question: 'How does Rapiergroup’s Human First approach shape integrated live experiences?',
+            question: 'How does Maxx Business Media ’s Human First approach shape integrated live experiences?',
             answer: (
               <>
                 <p>Our Human First approach starts with what audiences need to think, feel and do, then connects strategy, creative, production, technology and delivery around that journey. This ensures every touchpoint works together with purpose, creating experiences that feel coherent, intuitive and relevant rather than simply combining multiple services.</p>

@@ -54,7 +54,7 @@ export function NewsletterSubscribePanel({
               {noteHeading}
             </h4>
             <p className="m-0 mb-2.5">
-              Rapiergroup uses the contact information you provide to us to contact you about our products and
+              Maxx Business Media  uses the contact information you provide to us to contact you about our products and
               services. You may unsubscribe from these communications at any time. For information on how to
               unsubscribe, as well as our privacy practices and commitment to protecting your privacy, please
               review our{' '}
@@ -108,7 +108,7 @@ function NewsCardImage({ src, alt }: { src?: string; alt: string }) {
     >
       <div className="absolute inset-0 flex items-center justify-center opacity-25">
         <span className="font-[Mulish,sans-serif] text-sm font-semibold tracking-[0.22em] text-white uppercase">
-          Rapiergroup
+          Maxx Business Media 
         </span>
       </div>
     </div>
