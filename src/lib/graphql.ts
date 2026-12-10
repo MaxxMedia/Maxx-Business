@@ -25,15 +25,23 @@ export class GraphQLError extends Error {
   }
 }
 
+const DEFAULT_GRAPHQL_ENDPOINT = 'http://localhost:4000/graphql';
+
+function normalizeGraphQLEndpoint(raw?: string): string {
+  const cleaned = (raw ?? '').trim().replace(/\/+$/, '');
+  if (!cleaned) {
+    return DEFAULT_GRAPHQL_ENDPOINT;
+  }
+  return cleaned.toLowerCase().endsWith('/graphql') ? cleaned : `${cleaned}/graphql`;
+}
+
 export function getGraphQLEndpoint(): string {
   if (typeof window === 'undefined') {
-    return (
-      process.env.GRAPHQL_API_URL ||
-      process.env.NEXT_PUBLIC_GRAPHQL_URL ||
-      'http://localhost:4000/graphql'
+    return normalizeGraphQLEndpoint(
+      process.env.GRAPHQL_API_URL?.trim() || process.env.NEXT_PUBLIC_GRAPHQL_URL
     );
   }
-  return process.env.NEXT_PUBLIC_GRAPHQL_URL || 'http://localhost:4000/graphql';
+  return normalizeGraphQLEndpoint(process.env.NEXT_PUBLIC_GRAPHQL_URL);
 }
 
 export interface GraphQLRequestOptions {

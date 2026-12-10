@@ -176,15 +176,23 @@ export class AdminApiError extends Error {
   }
 }
 
+const DEFAULT_GRAPHQL_ENDPOINT = 'http://localhost:4000/graphql';
+
+function normalizeGraphqlEndpoint(raw?: string): string {
+  const cleaned = (raw ?? '').trim().replace(/\/+$/, '');
+  if (!cleaned) {
+    return DEFAULT_GRAPHQL_ENDPOINT;
+  }
+  return cleaned.toLowerCase().endsWith('/graphql') ? cleaned : `${cleaned}/graphql`;
+}
+
 function getGraphqlEndpoint(): string {
   if (typeof window === 'undefined') {
-    return (
-      process.env.GRAPHQL_API_URL ||
-      process.env.NEXT_PUBLIC_GRAPHQL_URL ||
-      'http://localhost:4000/graphql'
+    return normalizeGraphqlEndpoint(
+      process.env.GRAPHQL_API_URL?.trim() || process.env.NEXT_PUBLIC_GRAPHQL_URL
     );
   }
-  return process.env.NEXT_PUBLIC_GRAPHQL_URL || 'http://localhost:4000/graphql';
+  return normalizeGraphqlEndpoint(process.env.NEXT_PUBLIC_GRAPHQL_URL);
 }
 
 export function getAdminToken(): string | null {

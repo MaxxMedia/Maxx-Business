@@ -1,0 +1,9 @@
+export { default as HomeAwardsSection } from './HomeAwardsSection';
+export { default as HomeExhibitorsSection } from './HomeExhibitorsSection';
+export { default as HomeHeroSection } from './HomeHeroSection';
+export { default as HomeIntroSection } from './HomeIntroSection';
+export { default as HomeMissionStatementSection } from './HomeMissionStatementSection';
+export { default as HomeServicesSection } from './HomeServicesSection';
+export { default as HomeTeamMediaSection } from './HomeTeamMediaSection';
+export { default as HomeWhyMaxxSection } from './HomeWhyMaxxSection';
+export { default as HomeWorkSection } from './HomeWorkSection';
