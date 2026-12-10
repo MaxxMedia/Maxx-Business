@@ -1,14 +1,32 @@
 import type { Metadata } from 'next';
-import { NEWS } from '@/lib/site-data';
 import HeroBanner from '@/components/blocks/HeroBanner';
-import BlogListingBlock from '@/components/blocks/BlogListingBlock';
+import BlogListingBlock, { NewsletterSubscribePanel } from '@/components/blocks/BlogListingBlock';
+import { fetchFeaturedNewsPost, fetchNewsCategories, fetchNewsPosts } from '@/lib/api';
+import NewsBackendNotice from '@/app/news/_components/NewsBackendNotice';
+
+export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
   title: 'News - Rapiergroup',
-  description: 'Latest news, insights and updates from Rapiergroup – a global creative agency delivering award‑winning events, exhibitions and live experiences.',
+  description:
+    'Latest news, insights and updates from Rapiergroup – a global creative agency delivering award‑winning events, exhibitions and live experiences.',
 };
 
-export default function NewsPage() {
+export default async function NewsPage() {
+  const [featuredRes, categoriesRes] = await Promise.all([
+    fetchFeaturedNewsPost(),
+    fetchNewsCategories(),
+  ]);
+
+  const featuredPost = featuredRes.data ?? undefined;
+  const postsRes = await fetchNewsPosts({
+    page: 1,
+    pageSize: 6,
+    excludeSlug: featuredPost?.slug,
+  });
+
+  const isUnavailable = featuredRes.backendUnavailable || postsRes.backendUnavailable;
+
   return (
     <main>
       <HeroBanner
@@ -26,11 +44,22 @@ export default function NewsPage() {
         wideCol
         heading={{ level: 1, text: 'News & insights' }}
       />
-      <BlogListingBlock
-        featuredPost={NEWS[0]}
-        initialPosts={NEWS.slice(1, 7)}
-        showNewsletter
-      />
+
+      {isUnavailable || !postsRes.data ? (
+        <>
+          <NewsBackendNotice />
+          <NewsletterSubscribePanel />
+        </>
+      ) : (
+        <BlogListingBlock
+          featuredPost={featuredPost}
+          initialPosts={postsRes.data.items}
+          initialPage={postsRes.data.page}
+          hasMore={postsRes.data.hasNextPage}
+          categories={categoriesRes.data ?? []}
+          showNewsletter
+        />
+      )}
     </main>
   );
 }

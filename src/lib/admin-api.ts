@@ -1,0 +1,715 @@
+import type { RichNode } from '@/lib/block-types';
+
+export const ADMIN_TOKEN_STORAGE_KEY = 'maxx_admin_token';
+
+export type PostStatus = 'DRAFT' | 'PUBLISHED' | 'ARCHIVED';
+
+export type EmploymentType =
+  | 'FULL_TIME'
+  | 'PART_TIME'
+  | 'CONTRACT'
+  | 'FREELANCE'
+  | 'INTERNSHIP';
+
+export interface AdminUser {
+  id: string;
+  email: string;
+  name: string;
+  role: string;
+}
+
+export interface AuthPayload {
+  accessToken: string;
+  user: AdminUser;
+}
+
+export interface AdminNewsPost {
+  id: string;
+  slug: string;
+  title: string;
+  metaTitle?: string | null;
+  metaDescription?: string | null;
+  badge: string;
+  category: string;
+  tags: string[];
+  author?: string | null;
+  coverImage?: string | null;
+  excerpt?: string | null;
+  body: RichNode[];
+  publishedAt: string;
+  dateFormatted: string;
+  status: PostStatus;
+  featured: boolean;
+  relatedSlugs: string[];
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface PaginatedAdminNewsPosts {
+  items: AdminNewsPost[];
+  total: number;
+  page: number;
+  pageSize: number;
+  totalPages: number;
+  hasNextPage: boolean;
+  hasPrevPage: boolean;
+}
+
+export interface CreateNewsPostInput {
+  title: string;
+  slug?: string;
+  metaTitle?: string;
+  metaDescription?: string;
+  badge?: string;
+  category?: string;
+  tags?: string[];
+  author?: string;
+  coverImage?: string;
+  excerpt?: string;
+  body: RichNode[];
+  publishedAt?: string;
+  dateFormatted?: string;
+  status?: PostStatus;
+  featured?: boolean;
+  relatedSlugs?: string[];
+}
+
+export type UpdateNewsPostInput = {
+  title?: string;
+  slug?: string;
+  metaTitle?: string | null;
+  metaDescription?: string | null;
+  badge?: string;
+  category?: string;
+  tags?: string[];
+  author?: string | null;
+  coverImage?: string | null;
+  excerpt?: string | null;
+  body?: RichNode[];
+  publishedAt?: string;
+  dateFormatted?: string | null;
+  status?: PostStatus;
+  featured?: boolean;
+  relatedSlugs?: string[];
+};
+
+export interface AdminJobPosting {
+  id: string;
+  slug: string;
+  title: string;
+  department: string;
+  location: string;
+  employmentType: EmploymentType;
+  workplaceType: string;
+  salaryRange?: string | null;
+  summary: string;
+  description: string;
+  requirements: string[];
+  benefits: string[];
+  applyUrl?: string | null;
+  applyEmail?: string | null;
+  isActive: boolean;
+  featured: boolean;
+  publishedAt: string;
+  closingDate?: string | null;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface PaginatedAdminJobPostings {
+  items: AdminJobPosting[];
+  total: number;
+  page: number;
+  pageSize: number;
+  totalPages: number;
+}
+
+export interface CreateJobPostingInput {
+  title: string;
+  slug?: string;
+  department: string;
+  location: string;
+  employmentType: EmploymentType;
+  workplaceType?: string;
+  salaryRange?: string;
+  summary: string;
+  description: string;
+  requirements?: string[];
+  benefits?: string[];
+  applyUrl?: string;
+  applyEmail?: string;
+  isActive?: boolean;
+  featured?: boolean;
+  publishedAt?: string;
+  closingDate?: string;
+}
+
+export type UpdateJobPostingInput = {
+  title?: string;
+  slug?: string;
+  department?: string;
+  location?: string;
+  employmentType?: EmploymentType;
+  workplaceType?: string;
+  salaryRange?: string | null;
+  summary?: string;
+  description?: string;
+  requirements?: string[];
+  benefits?: string[];
+  applyUrl?: string | null;
+  applyEmail?: string | null;
+  isActive?: boolean;
+  featured?: boolean;
+  publishedAt?: string;
+  closingDate?: string | null;
+};
+
+export class AdminApiError extends Error {
+  public readonly statusCode?: number;
+  public readonly isUnauthenticated: boolean;
+
+  constructor(message: string, options?: { statusCode?: number; isUnauthenticated?: boolean }) {
+    super(message);
+    this.name = 'AdminApiError';
+    this.statusCode = options?.statusCode;
+    this.isUnauthenticated = Boolean(options?.isUnauthenticated);
+  }
+}
+
+function getGraphqlEndpoint(): string {
+  if (typeof window === 'undefined') {
+    return (
+      process.env.GRAPHQL_API_URL ||
+      process.env.NEXT_PUBLIC_GRAPHQL_URL ||
+      'http://localhost:4000/graphql'
+    );
+  }
+  return process.env.NEXT_PUBLIC_GRAPHQL_URL || 'http://localhost:4000/graphql';
+}
+
+export function getAdminToken(): string | null {
+  if (typeof window === 'undefined') return null;
+  try {
+    return window.localStorage.getItem(ADMIN_TOKEN_STORAGE_KEY);
+  } catch {
+    return null;
+  }
+}
+
+export function setAdminToken(token: string): void {
+  if (typeof window === 'undefined') return;
+  try {
+    window.localStorage.setItem(ADMIN_TOKEN_STORAGE_KEY, token);
+  } catch {
+    // Ignore storage quota errors
+  }
+}
+
+export function clearAdminToken(): void {
+  if (typeof window === 'undefined') return;
+  try {
+    window.localStorage.removeItem(ADMIN_TOKEN_STORAGE_KEY);
+  } catch {
+    // Ignore storage errors
+  }
+}
+
+function normalizeOptionalString(value?: string | null): string | undefined {
+  if (typeof value !== 'string') return undefined;
+  const trimmed = value.trim();
+  return trimmed.length > 0 ? trimmed : undefined;
+}
+
+function normalizeNullableUpdateString(value?: string | null): string | null | undefined {
+  if (value === undefined) return undefined;
+  if (value === null) return null;
+  const trimmed = value.trim();
+  return trimmed.length > 0 ? trimmed : undefined;
+}
+
+function normalizeCreateNewsInput(input: CreateNewsPostInput): CreateNewsPostInput {
+  const normalized: CreateNewsPostInput = {
+    ...input,
+    title: input.title.trim(),
+    slug: normalizeOptionalString(input.slug),
+    metaTitle: normalizeOptionalString(input.metaTitle),
+    metaDescription: normalizeOptionalString(input.metaDescription),
+    badge: normalizeOptionalString(input.badge),
+    category: normalizeOptionalString(input.category),
+    author: normalizeOptionalString(input.author),
+    coverImage: normalizeOptionalString(input.coverImage),
+    excerpt: normalizeOptionalString(input.excerpt),
+    publishedAt: normalizeOptionalString(input.publishedAt),
+    dateFormatted: normalizeOptionalString(input.dateFormatted),
+  };
+
+  if (input.tags !== undefined) {
+    normalized.tags = input.tags.map((t) => t.trim()).filter(Boolean);
+  }
+  if (input.relatedSlugs !== undefined) {
+    normalized.relatedSlugs = input.relatedSlugs.map((s) => s.trim()).filter(Boolean);
+  }
+
+  return Object.fromEntries(
+    Object.entries(normalized).filter(([, v]) => v !== undefined)
+  ) as CreateNewsPostInput;
+}
+
+function normalizeUpdateNewsInput(input: UpdateNewsPostInput): UpdateNewsPostInput {
+  const normalized: UpdateNewsPostInput = {
+    ...input,
+    title: input.title !== undefined ? input.title.trim() : undefined,
+    slug: normalizeOptionalString(input.slug),
+    metaTitle: normalizeNullableUpdateString(input.metaTitle),
+    metaDescription: normalizeNullableUpdateString(input.metaDescription),
+    badge: normalizeOptionalString(input.badge),
+    category: normalizeOptionalString(input.category),
+    author: normalizeNullableUpdateString(input.author),
+    coverImage: normalizeNullableUpdateString(input.coverImage),
+    excerpt: normalizeNullableUpdateString(input.excerpt),
+    publishedAt: normalizeOptionalString(input.publishedAt),
+    dateFormatted: normalizeNullableUpdateString(input.dateFormatted),
+  };
+
+  if (input.tags !== undefined) {
+    normalized.tags = input.tags.map((t) => t.trim()).filter(Boolean);
+  }
+  if (input.relatedSlugs !== undefined) {
+    normalized.relatedSlugs = input.relatedSlugs.map((s) => s.trim()).filter(Boolean);
+  }
+
+  return Object.fromEntries(
+    Object.entries(normalized).filter(([, v]) => v !== undefined)
+  ) as UpdateNewsPostInput;
+}
+
+function normalizeCreateJobInput(input: CreateJobPostingInput): CreateJobPostingInput {
+  const normalized: CreateJobPostingInput = {
+    ...input,
+    title: input.title.trim(),
+    slug: normalizeOptionalString(input.slug),
+    department: input.department.trim(),
+    location: input.location.trim(),
+    workplaceType: normalizeOptionalString(input.workplaceType),
+    salaryRange: normalizeOptionalString(input.salaryRange),
+    summary: input.summary.trim(),
+    description: input.description.trim(),
+    applyUrl: normalizeOptionalString(input.applyUrl),
+    applyEmail: normalizeOptionalString(input.applyEmail),
+    publishedAt: normalizeOptionalString(input.publishedAt),
+    closingDate: normalizeOptionalString(input.closingDate),
+  };
+
+  if (input.requirements !== undefined) {
+    normalized.requirements = input.requirements.map((r) => r.trim()).filter(Boolean);
+  }
+  if (input.benefits !== undefined) {
+    normalized.benefits = input.benefits.map((b) => b.trim()).filter(Boolean);
+  }
+
+  return Object.fromEntries(
+    Object.entries(normalized).filter(([, v]) => v !== undefined)
+  ) as CreateJobPostingInput;
+}
+
+function normalizeUpdateJobInput(input: UpdateJobPostingInput): UpdateJobPostingInput {
+  const normalized: UpdateJobPostingInput = {
+    ...input,
+    title: input.title !== undefined ? input.title.trim() : undefined,
+    slug: normalizeOptionalString(input.slug),
+    department: input.department !== undefined ? input.department.trim() : undefined,
+    location: input.location !== undefined ? input.location.trim() : undefined,
+    workplaceType: normalizeOptionalString(input.workplaceType),
+    salaryRange: normalizeNullableUpdateString(input.salaryRange),
+    summary: input.summary !== undefined ? input.summary.trim() : undefined,
+    description: input.description !== undefined ? input.description.trim() : undefined,
+    applyUrl: normalizeNullableUpdateString(input.applyUrl),
+    applyEmail: normalizeNullableUpdateString(input.applyEmail),
+    publishedAt: normalizeOptionalString(input.publishedAt),
+    closingDate: normalizeNullableUpdateString(input.closingDate),
+  };
+
+  if (input.requirements !== undefined) {
+    normalized.requirements = input.requirements.map((r) => r.trim()).filter(Boolean);
+  }
+  if (input.benefits !== undefined) {
+    normalized.benefits = input.benefits.map((b) => b.trim()).filter(Boolean);
+  }
+
+  return Object.fromEntries(
+    Object.entries(normalized).filter(([, v]) => v !== undefined)
+  ) as UpdateJobPostingInput;
+}
+
+interface GraphQLErrorItem {
+  message?: string;
+  extensions?: {
+    code?: string;
+    originalError?: {
+      message?: string | string[];
+      statusCode?: number;
+    };
+  };
+}
+
+interface GraphQLResponse<T> {
+  data?: T;
+  errors?: GraphQLErrorItem[];
+}
+
+function extractErrorMessage(err: GraphQLErrorItem): string {
+  const orig = err.extensions?.originalError?.message;
+  if (Array.isArray(orig) && orig.length > 0) {
+    return orig.join(', ');
+  }
+  if (typeof orig === 'string' && orig.trim().length > 0) {
+    return orig;
+  }
+  return err.message || 'GraphQL request failed';
+}
+
+async function adminGqlRequest<T>(
+  query: string,
+  variables?: Record<string, unknown>,
+  options?: { token?: string | null; skipAuth?: boolean }
+): Promise<T> {
+  const token = options?.skipAuth ? null : (options?.token ?? getAdminToken());
+  const headers: Record<string, string> = {
+    'Content-Type': 'application/json',
+  };
+  if (token) {
+    headers.Authorization = `Bearer ${token}`;
+  }
+
+  let res: Response;
+  try {
+    res = await fetch(getGraphqlEndpoint(), {
+      method: 'POST',
+      headers,
+      body: JSON.stringify({ query, variables }),
+      cache: 'no-store',
+    });
+  } catch (err) {
+    throw new AdminApiError(
+      err instanceof Error ? `Network error: ${err.message}` : 'Unable to reach backend API.'
+    );
+  }
+
+  let payload: GraphQLResponse<T> | null = null;
+  try {
+    payload = (await res.json()) as GraphQLResponse<T>;
+  } catch {
+    if (!res.ok) {
+      throw new AdminApiError(`Request failed with HTTP ${res.status}`, {
+        statusCode: res.status,
+        isUnauthenticated: res.status === 401,
+      });
+    }
+    throw new AdminApiError('Invalid JSON response from GraphQL server.');
+  }
+
+  if (payload.errors && payload.errors.length > 0) {
+    const first = payload.errors[0];
+    const code = first.extensions?.code;
+    const origStatus = first.extensions?.originalError?.statusCode;
+    const message = extractErrorMessage(first);
+    const isUnauthenticated =
+      res.status === 401 ||
+      origStatus === 401 ||
+      code === 'UNAUTHENTICATED' ||
+      /unauthorized|unauthenticated/i.test(message);
+
+    throw new AdminApiError(message, {
+      statusCode: origStatus ?? res.status,
+      isUnauthenticated,
+    });
+  }
+
+  if (!res.ok || !payload.data) {
+    throw new AdminApiError(`Request failed with HTTP ${res.status}`, {
+      statusCode: res.status,
+      isUnauthenticated: res.status === 401,
+    });
+  }
+
+  return payload.data;
+}
+
+const NEWS_POST_FIELDS = `
+  id
+  slug
+  title
+  metaTitle
+  metaDescription
+  badge
+  category
+  tags
+  author
+  coverImage
+  excerpt
+  body
+  publishedAt
+  dateFormatted
+  status
+  featured
+  relatedSlugs
+  createdAt
+  updatedAt
+`;
+
+const JOB_POSTING_FIELDS = `
+  id
+  slug
+  title
+  department
+  location
+  employmentType
+  workplaceType
+  salaryRange
+  summary
+  description
+  requirements
+  benefits
+  applyUrl
+  applyEmail
+  isActive
+  featured
+  publishedAt
+  closingDate
+  createdAt
+  updatedAt
+`;
+
+export async function adminLogin(email: string, password: string): Promise<AuthPayload> {
+  const data = await adminGqlRequest<{ login: AuthPayload }>(
+    `
+      mutation AdminLogin($input: LoginInput!) {
+        login(input: $input) {
+          accessToken
+          user {
+            id
+            email
+            name
+            role
+          }
+        }
+      }
+    `,
+    { input: { email: email.trim(), password } },
+    { skipAuth: true }
+  );
+
+  setAdminToken(data.login.accessToken);
+  return data.login;
+}
+
+export async function fetchMe(token?: string): Promise<AdminUser> {
+  const data = await adminGqlRequest<{ me: AdminUser }>(
+    `
+      query AdminMe {
+        me {
+          id
+          email
+          name
+          role
+        }
+      }
+    `,
+    undefined,
+    { token }
+  );
+  return data.me;
+}
+
+export async function fetchAdminNewsPosts(params?: {
+  page?: number;
+  pageSize?: number;
+  status?: PostStatus;
+  search?: string;
+}): Promise<PaginatedAdminNewsPosts> {
+  const data = await adminGqlRequest<{ adminNewsPosts: PaginatedAdminNewsPosts }>(
+    `
+      query AdminNewsPosts($page: Int, $pageSize: Int, $status: PostStatus, $search: String) {
+        adminNewsPosts(page: $page, pageSize: $pageSize, status: $status, search: $search) {
+          items {
+            ${NEWS_POST_FIELDS}
+          }
+          total
+          page
+          pageSize
+          totalPages
+          hasNextPage
+          hasPrevPage
+        }
+      }
+    `,
+    {
+      page: params?.page ?? 1,
+      pageSize: params?.pageSize ?? 20,
+      status: params?.status,
+      search: normalizeOptionalString(params?.search),
+    }
+  );
+  return data.adminNewsPosts;
+}
+
+export async function fetchAdminNewsPost(id: string): Promise<AdminNewsPost | null> {
+  const data = await adminGqlRequest<{ adminNewsPost: AdminNewsPost | null }>(
+    `
+      query AdminNewsPost($id: ID!) {
+        adminNewsPost(id: $id) {
+          ${NEWS_POST_FIELDS}
+        }
+      }
+    `,
+    { id }
+  );
+  return data.adminNewsPost;
+}
+
+export async function createNewsPost(input: CreateNewsPostInput): Promise<AdminNewsPost> {
+  const data = await adminGqlRequest<{ createNewsPost: AdminNewsPost }>(
+    `
+      mutation CreateNewsPost($input: CreateNewsPostInput!) {
+        createNewsPost(input: $input) {
+          ${NEWS_POST_FIELDS}
+        }
+      }
+    `,
+    { input: normalizeCreateNewsInput(input) }
+  );
+  return data.createNewsPost;
+}
+
+export async function updateNewsPost(
+  id: string,
+  input: UpdateNewsPostInput
+): Promise<AdminNewsPost> {
+  const data = await adminGqlRequest<{ updateNewsPost: AdminNewsPost }>(
+    `
+      mutation UpdateNewsPost($id: ID!, $input: UpdateNewsPostInput!) {
+        updateNewsPost(id: $id, input: $input) {
+          ${NEWS_POST_FIELDS}
+        }
+      }
+    `,
+    { id, input: normalizeUpdateNewsInput(input) }
+  );
+  return data.updateNewsPost;
+}
+
+export async function deleteNewsPost(id: string): Promise<boolean> {
+  const data = await adminGqlRequest<{ deleteNewsPost: boolean }>(
+    `
+      mutation DeleteNewsPost($id: ID!) {
+        deleteNewsPost(id: $id)
+      }
+    `,
+    { id }
+  );
+  return data.deleteNewsPost;
+}
+
+export async function fetchAdminJobPostings(params?: {
+  page?: number;
+  pageSize?: number;
+  isActive?: boolean;
+  search?: string;
+}): Promise<PaginatedAdminJobPostings> {
+  const data = await adminGqlRequest<{ adminJobPostings: PaginatedAdminJobPostings }>(
+    `
+      query AdminJobPostings($page: Int, $pageSize: Int, $isActive: Boolean, $search: String) {
+        adminJobPostings(page: $page, pageSize: $pageSize, isActive: $isActive, search: $search) {
+          items {
+            ${JOB_POSTING_FIELDS}
+          }
+          total
+          page
+          pageSize
+          totalPages
+        }
+      }
+    `,
+    {
+      page: params?.page ?? 1,
+      pageSize: params?.pageSize ?? 50,
+      isActive: params?.isActive,
+      search: normalizeOptionalString(params?.search),
+    }
+  );
+  return data.adminJobPostings;
+}
+
+export async function fetchAdminJobPosting(id: string): Promise<AdminJobPosting | null> {
+  const data = await adminGqlRequest<{ adminJobPosting: AdminJobPosting | null }>(
+    `
+      query AdminJobPosting($id: ID!) {
+        adminJobPosting(id: $id) {
+          ${JOB_POSTING_FIELDS}
+        }
+      }
+    `,
+    { id }
+  );
+  return data.adminJobPosting;
+}
+
+export async function createJobPosting(input: CreateJobPostingInput): Promise<AdminJobPosting> {
+  const data = await adminGqlRequest<{ createJobPosting: AdminJobPosting }>(
+    `
+      mutation CreateJobPosting($input: CreateJobPostingInput!) {
+        createJobPosting(input: $input) {
+          ${JOB_POSTING_FIELDS}
+        }
+      }
+    `,
+    { input: normalizeCreateJobInput(input) }
+  );
+  return data.createJobPosting;
+}
+
+export async function updateJobPosting(
+  id: string,
+  input: UpdateJobPostingInput
+): Promise<AdminJobPosting> {
+  const data = await adminGqlRequest<{ updateJobPosting: AdminJobPosting }>(
+    `
+      mutation UpdateJobPosting($id: ID!, $input: UpdateJobPostingInput!) {
+        updateJobPosting(id: $id, input: $input) {
+          ${JOB_POSTING_FIELDS}
+        }
+      }
+    `,
+    { id, input: normalizeUpdateJobInput(input) }
+  );
+  return data.updateJobPosting;
+}
+
+export async function deleteJobPosting(id: string): Promise<boolean> {
+  const data = await adminGqlRequest<{ deleteJobPosting: boolean }>(
+    `
+      mutation DeleteJobPosting($id: ID!) {
+        deleteJobPosting(id: $id)
+      }
+    `,
+    { id }
+  );
+  return data.deleteJobPosting;
+}
+
+export function slugifyText(value: string): string {
+  return value
+    .toLowerCase()
+    .trim()
+    .replace(/[^a-z0-9\s-]/g, '')
+    .replace(/\s+/g, '-')
+    .replace(/-+/g, '-')
+    .replace(/^-|-$/g, '');
+}
+
+export function refreshScrollTrigger(): void {
+  if (typeof window === 'undefined') return;
+  void import('gsap/ScrollTrigger').then(({ ScrollTrigger }) => {
+    ScrollTrigger.refresh();
+  });
+}

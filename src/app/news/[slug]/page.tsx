@@ -1,11 +1,10 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import NewsArticleTemplate from '@/components/templates/NewsArticleTemplate';
-import { getNewsBySlug, NEWS } from '@/lib/site-data';
+import { fetchNewsPostBySlug } from '@/lib/api';
+import NewsBackendNotice from '@/app/news/_components/NewsBackendNotice';
 
-export function generateStaticParams() {
-  return NEWS.map((post) => ({ slug: post.slug }));
-}
+export const dynamic = 'force-dynamic';
 
 export async function generateMetadata({
   params,
@@ -13,11 +12,15 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const post = getNewsBySlug(slug);
-  if (!post) return {};
+  const res = await fetchNewsPostBySlug(slug);
+  if (res.backendUnavailable || !res.data) {
+    return {
+      title: 'News - Rapiergroup',
+    };
+  }
   return {
-    title: post.metaTitle,
-    description: post.description || undefined,
+    title: res.data.metaTitle,
+    description: res.data.description || undefined,
   };
 }
 
@@ -27,7 +30,22 @@ export default async function NewsArticlePage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const post = getNewsBySlug(slug);
-  if (!post) notFound();
-  return <NewsArticleTemplate post={post} />;
+  const res = await fetchNewsPostBySlug(slug);
+
+  if (res.backendUnavailable) {
+    return (
+      <main className="pt-28">
+        <NewsBackendNotice
+          title="Article temporarily unavailable"
+          message="We are currently unable to retrieve this article from our content service. Please try again shortly."
+        />
+      </main>
+    );
+  }
+
+  if (!res.data) {
+    notFound();
+  }
+
+  return <NewsArticleTemplate post={res.data} />;
 }

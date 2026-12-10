@@ -346,9 +346,25 @@ export default function SiteFooter() {
 
       <div className="border-t border-white/10 bg-rapier-secondary pt-4 text-[1rem]">
         <div className="site-container">
-          <ul className="mb-0 flex list-none flex-col items-center justify-between p-0 pb-4 text-center md:flex-row">
+          <ul className="mb-0 flex list-none flex-col flex-wrap items-center justify-between gap-y-2 p-0 pb-4 text-center md:flex-row">
             <li className="w-full py-2 md:w-auto md:py-0 md:pr-[0.6rem]">
               <p className="mb-4 font-light text-[#b4b3b7] md:mb-0">&copy; Rapier Design Limited 2026</p>
+            </li>
+            <li className="w-full py-2 md:w-auto md:px-[0.6rem] md:py-0">
+              <Link
+                href="/careers"
+                className="text-[#b4b3b7] no-underline transition-colors duration-300 hover:text-rapier-quinary"
+              >
+                Careers
+              </Link>
+            </li>
+            <li className="w-full py-2 md:w-auto md:px-[0.6rem] md:py-0">
+              <Link
+                href="/news"
+                className="text-[#b4b3b7] no-underline transition-colors duration-300 hover:text-rapier-quinary"
+              >
+                News
+              </Link>
             </li>
             <li className="w-full py-2 md:w-auto md:px-[0.6rem] md:py-0">
               <Link
@@ -393,6 +409,15 @@ export default function SiteFooter() {
                 className="text-[#b4b3b7] no-underline transition-colors duration-300 hover:text-rapier-quinary"
               >
                 Terms and Conditions
+              </Link>
+            </li>
+            <li className="w-full py-2 md:w-auto md:px-[0.6rem] md:py-0">
+              <Link
+                href="/admin"
+                rel="nofollow"
+                className="text-[#b4b3b7]/70 no-underline transition-colors duration-300 hover:text-rapier-quinary"
+              >
+                Admin
               </Link>
             </li>
           </ul>

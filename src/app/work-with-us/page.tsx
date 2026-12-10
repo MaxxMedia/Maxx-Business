@@ -1,20 +1,119 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import HeroBanner from '@/components/blocks/HeroBanner';
 import SingleColumnBlock from '@/components/blocks/SingleColumnBlock';
 import TwoColumnsBlock from '@/components/blocks/TwoColumnsBlock';
 import FullWidthMediaBlock from '@/components/blocks/FullWidthMediaBlock';
-import VacanciesBlock from '@/components/blocks/VacanciesBlock';
+import VacanciesBlock, { type VacancyCard } from '@/components/blocks/VacanciesBlock';
 import CompanyHistoryBlock from '@/components/blocks/CompanyHistoryBlock';
 import WorkHereBlock from '@/components/blocks/WorkHereBlock';
 import ServiceGridBlock from '@/components/blocks/ServiceGridBlock';
 import ContentCardSidebarBlock from '@/components/blocks/ContentCardSidebarBlock';
+import { EMPLOYMENT_TYPE_LABELS } from '@/components/careers/CareersView';
+import { fetchJobPostings } from '@/lib/api';
+
+export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
   title: 'Work For Us | Rapiergroup - Building Empowered Teams',
-  description: 'We’ve have learned from our team to make Rapiergroup a great place to work. Happy employees deliver the best experiences for our clients. Learn more here.',
+  description:
+    'We’ve have learned from our team to make Rapiergroup a great place to work. Happy employees deliver the best experiences for our clients. Learn more here.',
 };
 
-export default function WorkWithUsPage() {
+const VACANCY_FILTER_OPTIONS = [
+  { value: '', label: 'All employment types' },
+  { value: 'FULL_TIME', label: 'Full-time' },
+  { value: 'PART_TIME', label: 'Part-time' },
+  { value: 'CONTRACT', label: 'Contract' },
+  { value: 'FREELANCE', label: 'Freelance' },
+  { value: 'INTERNSHIP', label: 'Internship' },
+];
+
+export default async function WorkWithUsPage() {
+  const jobsRes = await fetchJobPostings({ page: 1, pageSize: 20 });
+  const activeJobs = jobsRes.data?.items ?? [];
+
+  const vacancyCards: VacancyCard[] =
+    activeJobs.length > 0
+      ? activeJobs.map((job) => {
+          const typeLabel =
+            EMPLOYMENT_TYPE_LABELS[job.employmentType] || job.employmentType;
+          const applyHref =
+            job.applyUrl ||
+            (job.applyEmail
+              ? `mailto:${job.applyEmail}?subject=${encodeURIComponent(`Application: ${job.title}`)}`
+              : undefined);
+
+          return {
+            employmentType: job.employmentType,
+            applyHref,
+            applyLabel: applyHref ? 'Apply now' : undefined,
+            content: (
+              <>
+                <div className="mb-3 flex flex-wrap items-center justify-center gap-2 md:justify-start">
+                  <span className="inline-flex bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] px-3 py-1 font-[Mulish,sans-serif] text-[0.78rem] font-semibold tracking-wider text-white uppercase">
+                    {job.department}
+                  </span>
+                  <span className="inline-flex rounded-full border border-white/25 px-3 py-0.5 text-[0.82rem] text-rapier-whitish">
+                    {typeLabel}
+                  </span>
+                  <span className="text-[0.9rem] text-rapier-whitish">
+                    {job.location} • {job.workplaceType}
+                  </span>
+                  {job.salaryRange && (
+                    <span className="text-[0.9rem] font-semibold text-rapier-warm-yellow">
+                      • {job.salaryRange}
+                    </span>
+                  )}
+                </div>
+                <h3 className="mb-2 text-[1.4rem] font-bold text-white">
+                  <Link
+                    href={`/careers/${job.slug}`}
+                    className="text-white no-underline hover:text-rapier-warm-yellow"
+                  >
+                    {job.title}
+                  </Link>
+                </h3>
+                <p className="mb-3 text-rapier-whitish">{job.summary}</p>
+                <p className="mb-0">
+                  <Link
+                    href={`/careers/${job.slug}`}
+                    className="font-semibold text-rapier-warm-yellow underline"
+                  >
+                    View role details
+                  </Link>
+                </p>
+              </>
+            ),
+          };
+        })
+      : [
+          {
+            content: jobsRes.backendUnavailable ? (
+              <>
+                <p>
+                  Our live vacancies feed is temporarily unavailable. Please visit our{' '}
+                  <Link href="/careers" className="font-semibold text-rapier-warm-yellow underline">
+                    Careers page
+                  </Link>{' '}
+                  or check back shortly.
+                </p>
+              </>
+            ) : (
+              <>
+                <p>
+                  We don’t have any current vacancies, but we’re always interested in hearing from
+                  talented people.
+                </p>
+                <p>
+                  Follow us on LinkedIn for future opportunities and updates from the team or provide
+                  your details below.
+                </p>
+              </>
+            ),
+          },
+        ];
+
   return (
     <main>
       <HeroBanner
@@ -72,18 +171,18 @@ export default function WorkWithUsPage() {
         description={
           <>
             <p>Join a team where creativity meets collaboration. At Rapiergroup, we’re passionate about delivering exceptional experiences and empowering our people to thrive.</p>
+            <div className="mt-5">
+              <Link
+                href="/careers"
+                className="inline-block rounded-full bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] px-7 py-2.5 text-[1rem] font-semibold text-white no-underline transition-opacity hover:opacity-90"
+              >
+                Explore all careers &amp; search roles
+              </Link>
+            </div>
           </>
         }
-        cards={[
-          {
-            content: (
-              <>
-                <p>We don’t have any current vacancies, but we’re always interested in hearing from talented people.</p>
-                <p>Follow us on LinkedIn for future opportunities and updates from the team or provide your details below.</p>
-              </>
-            ),
-          },
-        ]}
+        filterOptions={activeJobs.length > 0 ? VACANCY_FILTER_OPTIONS : []}
+        cards={vacancyCards}
       />
       <SingleColumnBlock
         id="block-6980d106d3766"

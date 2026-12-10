@@ -1,14 +1,13 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import HeroBanner from '@/components/blocks/HeroBanner';
 import NewsPaginatedTemplate from '@/components/templates/NewsPaginatedTemplate';
-import { NEWS } from '@/lib/site-data';
+import { fetchNewsPosts } from '@/lib/api';
+import NewsBackendNotice from '@/app/news/_components/NewsBackendNotice';
+
+export const dynamic = 'force-dynamic';
 
 const PER_PAGE = 6;
-const TOTAL_PAGES = Math.ceil(NEWS.length / PER_PAGE);
-
-export function generateStaticParams() {
-  return Array.from({ length: TOTAL_PAGES }, (_, idx) => ({ page: String(idx + 1) }));
-}
 
 export async function generateMetadata({
   params,
@@ -29,11 +28,47 @@ export default async function NewsPaginatedPage({
 }) {
   const { page } = await params;
   const pageNum = Number.parseInt(page, 10);
-  if (!Number.isFinite(pageNum) || pageNum < 1 || pageNum > TOTAL_PAGES) {
+  if (!Number.isFinite(pageNum) || pageNum < 1 || String(pageNum) !== page) {
     notFound();
   }
 
-  const slice = NEWS.slice((pageNum - 1) * PER_PAGE, pageNum * PER_PAGE);
+  const res = await fetchNewsPosts({ page: pageNum, pageSize: PER_PAGE });
 
-  return <NewsPaginatedTemplate initialPosts={slice} />;
+  if (res.backendUnavailable || !res.data) {
+    return (
+      <main>
+        <HeroBanner
+          id="block-696e663bd1ea1"
+          aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
+          image={{
+            src: '/wp-content/uploads/2026/03/Rapiergroup_Services.jpg',
+            alt: 'Sibos closing event',
+            width: '2072',
+            height: '1000',
+            srcSet: '/wp-content/uploads/2026/03/Rapiergroup_Services.jpg 2072w',
+            sizes: '100vw',
+          }}
+          overlayOpacity={0.7}
+          wideCol
+          heading={{ level: 1, text: 'News & insights' }}
+        />
+        <NewsBackendNotice />
+      </main>
+    );
+  }
+
+  if (
+    (res.data.totalPages > 0 && pageNum > res.data.totalPages) ||
+    (res.data.total === 0 && pageNum > 1)
+  ) {
+    notFound();
+  }
+
+  return (
+    <NewsPaginatedTemplate
+      initialPosts={res.data.items}
+      currentPage={pageNum}
+      hasMore={res.data.hasNextPage}
+    />
+  );
 }
