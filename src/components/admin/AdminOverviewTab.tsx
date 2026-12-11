@@ -7,6 +7,7 @@ import {
   fetchAdminJobApplications,
   fetchAdminJobPostings,
   fetchAdminNewsPosts,
+  fetchAdminTeamMembers,
   refreshScrollTrigger,
   type ContactSubmissionItem,
 } from '@/lib/admin-api';
@@ -51,6 +52,7 @@ export default function AdminOverviewTab({
           appsNewRes,
           contactAllRes,
           contactNewRes,
+          teamRes,
         ] = await Promise.all([
           fetchAdminNewsPosts({ page: 1, pageSize: 1 }),
           fetchAdminJobPostings({ page: 1, pageSize: 1 }),
@@ -58,6 +60,7 @@ export default function AdminOverviewTab({
           fetchAdminJobApplications({ page: 1, pageSize: 1, status: 'NEW' }),
           fetchAdminContactSubmissions({ page: 1, pageSize: 5 }),
           fetchAdminContactSubmissions({ page: 1, pageSize: 1, status: 'NEW' }),
+          fetchAdminTeamMembers({ page: 1, pageSize: 1 }),
         ]);
 
         if (cancelled) return;
@@ -69,6 +72,7 @@ export default function AdminOverviewTab({
           applicationsNew: appsNewRes.total,
           contactTotal: contactAllRes.total,
           contactNew: contactNewRes.total,
+          teamTotal: teamRes.total,
         };
         setCounts(nextCounts);
         setRecentContacts(contactAllRes.items);
@@ -129,6 +133,13 @@ export default function AdminOverviewTab({
       subtitle: `${counts.contactNew ?? 0} new awaiting review`,
       cta: 'View Enquiries',
     },
+    {
+      id: 'team',
+      title: 'Team Members',
+      value: loading ? '—' : String(counts.teamTotal ?? 0),
+      subtitle: 'Profiles displayed on /team',
+      cta: 'Manage Team',
+    },
   ];
 
   return (
@@ -139,7 +150,7 @@ export default function AdminOverviewTab({
         </div>
       )}
 
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-5">
         {cards.map((card) => (
           <div
             key={card.id}

@@ -11,6 +11,7 @@ import type {
   JobPostingItem,
   PaginatedJobPostingsResult,
   PaginatedNewsPostsResult,
+  TeamMemberItem,
 } from '@/lib/types';
 
 export function safeDecodeSlug(slug: string): string {
@@ -509,4 +510,38 @@ export async function submitJobApplication(
     { input: cleanInput }
   );
   return data.submitJobApplication;
+}
+
+const TEAM_MEMBERS_QUERY = `
+  query TeamMembers {
+    teamMembers {
+      id
+      name
+      role
+      department
+      bio
+      highlights
+      phone
+      email
+      linkedinUrl
+      instagramUrl
+      imageUrl
+      displayOrder
+      isActive
+      createdAt
+      updatedAt
+    }
+  }
+`;
+
+export async function fetchTeamMembers(): Promise<ApiResult<TeamMemberItem[]>> {
+  try {
+    const data = await gqlRequest<{ teamMembers: TeamMemberItem[] }>(TEAM_MEMBERS_QUERY);
+    return {
+      data: data.teamMembers || [],
+      backendUnavailable: false,
+    };
+  } catch (err) {
+    return toUnavailableResult<TeamMemberItem[]>(err);
+  }
 }

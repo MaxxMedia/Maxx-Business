@@ -6,6 +6,7 @@ import type {
   JobApplicationItem,
   PaginatedContactSubmissionsResult,
   PaginatedJobApplicationsResult,
+  TeamMemberItem,
 } from '@/lib/types';
 
 export type {
@@ -15,6 +16,7 @@ export type {
   JobApplicationItem,
   PaginatedContactSubmissionsResult,
   PaginatedJobApplicationsResult,
+  TeamMemberItem,
 };
 
 export const ADMIN_TOKEN_STORAGE_KEY = 'maxx_admin_token';
@@ -179,6 +181,51 @@ export type UpdateJobPostingInput = {
   featured?: boolean;
   publishedAt?: string;
   closingDate?: string | null;
+};
+
+export type AdminTeamMember = TeamMemberItem & {
+  createdAt: string;
+  updatedAt: string;
+};
+
+export interface PaginatedAdminTeamMembers {
+  items: AdminTeamMember[];
+  total: number;
+  page: number;
+  pageSize: number;
+  totalPages: number;
+}
+
+export interface CreateTeamMemberInput {
+  name: string;
+  role: string;
+  department?: string;
+  bio: string;
+  highlights?: string[];
+  phone?: string;
+  email?: string;
+  linkedinUrl?: string;
+  instagramUrl?: string;
+  imageUrl: string;
+  imagePublicId?: string;
+  displayOrder?: number;
+  isActive?: boolean;
+}
+
+export type UpdateTeamMemberInput = {
+  name?: string;
+  role?: string;
+  department?: string | null;
+  bio?: string;
+  highlights?: string[];
+  phone?: string | null;
+  email?: string | null;
+  linkedinUrl?: string | null;
+  instagramUrl?: string | null;
+  imageUrl?: string;
+  imagePublicId?: string | null;
+  displayOrder?: number;
+  isActive?: boolean;
 };
 
 export class AdminApiError extends Error {
@@ -551,6 +598,25 @@ const JOB_APPLICATION_FIELDS = `
   resumeSize
   status
   notes
+  createdAt
+  updatedAt
+`;
+
+const TEAM_MEMBER_FIELDS = `
+  id
+  name
+  role
+  department
+  bio
+  highlights
+  phone
+  email
+  linkedinUrl
+  instagramUrl
+  imageUrl
+  imagePublicId
+  displayOrder
+  isActive
   createdAt
   updatedAt
 `;
@@ -991,7 +1057,7 @@ export interface UploadedCoverImageResult {
   size: number;
 }
 
-export async function uploadNewsCoverImage(file: File): Promise<UploadedCoverImageResult> {
+async function uploadAdminImage(path: string, file: File): Promise<UploadedCoverImageResult> {
   const token = getAdminToken();
   if (!token) {
     throw new AdminApiError('Not authenticated. Please sign in again.', {
@@ -1003,7 +1069,7 @@ export async function uploadNewsCoverImage(file: File): Promise<UploadedCoverIma
   const formData = new FormData();
   formData.append('image', file);
 
-  const res = await fetch(`${getRestBaseUrl()}/news/upload-image`, {
+  const res = await fetch(`${getRestBaseUrl()}${path}`, {
     method: 'POST',
     headers: {
       Authorization: `Bearer ${token}`,
@@ -1041,6 +1107,163 @@ export async function uploadNewsCoverImage(file: File): Promise<UploadedCoverIma
     mimeType: payload.mimeType ?? file.type,
     size: payload.size ?? file.size,
   };
+}
+
+export async function uploadNewsCoverImage(file: File): Promise<UploadedCoverImageResult> {
+  return uploadAdminImage('/news/upload-image', file);
+}
+
+export async function uploadTeamMemberImage(file: File): Promise<UploadedCoverImageResult> {
+  return uploadAdminImage('/team/upload-image', file);
+}
+
+export async function fetchAdminTeamMembers(params?: {
+  page?: number;
+  pageSize?: number;
+  isActive?: boolean;
+  search?: string;
+}): Promise<PaginatedAdminTeamMembers> {
+  const data = await adminGqlRequest<{ adminTeamMembers: PaginatedAdminTeamMembers }>(
+    `
+      query AdminTeamMembers($page: Int, $pageSize: Int, $isActive: Boolean, $search: String) {
+        adminTeamMembers(page: $page, pageSize: $pageSize, isActive: $isActive, search: $search) {
+          items {
+            ${TEAM_MEMBER_FIELDS}
+          }
+          total
+          page
+          pageSize
+          totalPages
+        }
+      }
+    `,
+    {
+      page: params?.page ?? 1,
+      pageSize: params?.pageSize ?? 50,
+      isActive: params?.isActive,
+      search: normalizeOptionalString(params?.search),
+    }
+  );
+  return data.adminTeamMembers;
+}
+
+export async function fetchAdminTeamMember(id: string): Promise<AdminTeamMember | null> {
+  const data = await adminGqlRequest<{ adminTeamMember: AdminTeamMember | null }>(
+    `
+      query AdminTeamMember($id: ID!) {
+        adminTeamMember(id: $id) {
+          ${TEAM_MEMBER_FIELDS}
+        }
+      }
+    `,
+    { id }
+  );
+  return data.adminTeamMember;
+}
+
+export async function createTeamMember(input: CreateTeamMemberInput): Promise<AdminTeamMember> {
+  const cleanInput: CreateTeamMemberInput = {
+    name: input.name.trim(),
+    role: input.role.trim(),
+    bio: input.bio.trim(),
+    imageUrl: input.imageUrl.trim(),
+    displayOrder: input.displayOrder ?? 0,
+    isActive: input.isActive ?? true,
+    ...(normalizeOptionalString(input.department)
+      ? { department: normalizeOptionalString(input.department) }
+      : {}),
+    ...(input.highlights && input.highlights.length > 0
+      ? { highlights: input.highlights.map((h) => h.trim()).filter(Boolean) }
+      : {}),
+    ...(normalizeOptionalString(input.phone)
+      ? { phone: normalizeOptionalString(input.phone) }
+      : {}),
+    ...(normalizeOptionalString(input.email)
+      ? { email: normalizeOptionalString(input.email) }
+      : {}),
+    ...(normalizeOptionalString(input.linkedinUrl)
+      ? { linkedinUrl: normalizeOptionalString(input.linkedinUrl) }
+      : {}),
+    ...(normalizeOptionalString(input.instagramUrl)
+      ? { instagramUrl: normalizeOptionalString(input.instagramUrl) }
+      : {}),
+    ...(normalizeOptionalString(input.imagePublicId)
+      ? { imagePublicId: normalizeOptionalString(input.imagePublicId) }
+      : {}),
+  };
+
+  const data = await adminGqlRequest<{ createTeamMember: AdminTeamMember }>(
+    `
+      mutation CreateTeamMember($input: CreateTeamMemberInput!) {
+        createTeamMember(input: $input) {
+          ${TEAM_MEMBER_FIELDS}
+        }
+      }
+    `,
+    { input: cleanInput }
+  );
+  return data.createTeamMember;
+}
+
+export async function updateTeamMember(
+  id: string,
+  input: UpdateTeamMemberInput
+): Promise<AdminTeamMember> {
+  const cleanInput: UpdateTeamMemberInput = {
+    ...(input.name !== undefined ? { name: input.name.trim() } : {}),
+    ...(input.role !== undefined ? { role: input.role.trim() } : {}),
+    ...(input.department !== undefined
+      ? { department: normalizeNullableUpdateString(input.department) ?? null }
+      : {}),
+    ...(input.bio !== undefined ? { bio: input.bio.trim() } : {}),
+    ...(input.highlights !== undefined
+      ? { highlights: input.highlights.map((h) => h.trim()).filter(Boolean) }
+      : {}),
+    ...(input.phone !== undefined
+      ? { phone: normalizeNullableUpdateString(input.phone) ?? null }
+      : {}),
+    ...(input.email !== undefined
+      ? { email: normalizeNullableUpdateString(input.email) ?? null }
+      : {}),
+    ...(input.linkedinUrl !== undefined
+      ? { linkedinUrl: normalizeNullableUpdateString(input.linkedinUrl) ?? null }
+      : {}),
+    ...(input.instagramUrl !== undefined
+      ? { instagramUrl: normalizeNullableUpdateString(input.instagramUrl) ?? null }
+      : {}),
+    ...(input.imageUrl !== undefined ? { imageUrl: input.imageUrl.trim() } : {}),
+    ...(input.imagePublicId !== undefined
+      ? { imagePublicId: normalizeNullableUpdateString(input.imagePublicId) ?? null }
+      : {}),
+    ...(typeof input.displayOrder === 'number'
+      ? { displayOrder: input.displayOrder }
+      : {}),
+    ...(input.isActive !== undefined ? { isActive: input.isActive } : {}),
+  };
+
+  const data = await adminGqlRequest<{ updateTeamMember: AdminTeamMember }>(
+    `
+      mutation UpdateTeamMember($id: ID!, $input: UpdateTeamMemberInput!) {
+        updateTeamMember(id: $id, input: $input) {
+          ${TEAM_MEMBER_FIELDS}
+        }
+      }
+    `,
+    { id, input: cleanInput }
+  );
+  return data.updateTeamMember;
+}
+
+export async function deleteTeamMember(id: string): Promise<boolean> {
+  const data = await adminGqlRequest<{ deleteTeamMember: boolean }>(
+    `
+      mutation DeleteTeamMember($id: ID!) {
+        deleteTeamMember(id: $id)
+      }
+    `,
+    { id }
+  );
+  return data.deleteTeamMember;
 }
 
 export function slugifyText(value: string): string {

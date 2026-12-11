@@ -10,6 +10,7 @@ import ApplicationsManagementTab from '@/components/admin/ApplicationsManagement
 import ContactManagementTab from '@/components/admin/ContactManagementTab';
 import JobsManagementTab from '@/components/admin/JobsManagementTab';
 import NewsManagementTab from '@/components/admin/NewsManagementTab';
+import TeamManagementTab from '@/components/admin/TeamManagementTab';
 import {
   adminLogin,
   clearAdminToken,
@@ -39,6 +40,10 @@ const TAB_HEADER_META: Record<AdminTab, { title: string; subtitle: string }> = {
   contact: {
     title: 'Contact Registrations',
     subtitle: 'Review enquiries submitted through the site Contact Us form and track follow-ups.',
+  },
+  team: {
+    title: 'Team Members',
+    subtitle: 'Add and manage teammates, portraits, roles, and descriptions shown on /team.',
   },
 };
 
@@ -283,6 +288,9 @@ export default function AdminDashboard() {
           )}
           {activeTab === 'contact' && (
             <ContactManagementTab onAuthError={handleSessionExpired} />
+          )}
+          {activeTab === 'team' && (
+            <TeamManagementTab onAuthError={handleSessionExpired} />
           )}
         </div>
       </div>

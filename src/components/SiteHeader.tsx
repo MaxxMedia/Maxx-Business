@@ -16,6 +16,7 @@ const WHAT_WE_DO_LINKS = [
 ];
 
 const WHO_WE_ARE_LINKS = [
+  { href: '/team', label: 'Our team' },
   { href: '/work-with-us', label: 'Work for us' },
   { href: '/careers', label: 'Careers' },
   { href: '/our-approach', label: 'Our approach' },

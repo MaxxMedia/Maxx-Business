@@ -200,6 +200,25 @@ export interface AdminUser {
   role: string;
 }
 
+export interface TeamMemberItem {
+  id: string;
+  name: string;
+  role: string;
+  department?: string | null;
+  bio: string;
+  highlights: string[];
+  phone?: string | null;
+  email?: string | null;
+  linkedinUrl?: string | null;
+  instagramUrl?: string | null;
+  imageUrl: string;
+  imagePublicId?: string | null;
+  displayOrder: number;
+  isActive: boolean;
+  createdAt?: string;
+  updatedAt?: string;
+}
+
 export interface ApiResult<T> {
   data: T | null;
   backendUnavailable: boolean;
