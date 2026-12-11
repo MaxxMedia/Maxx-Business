@@ -4,6 +4,7 @@ import Link from 'next/link';
 import React, { useCallback, useEffect, useState } from 'react';
 import {
   deleteJobApplication,
+  downloadApplicationResume,
   fetchAdminJobApplications,
   refreshScrollTrigger,
   updateJobApplication,
@@ -68,6 +69,7 @@ export default function ApplicationsManagementTab({
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [actionBusyId, setActionBusyId] = useState<string | null>(null);
+  const [resumeBusyKey, setResumeBusyKey] = useState<string | null>(null);
   const [confirmDeleteId, setConfirmDeleteId] = useState<string | null>(null);
   const [editingNotesId, setEditingNotesId] = useState<string | null>(null);
   const [notesDraft, setNotesDraft] = useState('');
@@ -151,6 +153,26 @@ export default function ApplicationsManagementTab({
       setError(err instanceof Error ? err.message : 'Failed to delete application.');
     } finally {
       setActionBusyId(null);
+    }
+  };
+
+  const handleResumeAccess = async (
+    item: JobApplicationItem,
+    mode: 'preview' | 'download'
+  ) => {
+    const busyKey = `${item.id}:${mode}`;
+    setResumeBusyKey(busyKey);
+    setError(null);
+    try {
+      await downloadApplicationResume(item.id, item.resumeFileName, mode);
+    } catch (err) {
+      if (isUnauthenticatedError(err)) {
+        onAuthError();
+        return;
+      }
+      setError(err instanceof Error ? err.message : 'Unable to fetch resume file.');
+    } finally {
+      setResumeBusyKey(null);
     }
   };
 
@@ -332,14 +354,24 @@ export default function ApplicationsManagementTab({
                 </div>
 
                 <div className="mb-4 flex flex-wrap items-center gap-3 rounded-xl border border-white/10 bg-rapier-primary/60 p-3.5 text-xs">
-                  <a
-                    href={item.resumeUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-full bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] px-4 py-1.5 font-semibold text-white no-underline transition-opacity hover:opacity-90"
+                  <button
+                    type="button"
+                    disabled={resumeBusyKey === `${item.id}:download`}
+                    onClick={() => handleResumeAccess(item, 'download')}
+                    className="inline-flex cursor-pointer items-center gap-2 rounded-full bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] px-4 py-1.5 font-semibold text-white transition-opacity hover:opacity-90 disabled:opacity-50"
                   >
-                    Download Resume ↗
-                  </a>
+                    {resumeBusyKey === `${item.id}:download`
+                      ? 'Downloading...'
+                      : 'Download Resume ↓'}
+                  </button>
+                  <button
+                    type="button"
+                    disabled={resumeBusyKey === `${item.id}:preview`}
+                    onClick={() => handleResumeAccess(item, 'preview')}
+                    className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-white/25 px-3.5 py-1.5 font-semibold text-white transition-colors hover:bg-white/10 disabled:opacity-50"
+                  >
+                    {resumeBusyKey === `${item.id}:preview` ? 'Opening...' : 'View ↗'}
+                  </button>
                   <span className="text-rapier-whitish">
                     {item.resumeFileName}
                     {sizeLabel ? ` (${sizeLabel})` : ''}

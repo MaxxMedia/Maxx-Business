@@ -212,6 +212,10 @@ function getGraphqlEndpoint(): string {
   return normalizeGraphqlEndpoint(process.env.NEXT_PUBLIC_GRAPHQL_URL);
 }
 
+function getRestBaseUrl(): string {
+  return getGraphqlEndpoint().replace(/\/graphql$/i, '');
+}
+
 export function getAdminToken(): string | null {
   if (typeof window === 'undefined') return null;
   try {
@@ -918,6 +922,65 @@ export async function deleteJobApplication(id: string): Promise<boolean> {
     { id }
   );
   return data.deleteJobApplication;
+}
+
+export async function downloadApplicationResume(
+  applicationId: string,
+  fileName: string,
+  mode: 'preview' | 'download' = 'download'
+): Promise<void> {
+  const token = getAdminToken();
+  if (!token) {
+    throw new AdminApiError('Not authenticated. Please sign in again.', {
+      statusCode: 401,
+      isUnauthenticated: true,
+    });
+  }
+
+  const endpoint = `${getRestBaseUrl()}/applications/${encodeURIComponent(applicationId)}/resume?download=${mode === 'download' ? '1' : '0'}`;
+  const res = await fetch(endpoint, {
+    method: 'GET',
+    headers: {
+      Authorization: `Bearer ${token}`,
+    },
+  });
+
+  if (res.status === 401) {
+    throw new AdminApiError('Session expired. Please sign in again.', {
+      statusCode: 401,
+      isUnauthenticated: true,
+    });
+  }
+
+  if (!res.ok) {
+    let message = `Unable to fetch resume (HTTP ${res.status}).`;
+    try {
+      const json = (await res.json()) as { message?: string | string[] };
+      if (json.message) {
+        message = Array.isArray(json.message) ? json.message.join('; ') : json.message;
+      }
+    } catch {
+      // Ignore non-JSON body
+    }
+    throw new AdminApiError(message, { statusCode: res.status });
+  }
+
+  const blob = await res.blob();
+  const objectUrl = URL.createObjectURL(blob);
+
+  if (mode === 'preview') {
+    window.open(objectUrl, '_blank', 'noopener,noreferrer');
+    setTimeout(() => URL.revokeObjectURL(objectUrl), 60_000);
+    return;
+  }
+
+  const link = document.createElement('a');
+  link.href = objectUrl;
+  link.download = fileName || 'resume';
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(objectUrl), 10_000);
 }
 
 export function slugifyText(value: string): string {
