@@ -64,25 +64,6 @@ export default function SiteHeader() {
     };
   }, []);
 
-  const scrollToFooter = (e: React.MouseEvent<HTMLAnchorElement>) => {
-    e.preventDefault();
-    setActiveMegaMenu(null);
-    setMobileOpen(false);
-    const footer = document.getElementById('main-footer');
-    if (footer) {
-      const smoother = (
-        window as unknown as {
-          smoother?: { scrollTo: (t: Element, s: boolean, p: string) => void };
-        }
-      ).smoother;
-      if (smoother) {
-        smoother.scrollTo(footer, true, 'top top');
-      } else {
-        footer.scrollIntoView({ behavior: 'smooth' });
-      }
-    }
-  };
-
   const toggleMegaMenu = (key: Exclude<MegaMenuKey, null>) => {
     setActiveMegaMenu((prev) => (prev === key ? null : key));
   };
@@ -183,13 +164,12 @@ export default function SiteHeader() {
                     News
                   </Link>
 
-                  <a
-                    href="#main-footer"
-                    onClick={scrollToFooter}
+                  <Link
+                    href="/contact"
                     className="ml-6 inline-block rounded-full bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] px-6 py-[0.65rem] text-center font-light text-white no-underline transition-opacity hover:opacity-90"
                   >
                     Contact
-                  </a>
+                  </Link>
                 </div>
               </div>
 
@@ -290,13 +270,13 @@ export default function SiteHeader() {
                     </div>
 
                     <div className="pt-2">
-                      <a
-                        href="#main-footer"
-                        onClick={scrollToFooter}
+                      <Link
+                        href="/contact"
+                        onClick={() => setMobileOpen(false)}
                         className="inline-block rounded-full bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] px-6 py-[0.65rem] text-center font-light text-white no-underline"
                       >
                         Contact
-                      </a>
+                      </Link>
                     </div>
                   </div>
                 </div>

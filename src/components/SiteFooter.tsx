@@ -7,6 +7,7 @@ import ContactForm from '@/components/ContactForm';
 
 export default function SiteFooter() {
   const pathname = usePathname();
+  const isContactPage = pathname === '/contact';
   const variant = pathname === '/sustainability' ? 'sustainability' : 'default';
   const [showBackToTop, setShowBackToTop] = useState(false);
 
@@ -80,6 +81,7 @@ export default function SiteFooter() {
         </div>
 
         <div className="w-full scroll-mt-[100px] text-white" id="footer-contact">
+          {!isContactPage && (
           <div className="grid grid-cols-1 items-start gap-8 pb-8 lg:grid-cols-2">
             <div className="lg:hidden">{introContent}</div>
 
@@ -236,6 +238,7 @@ export default function SiteFooter() {
               </div>
             </div>
           </div>
+          )}
 
           <div className="w-full border-t border-rapier-tertiary py-8 text-[19px] lg:px-12 lg:pt-12 lg:pb-8 2xl:px-24">
             <ul className="mb-8 flex list-none flex-wrap justify-center gap-6 p-0 text-center lg:gap-x-10">
