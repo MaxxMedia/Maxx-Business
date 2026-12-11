@@ -209,117 +209,148 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
       id: 'block-6a68c7b26d550',
       content: [{ type: 'p', children: [' Professional Event Management'] }],
     },
-    introColumns: buildIntroColumns('End-to-end excellence in experience creation.', [
-      {
-        type: 'p',
-        children: [
-          {
-            type: 'strong',
-            children: [
-              'Events are opportunities to create meaningful human experiences, moments that connect, celebrate and communicate.',
-            ],
-          },
-        ],
-      },
-      {
-        type: 'p',
-        children: [
-          'With decades of experience, Maxx Business Media  designs and delivers events that are clear, engaging and strategically aligned.',
-        ],
-      },
-    ]),
-    stackedCards: {
-      id: 'block-69cce629d1452',
-      backgroundColor: '#05010f',
-      panels: [
-        panel(
-          'Turnkey event solutions',
-          {
-            src: '/wp-content/uploads/2026/03/Sibos_Food_Hall_4-1024x676.jpg',
-            alt: 'Sibos Restaurant',
-            width: '1024',
-            height: '676',
-            srcSet:
-              '/wp-content/uploads/2026/03/Sibos_Food_Hall_4-1024x676.jpg 1024w, /wp-content/uploads/2026/03/Sibos_Food_Hall_4.jpg 2048w',
-          },
-          [
-            'Our Events service covers every stage: strategy, concept development, creative, production, logistics and post‑event analysis. From gala dinners and product launches to awards ceremonies, media events, hospitality programmes and hybrid experiences, we manage every detail.',
+    introColumns: buildIntroColumns(
+  'Creating Impactful Events. Delivering Meaningful Experiences.',
+  [
+    {
+      type: 'p',
+      children: [
+        {
+          type: 'strong',
+          children: [
+            'Successful events bring people, businesses and ideas together. They create opportunities to build relationships, exchange knowledge, strengthen brands and drive business growth.',
           ],
-        ),
-        panel(
-          'Strategic, creative, and operational excellence',
-          {
-            src: '/wp-content/uploads/2020/03/Audi-Pro-Track-and-Graduation-5-1024x789.jpg',
-            alt: 'Audi Pro Track and Graduation',
-            width: '1024',
-            height: '789',
-            srcSet: '/wp-content/uploads/2020/03/Audi-Pro-Track-and-Graduation-5-1024x789.jpg 1024w',
-          },
-          [
-            { type: 'strong', children: ['Strategic Planning:'] },
-            ' We build event strategies aligned with your objectives, audience and brand.',
-            { type: 'br' },
-            ' ',
-            { type: 'strong', children: ['Creative & Design:'] },
-            ' Our creative team develops themes, environments, staging and content that present your story simply and effectively.',
-            { type: 'br' },
-            ' ',
-            { type: 'strong', children: ['Production & Technology:'] },
-            ' We manage technical direction, staging, multimedia, digital platforms and hybrid solutions to extend reach and support engagement.',
-          ],
-        ),
-        panel(
-          'Seamless logistics and guest experience',
-          {
-            src: '/wp-content/uploads/2026/03/Cisco-Live-World-of-Solutions-6-1024x789.jpg',
-            alt: 'Cisco Live World of Solutions',
-            width: '1024',
-            height: '789',
-            srcSet:
-              '/wp-content/uploads/2026/03/Cisco-Live-World-of-Solutions-6-1024x789.jpg 1024w',
-          },
-          [
-            { type: 'strong', children: ['Event Logistics:'] },
-            ' We coordinate venues, travel, accommodation, catering, registration and suppliers for a smooth guest journey.',
-            { type: 'br' },
-            ' ',
-            { type: 'strong', children: ['Onsite Management:'] },
-            ' We manage every element onsite, build, live delivery, safety and guest services, ensuring accessibility and ease.',
-          ],
-        ),
-        panel(
-          'Data, measurement and ROI',
-          {
-            src: '/wp-content/uploads/2026/03/Motability-3-1024x789.jpg',
-            alt: 'Motability Scheme Live',
-            width: '1024',
-            height: '789',
-            srcSet: '/wp-content/uploads/2026/03/Motability-3-1024x789.jpg 1024w',
-          },
-          [
-            { type: 'strong', children: ['Data & Analytics:'] },
-            ' We track engagement, impact and sustainability using industry tools.',
-            { type: 'br' },
-            ' ',
-            { type: 'strong', children: ['Continuous Improvement:'] },
-            ' We review each event to understand outcomes and identify future opportunities.',
-          ],
-        ),
-        panel(
-          'Sustainability at the core',
-          {
-            src: '/wp-content/uploads/2020/03/Audi-Pro-Track-and-Graduation-1-1024x789.jpg',
-            alt: 'Audi Pro Track and Graduation',
-            width: '1024',
-            height: '789',
-            srcSet: '/wp-content/uploads/2020/03/Audi-Pro-Track-and-Graduation-1-1024x789.jpg 1024w',
-          },
-          [
-            'We use circular design principles, prioritise local sourcing and track measurable carbon reduction. TRACE provides real‑time sustainability data, supported by ISO processes and our EcoVadis Silver rating.',
-          ],
-        ),
+        },
       ],
     },
+    {
+      type: 'p',
+      children: [
+        'Maxx Business Media specialises in planning and organising professional corporate events, industry conferences, business summits, award ceremonies and networking programmes. We combine strategic planning, industry understanding and professional event execution to deliver engaging and purposeful experiences.',
+      ],
+    },
+  ],
+),
+
+stackedCards: {
+  id: 'block-69cce629d1452',
+  backgroundColor: '#05010f',
+  panels: [
+    panel(
+      'End-to-end event planning and management',
+      {
+        src: '/wp-content/uploads/2026/03/Sibos_Food_Hall_4-1024x676.jpg',
+        alt: 'Corporate event and hospitality management',
+        width: '1024',
+        height: '676',
+        srcSet:
+          '/wp-content/uploads/2026/03/Sibos_Food_Hall_4-1024x676.jpg 1024w, /wp-content/uploads/2026/03/Sibos_Food_Hall_4.jpg 2048w',
+      },
+      [
+        'We manage every stage of an event, from concept development and planning to venue coordination, programme management, production and on-site execution. Whether it is a corporate gathering, industry conference, business summit, award ceremony or product launch, we focus on delivering professionally organised events that achieve their objectives.',
+      ],
+    ),
+
+    panel(
+      'Corporate events and business conferences',
+      {
+        src: '/wp-content/uploads/2020/03/Audi-Pro-Track-and-Graduation-5-1024x789.jpg',
+        alt: 'Corporate event and professional gathering',
+        width: '1024',
+        height: '789',
+        srcSet: '/wp-content/uploads/2020/03/Audi-Pro-Track-and-Graduation-5-1024x789.jpg 1024w',
+      },
+      [
+        { type: 'strong', children: ['Corporate Events:'] },
+        ' We organise corporate meetings, business gatherings, annual celebrations, leadership events and company milestone programmes.',
+        { type: 'br' },
+        ' ',
+        { type: 'strong', children: ['Conferences & Summits:'] },
+        ' We conceptualise and manage industry conferences, technical seminars, business forums and knowledge-sharing platforms featuring industry experts and thought leaders.',
+        { type: 'br' },
+        ' ',
+        { type: 'strong', children: ['Product Launches & Brand Events:'] },
+        ' We create professionally managed launch events, brand presentations and promotional programmes that help businesses introduce products, technologies and innovations.',
+      ],
+    ),
+
+    panel(
+      'Awards, recognition and industry networking',
+      {
+        src: '/wp-content/uploads/2026/03/Cisco-Live-World-of-Solutions-6-1024x789.jpg',
+        alt: 'Business event and industry networking',
+        width: '1024',
+        height: '789',
+        srcSet:
+          '/wp-content/uploads/2026/03/Cisco-Live-World-of-Solutions-6-1024x789.jpg 1024w',
+      },
+      [
+        { type: 'strong', children: ['Awards & Recognition:'] },
+        ' We organise award ceremonies and recognition programmes that celebrate business excellence, technological innovation and outstanding industry achievements.',
+        { type: 'br' },
+        ' ',
+        { type: 'strong', children: ['Business Networking:'] },
+        ' We create platforms for business leaders, manufacturers, suppliers, buyers and professionals to connect and explore collaboration opportunities.',
+        { type: 'br' },
+        ' ',
+        { type: 'strong', children: ['VIP & Guest Management:'] },
+        ' We coordinate invitations, speaker arrangements, guest registration and hospitality for dignitaries, industry leaders and special invitees.',
+      ],
+    ),
+
+    panel(
+      'Event production and operational management',
+      {
+        src: '/wp-content/uploads/2026/03/Motability-3-1024x789.jpg',
+        alt: 'Professional event production and management',
+        width: '1024',
+        height: '789',
+        srcSet: '/wp-content/uploads/2026/03/Motability-3-1024x789.jpg 1024w',
+      },
+      [
+        { type: 'strong', children: ['Venue & Logistics:'] },
+        ' We coordinate venue selection, event layouts, registrations, hospitality, catering and supplier arrangements.',
+        { type: 'br' },
+        ' ',
+        { type: 'strong', children: ['Technical Production:'] },
+        ' We coordinate staging, audio-visual systems, lighting, presentations, branding and event technology.',
+        { type: 'br' },
+        ' ',
+        { type: 'strong', children: ['On-site Event Execution:'] },
+        ' Our team oversees event setup, programme schedules, speaker coordination, guest services and operational requirements to ensure seamless delivery.',
+      ],
+    ),
+
+    panel(
+      'Marketing, promotion and audience engagement',
+      {
+        src: '/wp-content/uploads/2020/03/Audi-Pro-Track-and-Graduation-1-1024x789.jpg',
+        alt: 'Corporate event audience engagement',
+        width: '1024',
+        height: '789',
+        srcSet: '/wp-content/uploads/2020/03/Audi-Pro-Track-and-Graduation-1-1024x789.jpg 1024w',
+      },
+      [
+        'We support events with integrated promotional strategies through digital marketing, email campaigns, social media, industry publications and media partnerships. Our focus is on reaching the right audience, encouraging participation and maximising event visibility and engagement.',
+      ],
+    ),
+
+    panel(
+      'Sponsorship and strategic partnerships',
+      {
+        src: '/wp-content/uploads/2026/03/Cisco-Live-World-of-Solutions-6-1024x789.jpg',
+        alt: 'Corporate sponsorship and business partnerships',
+        width: '1024',
+        height: '789',
+        srcSet:
+          '/wp-content/uploads/2026/03/Cisco-Live-World-of-Solutions-6-1024x789.jpg 1024w',
+      },
+      [
+        'We develop sponsorship opportunities and strategic partnerships that connect brands with relevant business audiences. From sponsorship planning and partner coordination to brand visibility and promotional integration, we help organisations maximise their participation and engagement.',
+      ],
+    ),
+  ],
+},
     workGrid: {
       id: 'block-69c527cf9e83c',
       backgroundColor: '#05010f',
@@ -381,17 +412,17 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
     },
     whyChooseHeading: buildWhyChooseHeading('Why choose Maxx Business Media ?'),
     whyChooseColumns: buildWhyChooseColumns([
-      {
-        title: 'Agility & Scale',
-        body: 'Our core team of UK-based event specialists is supported by a global network of associates, enabling us to scale and adapt to any brief, anywhere in the world.',
+       {
+        title: 'Expertise & Experience',
+        body: 'Our understanding of diverse industries and business sectors enables us to organise focused exhibitions, conferences and public events that bring the right audiences, businesses and opportunities together.',
       },
       {
-        title: 'Trusted Partnership',
-        body: 'We are honest, authentic, and committed to doing the right thing. Our clients benefit from transparent processes, open-book pricing, and a relentless focus on measurable results.',
+        title: 'Industry Relationships',
+        body: 'We build lasting relationships with exhibitors, sponsors, industry associations, partners and stakeholders through transparent communication, professional service and a commitment to delivering value.',
       },
       {
         title: 'Innovation & Impact',
-        body: 'We harness the latest technology, creative thinking, and sustainability practices to ensure your event stands out and delivers lasting value.',
+        body: 'We combine strategic planning, effective marketing and innovative event concepts to create engaging platforms that showcase businesses, encourage collaboration and generate meaningful business opportunities.',
       },
     ]),
     whyChooseCta: buildWhyChooseCta('block-69ba992cd5203', '100px'),
@@ -404,68 +435,87 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         sizes: 'auto, (min-width: 992px) 50vw, 100vw',
       },
       [
-        'Strategic event consultancy and programme design',
-        'Creative direction, content development, experiential design',
-        'Full production management (technical, staging, AV, hybrid/digital)',
-        'Delegate logistics, registration, and guest management',
-        'Sponsorship and income generation',
-        'Data analytics, reporting, sustainability measurement',
-        'End-to-end project management, ISO-accredited quality and safety',
+  'Exhibition planning, strategy and professional trade show management',
+ 'Conference, summit and industry forum organisation',
+ 'Exhibitor acquisition, stall booking and exhibitor management',
+ 'Sponsorship development, brand partnerships and activation',
+ 'Visitor promotion, audience development and digital marketing',
+ 'Industry networking, B2B meetings and business matchmaking',
+ 'Consumer exhibitions, fitness festivals, food festivals and dog shows',
+
       ],
     ),
-    faq: {
-      heading: 'Frequently Asked Questions',
-      items: [
-        faqItem(
-          'What event management services does Maxx Business Media  provide?',
-          'We provide end-to-end event management services including strategy, creative development, venue sourcing, production, registration, logistics, delegate communications and on-site delivery.',
-        ),
-        faqItem(
-          'What types of corporate events can Maxx Business Media  organise?',
-          'We deliver conferences, product launches, awards ceremonies, hospitality programmes, employee engagement events, leadership meetings, customer events and experiential activations.',
-        ),
-        faqItem(
-          'Can Maxx Business Media  manage events across the UK and internationally?',
-          'Yes. We manage events throughout the UK and globally, coordinating venues, suppliers, production teams and delegate experiences.',
-        ),
-        faqItem(
-          'How do you ensure events are delivered successfully?',
-          'Every project follows a proven delivery process supported by experienced event professionals, detailed planning, risk management and ISO-accredited quality systems.',
-        ),
-        faqItem(
-          'How far in advance should I appoint an event management agency?',
-          'The ideal lead time depends on the scale, location and complexity of the event. Appointing an agency early creates more time for venue sourcing, creative development, production planning, delegate communications and supplier coordination, although we can also support projects with shorter timelines where feasible.',
-        ),
-        faqItem(
-          'Do you provide event technology and registration platforms?',
-          'Yes. We provide registration systems, event apps, audience engagement tools, lead capture solutions and data reporting platforms.',
-        ),
-        faqItem(
-          'How does Maxx Business Media  support more sustainable events?',
-          'We consider sustainability across venue selection, travel, production, materials, catering, waste and supplier choices. Where required, we can also support measurement and reporting to help clients understand performance and identify opportunities for improvement.',
-        ),
-        faqItem(
-          'How do you measure event success?',
-          'Success is measured through attendance, audience engagement, satisfaction scores, sustainability performance and achievement of business objectives.',
-        ),
-        faqItem(
-          'Why work with Maxx Business Media  for event management?',
-          'Our combination of creative thinking, specialist delivery and measurable outcomes helps organisations create events that deliver clear value.',
-        ),
-        faqItem(
-          'How does Maxx Business Media  make events more accessible and inclusive?',
-          'Accessibility is considered throughout planning, from venue selection and registration to communications, content, production and the on-site experience. We work with clients to understand audience requirements and identify appropriate adjustments for each event.',
-        ),
-        faqItem(
-          'What information should I provide when briefing Maxx Business Media  about an event?',
-          'A useful initial brief includes the event objectives, target audience, preferred location or format, approximate timings, anticipated attendance, available budget and any known creative, production, technology or reporting requirements. If some details are still undecided, we can help shape the brief and identify the questions that need to be answered.',
-        ),
-        faqItem(
-          'What does Maxx Business Media ’s Human First approach mean for event management?',
-          'It means designing every event around the people who will experience it. We consider audience needs, accessibility, communications, content and every practical touchpoint from the outset, using insight, creativity and technology to remove friction and create experiences that feel relevant, inclusive and worthwhile.',
-        ),
-      ],
-    },
+   
+faq: {
+  heading: 'Frequently Asked Questions',
+  items: [
+    faqItem(
+      'What event management services does Maxx Business Media provide?',
+      'Maxx Business Media provides professional event management services covering event conceptualisation, planning, venue coordination, programme development, production, registrations, logistics, hospitality, marketing and on-site execution. We manage events from initial planning through successful completion.',
+    ),
+    faqItem(
+      'What types of events does Maxx Business Media organise?',
+      'We organise a wide range of professional and business events, including corporate events, industry conferences, business summits, technical seminars, workshops, product launches, award ceremonies, networking programmes and corporate gatherings.',
+    ),
+    faqItem(
+      'Does Maxx Business Media organise industrial and manufacturing conferences?',
+      'Yes. We specialise in industry-focused events that bring together manufacturers, technology providers, engineers, industry experts, business leaders and institutional representatives. Our conferences and summits provide platforms for knowledge exchange, technology discussions and business networking.',
+    ),
+    faqItem(
+      'Can Maxx Business Media manage events from concept to execution?',
+      'Yes. We provide end-to-end event management, including concept development, budgeting, venue selection, event planning, speaker coordination, sponsorship management, technical production, guest registration and on-site operations.',
+    ),
+    faqItem(
+      'Does Maxx Business Media organise award ceremonies and recognition programmes?',
+      'Yes. We organise award ceremonies and industry recognition programmes that celebrate business excellence, technological innovation, outstanding achievements and contributions to industry development. Our services include award programme planning, nominations, jury coordination, sponsorship and ceremony management.',
+    ),
+    faqItem(
+      'Can Maxx Business Media arrange speakers, industry experts and VIP guests?',
+      'We coordinate speaker invitations, industry expert participation, session planning, VIP invitations and guest management based on the event theme, audience and objectives. We work with relevant industry professionals, corporate representatives and institutional stakeholders to develop meaningful programmes.',
+    ),
+    faqItem(
+      'Does Maxx Business Media provide event sponsorship opportunities?',
+      'Yes. We develop customised sponsorship packages for corporate events, conferences, summits and award programmes. Opportunities may include presenting sponsorship, title sponsorship, knowledge partnerships, speaking opportunities, exhibition presence and brand visibility, depending on the event.',
+    ),
+    faqItem(
+      'How does Maxx Business Media promote corporate events and conferences?',
+      'We implement integrated promotional campaigns through digital marketing, email marketing, social media, industry publications, media partnerships, association networks and direct industry outreach. Our objective is to attract relevant participants and maximise event visibility and engagement.',
+    ),
+    faqItem(
+      'How far in advance should I contact Maxx Business Media for event management?',
+      'We recommend contacting our team as early as possible, particularly for large conferences, business summits and award ceremonies. Early planning provides sufficient time for venue selection, budgeting, speaker confirmation, sponsorship acquisition, marketing and operational coordination. We also evaluate projects with shorter lead times depending on their scope and feasibility.',
+    ),
+    faqItem(
+      'Does Maxx Business Media manage event registrations and delegate coordination?',
+      'Yes. We coordinate participant registrations, delegate communications, invitation management, attendance tracking, event check-in and on-site guest assistance. The specific registration and technology solutions are selected according to the event requirements.',
+    ),
+    faqItem(
+      'How does Maxx Business Media ensure successful event execution?',
+      'We follow a structured event management process involving detailed planning, clear responsibilities, supplier coordination, programme scheduling, operational supervision and on-site management. Our focus is on delivering well-organised events that meet client expectations and business objectives.',
+    ),
+    faqItem(
+      'How does Maxx Business Media measure event success?',
+      'We assess event performance through participation and attendance, audience engagement, delegate feedback, sponsor visibility, business networking outcomes and achievement of the event objectives. These insights help identify improvements and opportunities for future editions.',
+    ),
+    faqItem(
+      'Does Maxx Business Media collaborate with industry associations and corporate partners?',
+      'Yes. We collaborate with industry associations, chambers of commerce, educational institutions, technical organisations, corporate companies and media partners to develop conferences, seminars, business forums and other industry initiatives.',
+    ),
+    faqItem(
+      'Can Maxx Business Media organise customised events for companies?',
+      'Yes. We develop customised event solutions based on individual business requirements, target audiences, objectives, budgets and preferred formats. Companies can approach us for corporate meetings, product launches, annual events, conferences, dealer meets and special business programmes.',
+    ),
+    faqItem(
+      'What information should I provide when enquiring about event management?',
+      'A preliminary brief should include the type of event, objectives, proposed date, preferred location, expected number of participants, target audience and approximate budget. If the event concept or requirements are not yet finalised, our team can help develop the initial plan and recommend suitable approaches.',
+    ),
+    faqItem(
+      'How can I enquire about event management services from Maxx Business Media?',
+      'You can contact Maxx Business Media through the enquiry form or contact details on our website. Our team will discuss your event requirements, understand your objectives and provide an appropriate proposal covering the scope of services, planning approach and estimated costs.',
+    ),
+  ],
+},
+
     relatedProjects: buildRelatedProjects([
       {
         slug: '',
@@ -509,7 +559,7 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
       id: 'block-6a68c5d3c5a45',
       content: [{ type: 'p', children: [' Professional Conference Organisers'] }],
     },
-    introColumns: buildIntroColumns('Turning pivotal moments into high-performance outcomes.', [
+    introColumns: buildIntroColumns('Where Industry Leaders Meet, Ideas Evolve and Business Moves Forward.', [
       {
         type: 'p',
         children: [
@@ -519,7 +569,7 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
             children: [
               {
                 type: 'strong',
-                children: ['Conferences shape strategy, build alignment and inspire action.'],
+                children: ['Bringing the right people, knowledge and opportunities together.'],
               },
             ],
           },
@@ -528,7 +578,7 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
       {
         type: 'p',
         children: [
-          'With more than three decades of experience, Maxx Business Media  delivers conferences that combine creative clarity, operational expertise and measurable impact.',
+          'Maxx Business Media creates industry-focused conferences and summits that connect business leaders, technology experts and decision-makers. Our platforms encourage knowledge exchange, showcase emerging trends and foster meaningful industry connections.',
         ],
       },
     ]),
@@ -547,11 +597,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
               '/wp-content/uploads/2026/03/PRI-in-Person-Conference7-1024x789.jpg 1024w, /wp-content/uploads/2026/03/PRI-in-Person-Conference7-768x592.jpg 768w, /wp-content/uploads/2026/03/PRI-in-Person-Conference7-2048x1578.jpg 2048w',
           },
           [
-            'Our Conference organisation service covers strategy, content development, creative, production, logistics and post‑event analysis. Whether an AGM, leadership forum, product launch or global summit, we manage every detail with care.',
+            'From concept development and programme planning to speaker coordination, delegate management, sponsorship and on-site execution, we manage every aspect of conference organisation. Whether it is an industry summit, technical conference or business forum, we ensure a seamless experience that encourages knowledge sharing, networking and meaningful engagement.',
           ],
         ),
         panel(
-          'Strategic, creative, and operational excellence',
+          'Strategic Planning, Content & Event Execution',
           {
             src: '/wp-content/uploads/2026/03/PRI-in-Person-6-1024x789.jpg',
             alt: 'PRI in Person',
@@ -564,16 +614,16 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
             ' We build a conference strategy around your objectives, audience and brand, informed by insight and responsible practice.',
             { type: 'br' },
             ' ',
-            { type: 'strong', children: ['Content & Programme Design:'] },
-            ' We craft clear stories, build logical agendas and prepare speakers. Our programmes support engagement across both in‑person and hybrid formats.',
+            { type: 'strong', children: ['Content & Programme Development:'] },
+            ' We curate relevant topics, engaging sessions and informative programmes, bringing together industry experts and thought leaders to share knowledge and insights.',
             { type: 'br' },
             ' ',
-            { type: 'strong', children: ['Creative & Design:'] },
-            ' Our creative team shapes themes, environments and digital elements that deliver your message with clarity and consistency.',
+            { type: 'strong', children: ['Creative & Event Design:'] },
+            ' We develop compelling event themes, professional stage designs and engaging event environments that enhance the delegate experience and create a strong visual identity.',
           ],
         ),
         panel(
-          'Seamless logistics and guest experience',
+          'Seamless logistics and delegate experience',
           {
             src: '/wp-content/uploads/2026/03/Cisco-Theatres-4-1024x789.jpg',
             alt: 'Cisco Event Theatres',
@@ -583,15 +633,15 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
           },
           [
             { type: 'strong', children: ['Event Logistics:'] },
-            ' We manage venues, travel, accommodation, catering, registration and suppliers, ensuring a smooth, supported guest experience from start to finish.',
+            ' We coordinate venue arrangements, delegate registration, accommodation, catering, audio-visual requirements and vendor management to ensure smooth and efficient conference operations.',
             { type: 'br' },
             ' ',
             { type: 'strong', children: ['Onsite Management:'] },
-            ' Our team manages build, live show delivery, health and safety and guest services, ensuring accessibility and ease for all participants.',
+            ' Our experienced team oversees venue setup, technical coordination, speaker support, session management and delegate services, ensuring a well-organised and engaging conference experience from start to finish.',
           ],
         ),
         panel(
-          'Data, measurement and ROI',
+          'Post-Event Evaluation & Reporting',
           {
             src: '/wp-content/uploads/2026/03/PRI-in-Person-4-1024x789.jpg',
             alt: 'PRI in Person',
@@ -600,16 +650,16 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
             srcSet: '/wp-content/uploads/2026/03/PRI-in-Person-4-1024x789.jpg 1024w',
           },
           [
-            { type: 'strong', children: ['Data & Analytics:'] },
-            ' We track engagement, impact and sustainability using established tools. Reports provide clear insight and help shape future planning.',
+            { type: 'strong', children: ['Event Performance:'] },
+            ' We assess conference performance through delegate participation, audience engagement, speaker feedback and sponsor interactions to understand the overall impact of the event.',
             { type: 'br' },
             ' ',
-            { type: 'strong', children: ['Continuous Improvement:'] },
-            ' We review every project with you to identify strengths and opportunities for evolution.',
+            { type: 'strong', children: ['Insights & Follow-Up:'] },
+            ' We review outcomes, share key highlights and identify opportunities to improve future editions, ensuring continuous growth and greater value for participants, exhibitors and sponsors.',
           ],
         ),
         panel(
-          'Sustainability at the core',
+          'Sustainable Event Practices',
           {
             src: '/wp-content/uploads/2026/03/Cisco-Theatres-3-1024x789.jpg',
             alt: 'Cisco Event Theatres',
@@ -618,7 +668,7 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
             srcSet: '/wp-content/uploads/2026/03/Cisco-Theatres-3-1024x789.jpg 1024w',
           },
           [
-            'We prioritise local suppliers, circular design, and measurable carbon reduction. TRACE supports real‑time sustainability reporting, and our ISO standards and EcoVadis Silver rating reinforce our commitment to responsible practice.',
+            'We promote responsible resource utilisation, waste reduction and the use of reusable materials across our exhibitions and conferences. By adopting practical, environmentally conscious measures in event planning, production and execution, we strive to minimise environmental impact and encourage sustainable industry practices.',
           ],
         ),
       ],
@@ -678,16 +728,16 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
     whyChooseHeading: buildWhyChooseHeading('Why choose Maxx Business Media ?'),
     whyChooseColumns: buildWhyChooseColumns([
       {
-        title: 'Agility & Scale',
-        body: 'Our core team of UK-based conference specialists is supported by a global network of associates, enabling us to scale and adapt to any brief, anywhere in the world.',
+        title: 'Expertise & Experience',
+        body: 'Our understanding of diverse industries and business sectors enables us to organise focused exhibitions, conferences and public events that bring the right audiences, businesses and opportunities together.',
       },
       {
-        title: 'Trusted Partnership',
-        body: 'We are honest, authentic, and committed to doing the right thing. Our clients benefit from transparent processes, open-book pricing, and a relentless focus on measurable results.',
+        title: 'Industry Relationships',
+        body: 'We build lasting relationships with exhibitors, sponsors, industry associations, partners and stakeholders through transparent communication, professional service and a commitment to delivering value.',
       },
       {
         title: 'Innovation & Impact',
-        body: 'We harness the latest technology, creative thinking, and sustainability practices to ensure your conference stands out and delivers lasting value.',
+        body: 'We combine strategic planning, effective marketing and innovative event concepts to create engaging platforms that showcase businesses, encourage collaboration and generate meaningful business opportunities.',
       },
     ]),
     whyChooseCta: buildWhyChooseCta('block-69ba850ee019e', '100px'),
@@ -699,61 +749,63 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         srcSet: '/wp-content/uploads/2026/01/Rectangle-18-1024x681.jpg 1024w',
         sizes: 'auto, (min-width: 992px) 50vw, 100vw',
       },
-      [
-        'Strategic conference organisation, consultancy and programme design',
-        'Content development, speaker coaching, and agenda curation',
-        'Creative direction, environment and stage design, digital experiences',
-        'Full production management (technical, staging, AV, hybrid)',
-        'Delegate logistics, registration, guest management',
-        'Data analytics, reporting, sustainability measurement',
-        'End-to-end project management, ISO-accredited quality and safety',
-      ],
+   [
+  'Exhibition planning, strategy and professional trade show management',
+  'Conference, summit and industry forum organisation',
+  'Exhibitor acquisition, stall booking and exhibitor management',
+  'Sponsorship development, brand partnerships and activation',
+  'Visitor promotion, audience development and digital marketing',
+  'Industry networking, B2B meetings and business matchmaking',
+  'Consumer exhibitions, fitness festivals, food festivals and dog shows',
+],
+    
+),
+faq: {
+  heading: 'Frequently Asked Questions',
+  items: [
+    faqItem(
+      'What does Maxx Business Media do?',
+      'Maxx Business Media is an exhibition, conference and media organisation specialising in B2B trade shows, industry conferences, business summits and consumer events. We create platforms that connect businesses, showcase innovations and generate business opportunities.',
     ),
-    faq: {
-      heading: 'Frequently Asked Questions',
-      items: [
-        faqItem(
-          'What does a Professional Conference Organiser (PCO) do?',
-          'A professional conference organiser manages every aspect of conference planning and delivery, including strategy, venue sourcing, delegate registration, speaker management, production, logistics and post-event reporting.',
-        ),
-        faqItem(
-          'Can Maxx Business Media  organise international conferences?',
-          'Yes. We deliver conferences across the UK, Europe and internationally, managing logistics, suppliers, speakers, delegates and production teams worldwide.',
-        ),
-        faqItem(
-          'What types of conferences does Maxx Business Media  deliver?',
-          'We organise leadership conferences, association congresses, annual meetings, dealer conferences, product launches, customer conferences and global summits.',
-        ),
-        faqItem(
-          'How far in advance should a conference be planned?',
-          'Most conferences benefit from six to twelve months of planning, although larger international conferences may require a longer lead time.',
-        ),
-        faqItem(
-          'Can Maxx Business Media  manage hybrid and virtual conferences?',
-          'Yes. We integrate virtual and hybrid event solutions including live streaming, audience interaction, on-demand content and event platforms.',
-        ),
-        faqItem(
-          'What factors affect the cost of organising a conference?',
-          'Conference costs depend on the number of delegates, location, venue, duration, production requirements, content programme, event technology, accommodation and level of support required. We develop tailored recommendations around the objectives, audience and available budget rather than offering a fixed package.',
-        ),
-        faqItem(
-          'Can Maxx Business Media  support conference content and speaker management?',
-          'Yes. We can support agenda development, speaker liaison, presentation management, rehearsals, production planning and content delivery, helping create a coherent programme that keeps delegates informed and engaged.',
-        ),
-        faqItem(
-          'How do you measure conference ROI?',
-          'We measure attendance, engagement, learning outcomes, delegate satisfaction, sustainability metrics, lead generation and overall business impact.',
-        ),
-        faqItem(
-          'Why choose Maxx Business Media  as your conference organiser?',
-          'With more than three decades of experience, ISO-accredited processes and specialist delivery, we help organisations deliver conferences that support engagement and measurable outcomes.',
-        ),
-        faqItem(
-          'How does Maxx Business Media ’s Human First approach improve conferences?',
-          'Our Human First approach begins with the people attending, speaking and contributing. We shape content, communications, technology and the delegate journey around their needs, removing unnecessary friction and creating opportunities for meaningful participation, connection and learning throughout the conference.',
-        ),
-      ],
-    },
+    faqItem(
+      'What types of exhibitions does Maxx Business Media organise?',
+      'We organise industry-specific exhibitions and trade shows covering manufacturing, engineering, tooling, metrology, precision measurement and other industrial sectors, connecting manufacturers, suppliers, technology providers and buyers.',
+    ),
+    faqItem(
+      'Does Maxx Business Media organise conferences and summits?',
+      'Yes. We organise industry-focused conferences, technical summits and business forums that bring together industry leaders, experts, decision-makers and professionals for knowledge sharing, networking and collaboration.',
+    ),
+    faqItem(
+      'How can companies participate in your exhibitions?',
+      'Companies can participate as exhibitors by booking exhibition space, showcasing their products and technologies, and connecting with potential customers and business partners. Contact our team for exhibitor details, floor plans and participation packages.',
+    ),
+    faqItem(
+      'Does Maxx Business Media offer sponsorship opportunities?',
+      'Yes. We offer customised sponsorship opportunities across our exhibitions, conferences and festivals. Packages can include brand visibility, event branding, speaking opportunities, promotional activities and direct audience engagement.',
+    ),
+    faqItem(
+      'How can visitors attend your exhibitions and events?',
+      'Visitors can register through the respective event websites. Our exhibitions and conferences welcome industry professionals, manufacturers, buyers, decision-makers, students and other relevant audiences, depending on the event.',
+    ),
+    faqItem(
+      'Does Maxx Business Media organise consumer events and festivals?',
+      'Yes. In addition to B2B exhibitions and conferences, we organise consumer-focused events such as fitness festivals, food festivals, dog shows and lifestyle events that bring brands and communities together.',
+    ),
+    faqItem(
+      'How can companies become partners or associates?',
+      'We welcome collaborations with industry associations, government organisations, media partners, technology providers and business networks. Contact us to explore partnership, promotional and collaboration opportunities.',
+    ),
+    faqItem(
+      'Where does Maxx Business Media organise events?',
+      'We organise exhibitions, conferences and festivals across India, bringing together businesses, industry professionals, exhibitors and visitors from different regions and international markets.',
+    ),
+    faqItem(
+      'How can I contact Maxx Business Media?',
+      'You can reach our team through the Contact Us page on our website for exhibition participation, sponsorship enquiries, visitor information, partnerships and other business enquiries.',
+    ),
+  ],
+},
+
     relatedProjects: buildRelatedProjects([
       {
         slug: '',
@@ -792,141 +844,173 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
       },
       overlayOpacity: 0.7,
       wideCol: true,
-      heading: { level: 2, text: 'Integrated Live Experiences' },
+      heading: { level: 2, text: 'Industrial Media & Publishing' },
     },
-    displayText: {
-      id: 'block-6a68c8b54a0d0',
-      content: [{ type: 'p', children: [' Integrated Live Experiences'] }],
-    },
-    introColumns: buildIntroColumns('Where multi-disciplinary thinking drives flawless execution.', [
-      {
-        type: 'p',
-        children: [
-          {
-            type: 'strong',
-            children: [
-              'Integrated Live Experiences are where creative ambition meets operational rigour.',
-            ],
-          },
-        ],
-      },
-      {
-        type: 'p',
-        children: [
-          'Maxx Business Media  specialises in turning complex, multi‑venue, multi‑day and global briefs into connected, high‑impact experiences that engage audiences and deliver measurable results.',
-        ],
-      },
-    ]),
-    stackedCards: {
-      id: 'block-69cce372b50b9',
-      backgroundColor: '#05010f',
-      panels: [
-        panel(
-          'Holistic, attendee‑led journeys',
-          {
-            src: '/wp-content/uploads/2025/08/RCOG-World-Congress-7-1024x789.jpg',
-            alt: 'RCOG World Congress',
-            width: '1024',
-            height: '789',
-            srcSet: '/wp-content/uploads/2025/08/RCOG-World-Congress-7-1024x789.jpg 1024w',
-          },
-          [
-            'Our approach is fully end-to-end. We work with you from the first strategic conversation through creative thinking, technical planning, onsite delivery and post‑event review. Every project follows a proven process, supported by ISO‑accredited quality standards and a clear focus on your objectives.',
+   
+displayText: {
+  id: 'block-6a68c8b54a0d0',
+  content: [{ type: 'p', children: ['Industrial Media & Publishing'] }],
+},
+
+introColumns: buildIntroColumns(
+  'Informing Industries. Connecting Businesses. Driving Growth.',
+  [
+    {
+      type: 'p',
+      children: [
+        {
+          type: 'strong',
+          children: [
+            'Industry-focused media plays an important role in connecting businesses, sharing knowledge, showcasing innovations and keeping professionals informed about changing technologies and market developments.',
           ],
-        ),
-        panel(
-          'Creative strategy and experience design',
-          {
-            src: '/wp-content/uploads/2026/03/Swift-2-1024x789.jpg',
-            alt: 'Swift Stand at Sibos',
-            width: '1024',
-            height: '789',
-            srcSet: '/wp-content/uploads/2026/03/Swift-2-1024x789.jpg 1024w',
-          },
-          [
-            { type: 'strong', children: ['Concept to Reality:'] },
-            ' Our creative team develops compelling narratives, intelligently designed environments and clear staging that bring your brand to life. We combine architectural, set and spatial design with digital and multimedia elements to create experiences that resonate.',
-            { type: 'br' },
-            ' ',
-            { type: 'strong', children: ['Content & Messaging:'] },
-            ' We craft simple, effective messaging so every touchpoint, physical or digital, supports your objectives and encourages engagement.',
-          ],
-        ),
-        panel(
-          'Technical production and show management',
-          {
-            src: '/wp-content/uploads/2026/03/Cisco-Live-World-of-Solutions-7-1024x789.jpg',
-            alt: 'Exhibition stands at Cisco World of Solutions',
-            width: '1024',
-            height: '789',
-            srcSet:
-              '/wp-content/uploads/2026/03/Cisco-Live-World-of-Solutions-7-1024x789.jpg 1024w, /wp-content/uploads/2026/03/Cisco-Live-World-of-Solutions-7-2048x1578.jpg 2048w',
-          },
-          [
-            { type: 'strong', children: ['Production Expertise:'] },
-            ' Our technical directors, stage managers and production specialists manage every detail; AV, lighting, multimedia, broadcast and talent. We deliver a smooth production environment built on creative clarity and operational discipline.',
-            { type: 'br' },
-            ' ',
-            { type: 'strong', children: ['Hybrid & Digital Integration:'] },
-            ' We connect digital platforms, apps and interactive tools to extend reach and support participation online and onsite.',
-          ],
-        ),
-        panel(
-          'Seamless logistics and project management',
-          {
-            src: '/wp-content/uploads/2026/03/Sibos_Sibos_08-1024x789.jpg',
-            alt: 'Theatre at Sibos event',
-            width: '1024',
-            height: '789',
-            srcSet: '/wp-content/uploads/2026/03/Sibos_Sibos_08-1024x789.jpg 1024w',
-          },
-          [
-            { type: 'strong', children: ['Global Delivery:'] },
-            ' With a UK‑based core team and a global network, we scale to deliver anywhere. We coordinate venues, travel, accommodation, catering and suppliers to ensure every detail is planned and delivered with care.',
-            { type: 'br' },
-            ' ',
-            { type: 'strong', children: ['Risk & Safety:'] },
-            ' Safety and compliance underpin every project. We work to robust risk management frameworks and ISO standards (20121/14001/45001). Our IOSH and NEBOSH‑trained team applies these standards across our supply chain.',
-          ],
-        ),
-        panel(
-          'Data, measurement and continuous improvement',
-          {
-            src: '/wp-content/uploads/2026/03/PRI-in-Person-5-1024x789.jpg',
-            alt: 'PRI in Person',
-            width: '1024',
-            height: '789',
-            srcSet: '/wp-content/uploads/2026/03/PRI-in-Person-5-1024x789.jpg 1024w',
-          },
-          [
-            { type: 'strong', children: ['Analytics & Reporting:'] },
-            ' We embed measurement into every project, including real‑time sustainability reporting through TRACE. Post‑event reviews provide clear insights and shape future strategy.',
-            { type: 'br' },
-            ' ',
-            { type: 'strong', children: ['Sustainability by Design:'] },
-            ' Sustainability is built in from the start. We use circular design principles, prioritise local sourcing, and track carbon reduction.',
-          ],
-        ),
-        panel(
-          'Partnership, agility and innovation',
-          {
-            src: '/wp-content/uploads/2026/03/Sibos-Foodhall-1024x576.jpg',
-            alt: 'Sibos foodhall',
-            width: '1024',
-            height: '576',
-            srcSet: '/wp-content/uploads/2026/03/Sibos-Foodhall-1024x576.jpg 1024w',
-          },
-          [
-            { type: 'strong', children: ['Agile Collaboration:'] },
-            ' We work as part of your team, adapting quickly and scaling as needed. Transparent processes and open‑book pricing build trust throughout delivery.',
-            { type: 'br' },
-            ' ',
-            { type: 'strong', children: ['Award‑Winning Delivery:'] },
-            ' Our work includes major international conferences, exhibitions and experiences in the technology, finance, automotive, and not-for-profit sectors, and is recognised for creativity, innovation, and responsible delivery.',
-          ],
-        ),
+        },
       ],
     },
+    {
+      type: 'p',
+      children: [
+        'Maxx Business Media develops specialised industrial media platforms and publications that serve the manufacturing, engineering, tooling and metrology sectors. Through our digital platforms, industry magazines and targeted communication channels, we help businesses reach relevant audiences and strengthen their industry presence.',
+      ],
+    },
+  ],
+),
+
+stackedCards: {
+  id: 'block-69cce372b50b9',
+  backgroundColor: '#05010f',
+  panels: [
+    panel(
+      'Specialised industrial media platforms',
+      {
+        src: '/wp-content/uploads/2025/08/RCOG-World-Congress-7-1024x789.jpg',
+        alt: 'Industrial media and publishing',
+        width: '1024',
+        height: '789',
+        srcSet: '/wp-content/uploads/2025/08/RCOG-World-Congress-7-1024x789.jpg 1024w',
+      },
+      [
+        'We develop focused media platforms that serve specific industrial sectors and professional communities. Our platforms deliver relevant industry news, technology developments, company updates, product information and business insights, helping manufacturers and technology providers connect with their target markets.',
+      ],
+    ),
+
+    panel(
+      'ToolingTrends.com – The tooling industry platform',
+      {
+        src: '/wp-content/uploads/2026/03/Swift-2-1024x789.jpg',
+        alt: 'Tooling, die and mould manufacturing technology',
+        width: '1024',
+        height: '789',
+        srcSet: '/wp-content/uploads/2026/03/Swift-2-1024x789.jpg 1024w',
+      },
+      [
+        { type: 'strong', children: ['Industry Coverage:'] },
+        ' ToolingTrends.com focuses on dies and moulds, cutting tools, tool holders, jigs and fixtures, precision tooling and advanced manufacturing technologies.',
+        { type: 'br' },
+        ' ',
+        { type: 'strong', children: ['Company & Product Promotion:'] },
+        ' We provide opportunities for tooling manufacturers, suppliers and technology providers to showcase their products, capabilities, innovations and business developments.',
+        { type: 'br' },
+        ' ',
+        { type: 'strong', children: ['Industry Information:'] },
+        ' Through news, articles, product updates and company profiles, we help professionals stay informed about developments across the tooling ecosystem.',
+      ],
+    ),
+
+    panel(
+      'MetrologyUpdate.com – Precision measurement and quality',
+      {
+        src: '/wp-content/uploads/2026/03/Cisco-Live-World-of-Solutions-7-1024x789.jpg',
+        alt: 'Precision metrology and industrial measurement',
+        width: '1024',
+        height: '789',
+        srcSet:
+          '/wp-content/uploads/2026/03/Cisco-Live-World-of-Solutions-7-1024x789.jpg 1024w, /wp-content/uploads/2026/03/Cisco-Live-World-of-Solutions-7-2048x1578.jpg 2048w',
+      },
+      [
+        { type: 'strong', children: ['Metrology & Measurement:'] },
+        ' MetrologyUpdate.com covers coordinate measuring machines, dimensional metrology, precision measurement, optical inspection, calibration and testing technologies.',
+        { type: 'br' },
+        ' ',
+        { type: 'strong', children: ['Quality & Inspection:'] },
+        ' We bring together information on quality engineering, industrial inspection, measurement systems and advanced quality assurance solutions.',
+        { type: 'br' },
+        ' ',
+        { type: 'strong', children: ['Technology & Industry Updates:'] },
+        ' Our platform highlights new technologies, company developments, product launches and innovations from the global metrology and quality industry.',
+      ],
+    ),
+
+    panel(
+      'Industrial magazines – Print and digital publishing',
+      {
+        src: '/wp-content/uploads/2026/03/Sibos_Sibos_08-1024x789.jpg',
+        alt: 'Industrial magazine and publishing',
+        width: '1024',
+        height: '789',
+        srcSet: '/wp-content/uploads/2026/03/Sibos_Sibos_08-1024x789.jpg 1024w',
+      },
+      [
+        { type: 'strong', children: ['Industry Publications:'] },
+        ' We develop specialised magazines and publications featuring industrial news, technical articles, company profiles, product innovations and market developments.',
+        { type: 'br' },
+        ' ',
+        { type: 'strong', children: ['Editorial Content:'] },
+        ' We publish informative industry-focused content that highlights manufacturing developments, emerging technologies, business achievements and expert perspectives.',
+        { type: 'br' },
+        ' ',
+        { type: 'strong', children: ['Print & Digital Reach:'] },
+        ' Our publishing initiatives provide businesses with opportunities to communicate with industry professionals through print and digital media.',
+      ],
+    ),
+
+    panel(
+      'Advertising, branding and business promotion',
+      {
+        src: '/wp-content/uploads/2026/03/PRI-in-Person-5-1024x789.jpg',
+        alt: 'Industrial business promotion and marketing',
+        width: '1024',
+        height: '789',
+        srcSet: '/wp-content/uploads/2026/03/PRI-in-Person-5-1024x789.jpg 1024w',
+      },
+      [
+        { type: 'strong', children: ['Digital Advertising:'] },
+        ' We offer targeted advertising opportunities across our specialised industrial media platforms to help businesses reach relevant professional audiences.',
+        { type: 'br' },
+        ' ',
+        { type: 'strong', children: ['Sponsored Content:'] },
+        ' Companies can promote their technologies, product launches, company achievements and industry expertise through customised editorial-style promotional content.',
+        { type: 'br' },
+        ' ',
+        { type: 'strong', children: ['Integrated Media Campaigns:'] },
+        ' We combine website advertising, email promotions, magazine advertising and digital communication to support business visibility and brand awareness.',
+      ],
+    ),
+
+    panel(
+      'Industry knowledge, networking and market connections',
+      {
+        src: '/wp-content/uploads/2026/03/Sibos-Foodhall-1024x576.jpg',
+        alt: 'Industrial business networking and industry connections',
+        width: '1024',
+        height: '576',
+        srcSet: '/wp-content/uploads/2026/03/Sibos-Foodhall-1024x576.jpg 1024w',
+      },
+      [
+        { type: 'strong', children: ['Industry Engagement:'] },
+        ' We connect manufacturers, suppliers, technology providers, industry associations and professionals through relevant media and communication platforms.',
+        { type: 'br' },
+        ' ',
+        { type: 'strong', children: ['Business Visibility:'] },
+        ' Our platforms help companies communicate their expertise, strengthen brand recognition and reach potential customers and business partners.',
+        { type: 'br' },
+        ' ',
+        { type: 'strong', children: ['Integrated Media & Events:'] },
+        ' By bringing together industrial publishing, digital media, exhibitions and conferences, Maxx Business Media creates multiple opportunities for businesses to engage with their industries.',
+      ],
+    ),
+  ],
+},
+
     workGrid: {
       id: 'block-69c5273eaa30a',
       backgroundColor: '#05010f',
@@ -980,17 +1064,17 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
     },
     whyChooseHeading: buildWhyChooseHeading('Why choose Maxx Business Media ?'),
     whyChooseColumns: buildWhyChooseColumns([
-      {
-        title: 'Agility & Scale',
-        body: 'Our core team of UK-based specialists is supported by a global network of associates, enabling us to scale and adapt to complex, multi-stream programmes anywhere in the world.',
+       {
+        title: 'Expertise & Experience',
+        body: 'Our understanding of diverse industries and business sectors enables us to organise focused exhibitions, conferences and public events that bring the right audiences, businesses and opportunities together.',
       },
       {
-        title: 'Trusted Partnership',
-        body: 'We work as an extension of your team with transparent processes, open-book pricing options, and governance aligned to ISO/GDPR standards so you have confidence at every stage.',
+        title: 'Industry Relationships',
+        body: 'We build lasting relationships with exhibitors, sponsors, industry associations, partners and stakeholders through transparent communication, professional service and a commitment to delivering value.',
       },
       {
         title: 'Innovation & Impact',
-        body: 'We combine creative leadership with technical delivery, digital integration, and measurement (including sustainability reporting) to create joined-up attendee journeys and prove value against your KPIs.',
+        body: 'We combine strategic planning, effective marketing and innovative event concepts to create engaging platforms that showcase businesses, encourage collaboration and generate meaningful business opportunities.',
       },
     ]),
     whyChooseCta: buildWhyChooseCta('block-69ba98eba317c', '50px'),
@@ -1004,13 +1088,14 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         parallaxSpeed: '.8',
       },
       [
-        'Strategic event consultancy and programme design',
-        'Creative direction, environment and set design, content development',
-        'Full technical production (AV, staging, multimedia, hybrid/digital)',
-        'Exhibition management, health & safety, supply chain management',
-        'Delegate logistics, registration and guest management',
-        'Data analytics, sustainability measurement, post‑event reporting',
-        'End‑to‑end project management, ISO‑accredited quality and safety',
+        'Exhibition planning, strategy and professional trade show management',
+ 'Conference, summit and industry forum organisation',
+ 'Exhibitor acquisition, stall booking and exhibitor management',
+ 'Sponsorship development, brand partnerships and activation',
+ 'Visitor promotion, audience development and digital marketing',
+ 'Industry networking, B2B meetings and business matchmaking',
+ 'Consumer exhibitions, fitness festivals, food festivals and dog shows',
+
       ],
     ),
     faq: {
@@ -1033,11 +1118,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
           'We measure attendee engagement, participation, lead generation, sustainability performance, audience satisfaction and business outcomes, providing detailed post-event reporting and recommendations.',
         ),
         faqItem(
-          'Can integrated live experiences include digital and hybrid elements?',
+          'Can Industrial Media & Publishing include digital and hybrid elements?',
           'Yes. We combine physical events with digital platforms, event apps, live streaming, audience engagement tools and data analytics to extend reach and support engagement.',
         ),
         faqItem(
-          'Why choose Maxx Business Media  for integrated live experiences?',
+          'Why choose Maxx Business Media  for Industrial Media & Publishing?',
           'Clients choose Maxx Business Media  because we bring strategy, creativity, technology and delivery together under one team, ensuring consistency, efficiency and measurable results.',
         ),
         faqItem(
@@ -1045,11 +1130,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
           'We bring strategy, creative, production, technology and logistics together within one coordinated project team. This creates clear accountability, consistent decision-making and a connected attendee journey from initial planning through to post-event evaluation.',
         ),
         faqItem(
-          'How do integrated live experiences improve audience engagement?',
-          'Integrated live experiences create connected journeys across every touchpoint, helping audiences engage more deeply with content, brands and experiences before, during and after the event.',
+          'How do Industrial Media & Publishing improve audience engagement?',
+          'Industrial Media & Publishing create connected journeys across every touchpoint, helping audiences engage more deeply with content, brands and experiences before, during and after the event.',
         ),
         faqItem(
-          'How does Maxx Business Media ’s Human First approach shape integrated live experiences?',
+          'How does Maxx Business Media ’s Human First approach shape Industrial Media & Publishing?',
           'Our Human First approach starts with what audiences need to think, feel and do, then connects strategy, creative, production, technology and delivery around that journey. This ensures every touchpoint works together with purpose, creating experiences that feel coherent, intuitive and relevant rather than simply combining multiple services.',
         ),
       ],
@@ -1098,119 +1183,147 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
       id: 'block-6a68c70cde934',
       content: [{ type: 'p', children: [' Professional Exhibition Organisers'] }],
     },
-    introColumns: buildIntroColumns('Transforming spaces, amplifying brands.', [
-      {
-        type: 'p',
-        children: [
-          {
-            type: 'strong',
-            children: [
-              'Exhibitions are dynamic spaces where brands connect with audiences and achieve commercial objectives.',
-            ],
-          },
-        ],
-      },
-      {
-        type: 'p',
-        children: [
-          'With more than 30 years’ experience, Maxx Business Media  delivers exhibition solutions that attract, engage and convert.',
-        ],
-      },
-    ]),
-    stackedCards: {
-      id: 'block-69cce565cf0dc',
-      backgroundColor: '#05010f',
-      panels: [
-        panel(
-          'End-to-end exhibition organisation and management',
-          {
-            src: '/wp-content/uploads/2025/10/Societe-Generale-5-1024x789.jpg',
-            alt: 'Société Générale exhibition stand',
-            width: '1024',
-            height: '789',
-            srcSet: '/wp-content/uploads/2025/10/Societe-Generale-5-1024x789.jpg 1024w',
-          },
-          [
-            'We manage every part of your exhibition presence: strategy, design, build, logistics, live management, and post‑event insight. From single stands to global programmes and show features, we deliver with precision.',
+   
+introColumns: buildIntroColumns(
+  'Creating Business Platforms. Connecting Industries.',
+  [
+    {
+      type: 'p',
+      children: [
+        {
+          type: 'strong',
+          children: [
+            'Exhibitions are powerful business platforms that bring industries together, showcase innovations, facilitate meaningful connections and create new market opportunities.',
           ],
-        ),
-        panel(
-          'Strategic, creative, and operational excellence',
-          {
-            src: '/wp-content/uploads/2026/03/Swift-6-1024x789.jpg',
-            alt: 'Swift Stand at Sibos',
-            width: '1024',
-            height: '789',
-            srcSet: '/wp-content/uploads/2026/03/Swift-6-1024x789.jpg 1024w',
-          },
-          [
-            { type: 'strong', children: ['Strategic Planning:'] },
-            ' We shape exhibition strategies aligned with your objectives and audience.',
-            { type: 'br' },
-            ' ',
-            { type: 'strong', children: ['Creative & Design:'] },
-            ' Our creative team develops content, environments and experiential elements that draw people in and support meaningful interaction.',
-            { type: 'br' },
-            ' ',
-            { type: 'strong', children: ['Design & Production:'] },
-            ' We deliver modular and bespoke builds that are visually strong, functional and responsible.',
-          ],
-        ),
-        panel(
-          'Seamless logistics and live show management',
-          {
-            src: '/wp-content/uploads/2025/07/ALK-4-1024x789.jpg',
-            alt: 'ALK exhibition stand',
-            width: '1024',
-            height: '789',
-            srcSet: '/wp-content/uploads/2025/07/ALK-4-1024x789.jpg 1024w',
-          },
-          [
-            { type: 'strong', children: ['Programme Management:'] },
-            ' We oversee scheduling, logistics and supplier coordination across single or multi‑show calendars.',
-            { type: 'br' },
-            ' ',
-            { type: 'strong', children: ['Live Show Management:'] },
-            ' Our team manages build, breakdown, exhibitor support, floorplan management, safety, and visitor flow.',
-            { type: 'br' },
-            ' ',
-            { type: 'strong', children: ['Staff Training & Engagement:'] },
-            ' We train teams to improve engagement and ensure consistent audience experience.',
-          ],
-        ),
-        panel(
-          'Data, measurement and ROI',
-          {
-            src: '/wp-content/uploads/2025/10/Banco-KEVE-and-BCI-4-1024x789.jpg',
-            alt: 'BCI exhibition stand',
-            width: '1024',
-            height: '789',
-            srcSet: '/wp-content/uploads/2025/10/Banco-KEVE-and-BCI-4-1024x789.jpg 1024w',
-          },
-          [
-            { type: 'strong', children: ['Data & Analytics:'] },
-            ' We track engagement, impact and sustainability using industry tools.',
-            { type: 'br' },
-            ' ',
-            { type: 'strong', children: ['Continuous Improvement:'] },
-            ' Post‑event reviews provide insights and opportunities for refinement.',
-          ],
-        ),
-        panel(
-          'Sustainability at the core',
-          {
-            src: '/wp-content/uploads/2026/03/Swift-A-1024x789.jpg',
-            alt: 'Swift stand render',
-            width: '1024',
-            height: '789',
-            srcSet: '/wp-content/uploads/2026/03/Swift-A-1024x789.jpg 1024w',
-          },
-          [
-            'We focus on local sourcing, circular design, and measurable carbon reduction, supported by TRACE and ISO‑accredited processes.',
-          ],
-        ),
+        },
       ],
     },
+    {
+      type: 'p',
+      children: [
+        'With extensive experience in B2B media, trade exhibitions and industry engagement, Maxx Business Media specialises in organising professional exhibitions, international trade shows and industry-focused conferences that connect manufacturers, technology providers, buyers and business leaders.',
+      ],
+    },
+  ],
+),
+
+stackedCards: {
+  id: 'block-69cce565cf0dc',
+  backgroundColor: '#05010f',
+  panels: [
+    panel(
+      'End-to-end exhibition planning and organisation',
+      {
+        src: '/wp-content/uploads/2025/10/Societe-Generale-5-1024x789.jpg',
+        alt: 'Professional exhibition organisation',
+        width: '1024',
+        height: '789',
+        srcSet: '/wp-content/uploads/2025/10/Societe-Generale-5-1024x789.jpg 1024w',
+      },
+      [
+        'From concept development and strategic planning to venue selection, floor plan management, exhibitor coordination and on-site execution, we manage every stage of the exhibition lifecycle. Our objective is to create professionally organised trade shows that deliver measurable business opportunities.',
+      ],
+    ),
+
+    panel(
+      'Exhibitor acquisition and strategic marketing',
+      {
+        src: '/wp-content/uploads/2026/03/Swift-6-1024x789.jpg',
+        alt: 'Exhibitors showcasing products and technologies',
+        width: '1024',
+        height: '789',
+        srcSet: '/wp-content/uploads/2026/03/Swift-6-1024x789.jpg 1024w',
+      },
+      [
+        { type: 'strong', children: ['Exhibitor Acquisition:'] },
+        ' We identify, engage and onboard manufacturers, suppliers, technology providers and leading industry brands to build a strong and relevant exhibitor base.',
+        { type: 'br' },
+        ' ',
+        { type: 'strong', children: ['Integrated Marketing:'] },
+        ' We implement targeted promotional campaigns through digital marketing, industry publications, email marketing, social media and strategic media partnerships.',
+        { type: 'br' },
+        ' ',
+        { type: 'strong', children: ['Visitor Promotion:'] },
+        ' We connect with industry professionals, procurement heads, decision-makers, engineers, buyers and business owners to attract quality trade visitors.',
+      ],
+    ),
+
+    panel(
+      'Industry conferences and knowledge platforms',
+      {
+        src: '/wp-content/uploads/2025/07/ALK-4-1024x789.jpg',
+        alt: 'Industry conference and business networking',
+        width: '1024',
+        height: '789',
+        srcSet: '/wp-content/uploads/2025/07/ALK-4-1024x789.jpg 1024w',
+      },
+      [
+        { type: 'strong', children: ['Conference Development:'] },
+        ' We conceptualise and organise industry-specific conferences, technical seminars and knowledge-sharing sessions around emerging technologies and business trends.',
+        { type: 'br' },
+        ' ',
+        { type: 'strong', children: ['Expert Speakers & Industry Leaders:'] },
+        ' We engage industry experts, corporate leaders, technical specialists and institutional representatives to deliver valuable insights.',
+        { type: 'br' },
+        ' ',
+        { type: 'strong', children: ['Business Networking:'] },
+        ' We facilitate meaningful interactions between manufacturers, technology providers, buyers, policymakers and industry stakeholders.',
+      ],
+    ),
+
+    panel(
+      'Sponsorship, partnerships and business development',
+      {
+        src: '/wp-content/uploads/2025/10/Banco-KEVE-and-BCI-4-1024x789.jpg',
+        alt: 'Exhibition sponsorship and brand engagement',
+        width: '1024',
+        height: '789',
+        srcSet: '/wp-content/uploads/2025/10/Banco-KEVE-and-BCI-4-1024x789.jpg 1024w',
+      },
+      [
+        { type: 'strong', children: ['Sponsorship Development:'] },
+        ' We create customised sponsorship opportunities that help brands strengthen visibility, demonstrate expertise and engage with targeted business audiences.',
+        { type: 'br' },
+        ' ',
+        { type: 'strong', children: ['Industry Associations & Partnerships:'] },
+        ' We collaborate with trade associations, chambers of commerce, industry institutions, government bodies and international partners to strengthen event reach and credibility.',
+        { type: 'br' },
+        ' ',
+        { type: 'strong', children: ['International Business Connections:'] },
+        ' We facilitate cross-border industry participation, international exhibitor representation and business networking opportunities.',
+      ],
+    ),
+
+    panel(
+      'Exhibition operations and event management',
+      {
+        src: '/wp-content/uploads/2026/03/Swift-A-1024x789.jpg',
+        alt: 'Exhibition operations and event management',
+        width: '1024',
+        height: '789',
+        srcSet: '/wp-content/uploads/2026/03/Swift-A-1024x789.jpg 1024w',
+      },
+      [
+        'Our team coordinates venue operations, exhibition infrastructure, exhibitor services, registrations, visitor management, technical requirements and on-site execution. We focus on delivering seamless event experiences for exhibitors, sponsors, speakers and visitors.',
+      ],
+    ),
+
+    panel(
+      'Industry media and year-round engagement',
+      {
+        src: '/wp-content/uploads/2026/03/Swift-A-1024x789.jpg',
+        alt: 'Industry media and business communication',
+        width: '1024',
+        height: '789',
+        srcSet: '/wp-content/uploads/2026/03/Swift-A-1024x789.jpg 1024w',
+      },
+      [
+        'Through our industry-focused media platforms and publications, we extend engagement beyond the exhibition floor. We connect businesses with relevant industry information, market developments, technology updates and promotional opportunities throughout the year.',
+      ],
+    ),
+  ],
+},
+
     workGrid: {
       id: 'block-69c5278b79a46',
       backgroundColor: '#05010f',
@@ -1282,17 +1395,17 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
     },
     whyChooseHeading: buildWhyChooseHeading('Why choose Maxx Business Media ?'),
     whyChooseColumns: buildWhyChooseColumns([
-      {
-        title: 'Agility & Scale',
-        body: 'Our core team of UK-based exhibition specialists is supported by a global network of associates, enabling us to scale and adapt to any brief, anywhere in the world.',
+       {
+        title: 'Expertise & Experience',
+        body: 'Our understanding of diverse industries and business sectors enables us to organise focused exhibitions, conferences and public events that bring the right audiences, businesses and opportunities together.',
       },
       {
-        title: 'Trusted Partnership',
-        body: 'We are honest, authentic, and committed to doing the right thing. Our clients benefit from transparent processes, open-book pricing, and a relentless focus on measurable results.',
+        title: 'Industry Relationships',
+        body: 'We build lasting relationships with exhibitors, sponsors, industry associations, partners and stakeholders through transparent communication, professional service and a commitment to delivering value.',
       },
       {
         title: 'Innovation & Impact',
-        body: 'We harness the latest technology, creative thinking, and sustainability practices to ensure your exhibition stands out and delivers lasting value.',
+        body: 'We combine strategic planning, effective marketing and innovative event concepts to create engaging platforms that showcase businesses, encourage collaboration and generate meaningful business opportunities.',
       },
     ]),
     whyChooseCta: buildWhyChooseCta('block-69ba9971ad6f1', '100px'),
@@ -1305,56 +1418,78 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         sizes: 'auto, (min-width: 992px) 50vw, 100vw',
       },
       [
-        'Strategic exhibition consultancy and programme design',
-        'Creative direction, content development, and experiential design',
-        'Full design & build (modular, bespoke, global)',
-        'Programme management, logistics, and supplier coordination',
-        'Live show management and exhibitor support',
-        'Data analytics, reporting, and sustainability measurement',
-        'End-to-end project management, ISO-accredited quality and safety',
+  'Exhibition planning, strategy and professional trade show management',
+  'Conference, summit and industry forum organisation',
+  'Exhibitor acquisition, stall booking and exhibitor management',
+  'Sponsorship development, brand partnerships and activation',
+  'Visitor promotion, audience development and digital marketing',
+  'Industry networking, B2B meetings and business matchmaking',
+  'Consumer exhibitions, fitness festivals, food festivals and dog shows',
       ],
     ),
-    faq: {
-      heading: 'Frequently Asked Questions',
-      items: [
-        faqItem(
-          'What does a professional exhibition organiser do?',
-          'A professional exhibition organiser manages every aspect of an exhibition programme, including planning, stand design, production, logistics, exhibitor management and live event delivery.',
-        ),
-        faqItem(
-          'Does Maxx Business Media  provide exhibition stand design and build services?',
-          'Yes. We provide complete exhibition design and build services, from creative concepts and project management to production, installation and on-site support.',
-        ),
-        faqItem(
-          'Can Maxx Business Media  manage international exhibition programmes?',
-          'Yes. We support organisations exhibiting at trade shows, exhibitions and industry events worldwide through our experienced delivery teams and global supplier network.',
-        ),
-        faqItem(
-          'What types of exhibition projects do you deliver?',
-          'We deliver exhibition stands, pavilions, show features, experiential activations and multi-event exhibition programmes across numerous sectors',
-        ),
-        faqItem(
-          'Can Maxx Business Media  manage a programme of exhibition stands across multiple events?',
-          'Yes. We can create scalable exhibition programmes for brands attending multiple shows, coordinating design, production, storage, logistics, installation and on-site delivery to maintain consistency and improve efficiency across the programme.',
-        ),
-        faqItem(
-          'How do you help exhibitors generate more leads?',
-          'We combine visitor engagement strategies, event technology, lead capture tools and exhibition staff training to support lead generation and commercial outcomes.',
-        ),
-        faqItem(
-          'Does Maxx Business Media  offer sustainable exhibition solutions?',
-          'Yes. We incorporate sustainable materials, modular design principles, carbon reduction initiatives and sustainability reporting into exhibition programmes.',
-        ),
-        faqItem(
-          'How much does exhibition stand design and build cost?',
-          'Costs vary depending on size, location, complexity and objectives. We provide tailored solutions designed to maximise value and business outcomes.',
-        ),
-        faqItem(
-          'How does Maxx Business Media ’s Human First approach influence exhibition design?',
-          'Our Human First approach considers how people will discover, enter, navigate and interact with an exhibition space. We combine audience insight, clear storytelling and purposeful design to create environments that are welcoming, intuitive and engaging, helping brands start more meaningful conversations with visitors.',
-        ),
-      ],
-    },
+    
+faq: {
+  heading: 'Frequently Asked Questions',
+  items: [
+    faqItem(
+      'What does Maxx Business Media do?',
+      'Maxx Business Media is a B2B exhibition organiser, conference organiser and industrial media company. We specialise in organising industry-focused trade exhibitions, international business events, technical conferences and industry networking platforms that connect manufacturers, suppliers, technology providers and business professionals.',
+    ),
+    faqItem(
+      'What types of exhibitions does Maxx Business Media organise?',
+      'We organise specialised B2B trade exhibitions and industry-focused events across manufacturing, engineering, tooling, die and mould, metrology, precision measurement and other industrial sectors. Our exhibitions provide platforms for companies to showcase products, introduce technologies and develop new business opportunities.',
+    ),
+    faqItem(
+      'Does Maxx Business Media organise international exhibitions?',
+      'Yes. We develop exhibitions with international participation and work towards connecting Indian manufacturers and technology providers with global companies, suppliers, buyers and industry professionals. We also facilitate international exhibitor participation through industry networks and strategic partnerships.',
+    ),
+    faqItem(
+      'Does Maxx Business Media organise conferences and industry summits?',
+      'Yes. We conceptualise and organise industry-specific conferences, technical seminars, knowledge-sharing sessions and business summits. These platforms bring together industry leaders, technical experts, corporate representatives and institutional stakeholders to discuss emerging technologies, market developments and industry opportunities.',
+    ),
+    faqItem(
+      'How can companies participate as exhibitors?',
+      'Companies interested in exhibiting can contact our team to receive event information, exhibition space details, floor plans, participation rates and booking procedures. Our team assists exhibitors throughout the booking process and coordinates their participation before and during the exhibition.',
+    ),
+    faqItem(
+      'Does Maxx Business Media offer exhibition sponsorship opportunities?',
+      'Yes. We develop customised sponsorship and brand partnership opportunities for companies looking to strengthen their industry presence, showcase expertise and connect with targeted business audiences. Sponsorship benefits may include brand visibility, exhibition presence, conference participation, speaking opportunities and promotional exposure, depending on the event and sponsorship package.',
+    ),
+    faqItem(
+      'Who visits Maxx Business Media exhibitions?',
+      'Our exhibitions are designed for relevant B2B audiences, including manufacturers, industrial buyers, procurement professionals, engineers, plant heads, business owners, technology specialists, consultants, distributors, OEMs and decision-makers. Visitor profiles vary depending on the industry and theme of each exhibition.',
+    ),
+    faqItem(
+      'How does Maxx Business Media promote its exhibitions?',
+      'We use integrated marketing and visitor promotion strategies, including digital advertising, search engine marketing, email campaigns, social media, industry publications, media partnerships, association networks and direct industry outreach to reach relevant exhibitors and trade visitors.',
+    ),
+    faqItem(
+      'Does Maxx Business Media collaborate with industry associations and institutions?',
+      'Yes. We work with industry associations, trade bodies, chambers of commerce, educational institutions, technical organisations and other industry stakeholders to develop meaningful partnerships, expand event reach and encourage greater industry participation.',
+    ),
+    faqItem(
+      'Does Maxx Business Media publish industrial magazines and digital content?',
+      'Yes. Through our industrial media initiatives, we provide industry news, technology updates, company developments, product information and business communication platforms. Our media activities help manufacturers and technology providers improve brand visibility and connect with relevant industry audiences.',
+    ),
+    faqItem(
+      'Can companies advertise and promote their products through Maxx Business Media?',
+      'Yes. We offer industry-focused promotional opportunities through our media platforms, publications, digital channels, exhibitions and event partnerships. Businesses can connect with us to explore advertising, brand promotion, product launches and customised marketing opportunities.',
+    ),
+    faqItem(
+      'How can I become a partner or supporting association for an exhibition?',
+      'Industry associations, chambers of commerce, institutions and professional organisations can collaborate with us as supporting associations, knowledge partners or strategic partners. Such collaborations help promote industry participation, knowledge exchange and business networking.',
+    ),
+    faqItem(
+      'Where can I find information about upcoming exhibitions and events?',
+      'You can visit the Maxx Business Media website and our individual event websites for information about upcoming exhibitions, conferences, dates, venues, exhibitor participation, sponsorship opportunities and visitor registration.',
+    ),
+    faqItem(
+      'How can I contact Maxx Business Media for business enquiries?',
+      'For exhibitor enquiries, sponsorship proposals, media partnerships, advertising opportunities, event collaborations and general business enquiries, please contact our team through the contact details and enquiry forms available on the Maxx Business Media website.',
+    ),
+  ],
+},
+
     relatedProjects: buildRelatedProjects([
       {
         slug: '',

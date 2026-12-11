@@ -11,7 +11,7 @@ const WHAT_WE_DO_LINKS = [
   { href: '/our-work/conferences', label: 'Conferences' },
   { href: '/our-work/professional-exhibition-organisers', label: 'Exhibitions' },
   { href: '/our-work/events', label: 'Events' },
-  { href: '/our-work/integrated-live-experiences', label: 'Integrated Live Experiences' },
+  { href: '/our-work/integrated-live-experiences', label: 'Industrial Media & Publishing' },
   { href: '/our-work/sponsorship-activation', label: 'Sponsorship & Activations' },
 ];
 

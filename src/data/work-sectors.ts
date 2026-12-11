@@ -273,7 +273,7 @@ export const WORK_SECTORS: Record<WorkSectorSlug, WorkSectorPageData> = {
         {
           type: 'p',
           children: [
-            'From international air shows and defence exhibitions to leadership conferences, VIP hospitality programmes and stakeholder engagement events, we design and deliver integrated live experiences for the aerospace, defence and aviation sectors worldwide.',
+            'From international air shows and defence exhibitions to leadership conferences, VIP hospitality programmes and stakeholder engagement events, we design and deliver Industrial Media & Publishing for the aerospace, defence and aviation sectors worldwide.',
           ],
         },
         {
@@ -470,7 +470,7 @@ export const WORK_SECTORS: Record<WorkSectorSlug, WorkSectorPageData> = {
       heading: 'Automotive events, experiences and exhibitions that move people',
       headingColor: '#ffffff',
       intro: pNodes(
-        'From model launches and press drives to dealer conferences and sponsorship activations, we design and deliver integrated live experiences that put your brand in the driving seat. Our teams combine audience insight, creative direction and meticulous operations to create moments that inform, inspire and convert on the stand, on stage and out on the road. We create powerful human experiences that turn interest into lasting advocacy.',
+        'From model launches and press drives to dealer conferences and sponsorship activations, we design and deliver Industrial Media & Publishing that put your brand in the driving seat. Our teams combine audience insight, creative direction and meticulous operations to create moments that inform, inspire and convert on the stand, on stage and out on the road. We create powerful human experiences that turn interest into lasting advocacy.',
       ),
       items: [
         sectorServiceCard('What we deliver', [

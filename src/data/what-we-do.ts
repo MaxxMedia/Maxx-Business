@@ -13,7 +13,7 @@ export const WHAT_WE_DO_HERO: HeroBannerProps = {
 
 export const WHAT_WE_DO_SERVICES: ScrollServiceCard[] = [
   {
-    title: 'Integrated live experiences',
+    title: 'Industrial Media & Publishing',
     href: '/our-work/integrated-live-experiences',
     description: [
       {

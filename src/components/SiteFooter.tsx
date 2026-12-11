@@ -247,7 +247,7 @@ export default function SiteFooter() {
                   href="/our-work/integrated-live-experiences"
                   className="text-rapier-whitish no-underline transition-colors duration-300 hover:text-rapier-quinary"
                 >
-                  Integrated Live Experiences
+                  Industrial Media & Publishing
                 </Link>
               </li>
               <li>
@@ -334,7 +334,7 @@ export default function SiteFooter() {
         <div className="site-container">
           <ul className="mb-0 flex list-none flex-col flex-wrap items-center justify-between gap-y-2 p-0 pb-4 text-center md:flex-row">
             <li className="w-full py-2 md:w-auto md:py-0 md:pr-[0.6rem]">
-              <p className="mb-4 font-light text-[#b4b3b7] md:mb-0">&copy; Rapier Design Limited 2026</p>
+              <p className="mb-4 font-light text-[#b4b3b7] md:mb-0">&copy; Maxx Business Media Private Limited</p>
             </li>
             <li className="w-full py-2 md:w-auto md:px-[0.6rem] md:py-0">
               <Link

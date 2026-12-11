@@ -239,6 +239,6 @@ export const WORK_CATEGORY_FILTERS = [
   { label: 'Conferences', value: 'conferences' },
   { label: 'Events', value: 'events' },
   { label: 'Exhibitions', value: 'exhibitions' },
-  { label: 'Integrated Live Experiences', value: 'integrated-live-experiences' },
+  { label: 'Industrial Media & Publishing', value: 'integrated-live-experiences' },
   { label: 'Sponsorship & Activations', value: 'sponsorship-activation' },
 ];
