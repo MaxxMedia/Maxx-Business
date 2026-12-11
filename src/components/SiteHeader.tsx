@@ -20,7 +20,7 @@ const WHO_WE_ARE_LINKS = [
   { href: '/work-with-us', label: 'Work for us' },
   { href: '/careers', label: 'Careers' },
   { href: '/our-approach', label: 'Our approach' },
-  { href: '/our-awards', label: 'Our awards' },
+  // { href: '/our-awards', label: 'Our awards' },
   { href: '/sustainability', label: 'Sustainability' },
 ];
 

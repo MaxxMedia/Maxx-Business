@@ -22,17 +22,10 @@ export default function WorkWithUsCultureSection() {
       bottom={
         <>
           <p>
-            We challenge and support our team to achieve their best, both professionally and
-            personally. Egos don’t belong here, our focus is on collaboration, service excellence
-            and getting the job done. Our people value being trusted and empowered, and everyone is
-            ready to roll up their sleeves when needed.
+            WWe encourage our team to learn, grow and achieve their best, both professionally and personally. At Maxx Business Media, we believe in teamwork, mutual respect and a collaborative approach. We value initiative, responsibility and a willingness to take on challenges. Every team member plays an important role in delivering successful exhibitions, conferences and media initiatives.
           </p>
           <p>
-            Flexibility is key in events and conferences, so we offer the same to our team. If
-            you’re local to our Hertfordshire office, you’ll work on a hybrid basis. For those
-            living further away, we also offer fully remote roles. Either way, there’s no daily
-            London commute, giving you more time for what matters. We also provide flexible start
-            and finish times because we know work is just one of many plates you’re spinning.
+            We understand that organising exhibitions and events requires flexibility, coordination and commitment. We encourage a supportive work environment where people can contribute ideas, take ownership of their responsibilities and maintain a healthy work-life balance. Our goal is to build a motivated team that grows together while creating meaningful opportunities for the industries we serve.
           </p>
         </>
       }

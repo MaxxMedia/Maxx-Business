@@ -42,10 +42,13 @@ export default function SiteFooter() {
         </h2>
         <div className="mb-12 text-white">
           <p>
-            We’re always on the lookout for new and innovative solutions to reinvent corporate events for a more
-            sustainable future.
+            We are always looking to build new partnerships and explore innovative
+  opportunities that create value for businesses and industries.
           </p>
-          <p>Get in touch with us and we’ll let you know if we have a project we think you could be perfect for.</p>
+          <p>
+            Get in touch with our team to explore collaboration opportunities and
+  discover how we can work together to create impactful exhibitions,
+  conferences and business experiences.</p>
         </div>
       </>
     ) : (

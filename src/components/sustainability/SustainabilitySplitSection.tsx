@@ -13,20 +13,21 @@ export default function SustainabilitySplitSection() {
       body={
         <>
           <p>
-            Building upon this foundation, our continued purpose and passion of ‘Creating Powerful
-            Business Connections’ will be sustained and enable us to continue to connect people and
-            brands on a global scale.
+             Building on our passion for creating powerful business connections, Maxx
+  Business Media continues to bring industries, businesses and people together
+  through impactful exhibitions, conferences and media platforms.
           </p>
           <p>
-            Our team’s open-minded, positive approach will enable us to utilise future innovations
-            and technology to enhance our offering while always doing the right thing for our
-            clients, partners, teams, and the planet.
+            With an open-minded approach and a focus on innovation, we embrace new ideas
+  and technologies to enhance our services while creating value for our clients,
+  partners, exhibitors and visitors.
           </p>
           <p>
-            We deliver and manage sustainable award-winning conferences, events and exhibits across
-            the globe.
+             We are committed to delivering professionally managed exhibitions and
+  conferences that inspire collaboration, encourage innovation and create
+  meaningful business opportunities.
           </p>
-          <p>It all starts with a conversation.</p>
+          <p>Every great partnership begins with a conversation.</p>
           <p>
             <span style={{ color: '#c6d22d' }}>
               <a href="#main-footer">Contact us </a>to discuss your next project!

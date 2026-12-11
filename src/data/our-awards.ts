@@ -14,7 +14,7 @@ export const OUR_AWARDS_HERO: HeroBannerProps = {
   },
   overlayOpacity: 0.6,
   wideCol: true,
-  heading: { level: 1, text: 'Our awards' },
+  // heading: { level: 1, text: 'Our awards' },
   description:
     'We’re delighted to have been recognised on behalf of our team and our clients for several leading global industry awards.',
 };

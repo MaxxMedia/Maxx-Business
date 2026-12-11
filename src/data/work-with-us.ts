@@ -95,12 +95,12 @@ export const WORK_WITH_US_TEAM_CARDS: WorkHereCardItem[] = [
       {
         type: 'p',
         children: [
-          '“I love creating visually inspiring, informative spaces where thoughtful graphics and clear communication elevate the visitor experience and help people navigate with confidence.”',
+          '““I enjoy bringing ideas to life through creative communication, engaging content and meaningful industry connections. Every project is an opportunity to inform, inspire and create value.””',
         ],
       },
     ],
-    name: 'Kerry Oldham-Mentern',
-    role: 'Senior Graphic Designer',
+    name: 'Mullai Santhya',
+    role: 'Graphic Designer',
   },
   {
     slideDirection: 'left',
@@ -110,12 +110,12 @@ export const WORK_WITH_US_TEAM_CARDS: WorkHereCardItem[] = [
       {
         type: 'p',
         children: [
-          '“Maxx Business Media  do things in the way I believe things should be done; with honesty, encouragement, integrity, and an open-minded approach.”',
+          '““I believe in building strong business relationships through trust, clear communication and a customer-focused approach. Every connection is an opportunity to create value and grow together.””',
         ],
       },
     ],
-    name: 'Phil Armstrong',
-    role: 'Head of Project Delivery',
+    name: 'Sathish Andra',
+    role: 'Senior Sales Manager',
   },
   {
     slideDirection: 'right',
@@ -125,12 +125,12 @@ export const WORK_WITH_US_TEAM_CARDS: WorkHereCardItem[] = [
       {
         type: 'p',
         children: [
-          '“After six years at Maxx Business Media , I’ve grown not just in my career but as a person. Building trusted relationships, overcoming challenges with calm confidence, and creating meaningful moments that truly matter.”',
+          '““My first year at Maxx Business Media has been a valuable learning experience. I enjoy connecting with clients, building relationships and contributing to the growth of our exhibitions and business opportunities.””',
         ],
       },
     ],
-    name: 'Natalie Parker',
-    role: 'Senior Project Manager',
+    name: 'Abhishek P',
+    role: 'Sales Manager',
   },
   {
     slideDirection: 'right',
@@ -140,12 +140,12 @@ export const WORK_WITH_US_TEAM_CARDS: WorkHereCardItem[] = [
       {
         type: 'p',
         children: [
-          '“At Maxx Business Media , I get to push creative boundaries through 3D and spatial design, turning concepts into impactful physical environments.”',
+          '“"“At Maxx Business Media, I enjoy creating digital campaigns that connect businesses with the right audiences, strengthen brand visibility and promote our exhibitions and industry platforms.”.””',
         ],
       },
     ],
-    name: 'Rajvi Patel',
-    role: 'Senior 3D Designer',
+    name: 'Ashwini Arumugam',
+    role: 'Digital Marketing Specialist',
   },
 ];
 

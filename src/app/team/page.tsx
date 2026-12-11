@@ -29,7 +29,7 @@ export default async function TeamPage() {
         overlayOpacity={0.65}
         wideCol
         heading={{ level: 1, text: 'Our Team' }}
-        description="Meet the experienced leaders, producers, and creative specialists shaping impactful global exhibitions, conferences, and events."
+        description="Meet the dedicated team behind our exhibitions, conferences and industrial media initiatives, bringing industries and businesses together."
       />
       <TeamPageView
         members={teamRes.data ?? []}

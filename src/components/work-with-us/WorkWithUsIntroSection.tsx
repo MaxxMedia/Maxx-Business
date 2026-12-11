@@ -22,24 +22,14 @@ export default function WorkWithUsIntroSection() {
         leftChildren={
           <>
             <p>
-              At Maxx Business Media , we believe in creating extraordinary experiences through
-              collaboration, creativity and commitment. Joining our team means working alongside
-              passionate professionals who thrive on delivering exceptional events and experiences
-              for world-class brands. We value curiosity, innovation and integrity, empowering every
-              individual to grow, contribute, and make a real impact in an environment that
-              celebrates ideas and rewards initiative.
+              At Maxx Business Media, we bring industries together through exhibitions, conferences and industrial media. We believe in teamwork, commitment and continuous learning, creating an environment where people can contribute ideas, develop their skills and grow professionally.
             </p>
           </>
         }
         rightChildren={
           <>
             <p>
-              We’re proud to be an <strong>Employee Ownership Trust</strong>. That means every
-              colleague has a genuine stake in our success and a voice in how we grow – fuelling a
-              culture of doing the right thing, being honest, trusted and agile, and staying focused
-              on delivering measurable results for our clients. When you work with us, you’re not
-              just part of a company; you’re part of a team that shares responsibility, celebrates
-              achievements, and shapes the future together.
+              We value initiative, integrity and collaboration. If you are passionate about business events, marketing, sales, communications or industrial media, join our team and be part of creating meaningful industry connections and business opportunities.
             </p>
           </>
         }

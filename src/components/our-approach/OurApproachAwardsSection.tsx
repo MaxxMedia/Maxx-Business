@@ -10,12 +10,10 @@ export default function OurApproachAwardsSection() {
       headerChildren={
         <>
           <h1>
-            <span style={{ color: '#ffffff' }}>Our awards</span>
+            {/* <span style={{ color: '#ffffff' }}>Our awards</span> */}
           </h1>
           <p>
-            We’re delighted to have been recognised on behalf of our team
-            <br /> and our clients for several leading global industry awards.
-            <br /> Find out more about the awards we’ve won.
+          
           </p>
         </>
       }

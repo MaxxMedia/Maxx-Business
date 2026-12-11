@@ -22,7 +22,7 @@ export default function HomeAwardsSection() {
         </>
       }
       awards={HOME_AWARDS}
-      cta={{ label: 'View more awards', href: '/our-awards' }}
+      // cta={{ label: 'View more awards', href: '/our-awards' }}
     />
   );
 }

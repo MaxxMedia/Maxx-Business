@@ -13,22 +13,20 @@ export default function WorkWithUsBenefitsSection() {
           <>
             <ul>
               <li>
-                <p>Flexible working around core hours, plus working from home</p>
+                <p>Competitive salary packages based on role, experience and performance.</p>
               </li>
               <li>
                 <p>
-                  Corporate discount scheme for every employee, offering discounts at multiple
-                  retailers and leisure companies
+                  Learning and development opportunities to build professional skills and industry knowledge.
                 </p>
               </li>
               <li>
                 <p>
-                  Competitive private pension, life assurance and childcare voucher schemes for all
-                  employees
+                  Career growth through hands-on experience in exhibitions, conferences, sales, marketing and industrial media.
                 </p>
               </li>
               <li>
-                <p>We also offer time off in lieu, following events during non-office hours</p>
+                <p>Collaborative work environment that encourages teamwork, creativity and new ideas.</p>
               </li>
             </ul>
           </>
@@ -37,21 +35,18 @@ export default function WorkWithUsBenefitsSection() {
           <>
             <ul>
               <li>
-                <p>Employee-owned, employees empowered to share the future</p>
+                <p>Employee recognition for contributions, achievements and commitment.</p>
               </li>
               <li>
-                <p>Competitive salaries</p>
+                <p>Professional exposure through interaction with leading companies, industry experts and business professionals.</p>
               </li>
               <li>
-                <p>25 days annual holiday (plus bank holidays)</p>
+                <p>Work-life balance with reasonable flexibility and a supportive workplace.</p>
               </li>
               <li>
-                <p>Cycle to work scheme</p>
+                <p>Time off in lieu, where applicable, for eligible work outside regular office hours during exhibitions and events.</p>
               </li>
-              <li>
-                <p>Career and personal development</p>
-              </li>
-            </ul>
+                         </ul>
           </>
         }
       />
@@ -71,32 +66,28 @@ export default function WorkWithUsBenefitsSection() {
             </h2>
             <p>
               <strong>
-                We’re passionate about helping you make the most of your time with us and setting
-                you up for future success. Here’s how we support your growth:
+                We believe in investing in our people and creating opportunities for continuous learning, professional growth and career advancement.
               </strong>
             </p>
             <ul>
               <li>
                 <p>
-                  Comprehensive induction and probation review&nbsp;to get you off to a great start
-                </p>
+                Regular performance reviews to discuss progress, recognise achievements and identify areas for improvement.                </p>
               </li>
               <li>
-                <p>Bi-annual development meetings&nbsp;with your line manager to keep you on track</p>
-              </li>
-              <li>
-                <p>
-                  Project secondments&nbsp;for hands-on experience, plus structured coaching and
-                  mentoring
-                </p>
-              </li>
-              <li>
-                <p>Access to e-learning platforms&nbsp;to build new skills at your own pace</p>
+                <p>On-the-job learning through hands-on experience in exhibitions, conferences, sales, marketing and media.</p>
               </li>
               <li>
                 <p>
-                  Career development reviews&nbsp;to map out your future and provide the support you
-                  need to achieve your goals
+                  Skill development opportunities to strengthen professional knowledge and workplace capabilities.
+                </p>
+              </li>
+              <li>
+                <p>Career growth opportunities based on individual performance, skills, initiative and organisational needs.</p>
+              </li>
+              <li>
+                <p>
+                  Guidance and mentoring to help employees build confidence, take on new responsibilities and achieve their career goals.
                 </p>
               </li>
             </ul>

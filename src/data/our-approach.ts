@@ -199,8 +199,7 @@ export const OUR_APPROACH_STANDARDS_SECTIONS: CompanyHistoryCard[] = [
             type: 'span',
             color: '#cdcccf',
             children: [
-              'Maxx Business Media  is dedicated to a sustainable future for the events and exhibition industry. We have worked with isla, an independent body founded by events professionals and industry leaders to implement our own sustainability strategy. isla brings together expertise from across the entire events sector and empowers agencies with the confidence, knowledge, and resources needed to confidently and consistently deliver sustainable events.',
-            ],
+              'At Maxx Business Media, we are committed to making the events and exhibition industry more sustainable. Through responsible planning, efficient resource use and waste reduction, we strive to minimise our environmental impact.'],
           },
         ],
       },
@@ -211,10 +210,7 @@ export const OUR_APPROACH_STANDARDS_SECTIONS: CompanyHistoryCard[] = [
             type: 'span',
             color: '#cdcccf',
             children: [
-              'Maxx Business Media  is using ',
-              { type: 'strong', children: ['TRACE'] },
-              ', the definitive carbon measurement platform for sustainable events, powered by isla, the industry body driving events to a net zero future.',
-            ],
+              'We believe business growth and environmental responsibility go hand in hand. Our goal is to create impactful events while contributing to a greener, more sustainable future.'],
           },
         ],
       },
@@ -239,13 +235,7 @@ export const OUR_APPROACH_STANDARDS_SECTIONS: CompanyHistoryCard[] = [
           },
         ],
       },
-      {
-        type: 'buttonLink',
-        href: '/our-approach/quality-standards',
-        label: 'Find out more about our ISO standards ›',
-        variant: 'outline-purple',
-        className: 'min-w-[200px]',
-      },
+     
     ],
   },
 ];

@@ -34,7 +34,7 @@ export default async function CareersPage() {
         overlayOpacity={0.6}
         wideCol
         heading={{ level: 1, text: 'Careers at Maxx Business Media ' }}
-        description="Build extraordinary human experiences with an employee-owned global agency."
+        description="Build your career with a team that connects industries, creates opportunities and drives business forward."
       />
 
       {jobsRes.backendUnavailable || !jobsRes.data ? (

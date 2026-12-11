@@ -30,10 +30,9 @@ export const OUR_WORK_HERO: HeroBannerProps = {
   },
   overlayOpacity: 0.7,
   wideCol: true,
-  heading: { level: 2, text: 'We create powerful human experiences', color: '#f2c418' },
+  heading: { level: 2, text: 'Connecting Industries Globally.', color: '#f2c418' },
   description:
-    'It’s our simple passion and purpose, and along with our niche, connecting people and brands, it keeps us focused on what we are all about.',
-};
+'Connecting industries through exhibitions, conferences and media.'};
 
 export const OUR_WORK_GRID: WorkGridBlockProps = {
   id: 'block-696e663bd202b',
@@ -43,9 +42,10 @@ export const OUR_WORK_GRID: WorkGridBlockProps = {
     {
       type: 'p',
       children: [
-        'We’re a full-service agency with a talented multi-skilled team covering all aspects of event, experiential, content and exhibition design, underpinned by very strong operational delivery and creative teams. Our work may vary in type, scale and budget, but it’s all driven by the same passion, purpose, and clearly defined niche.',
+        'Maxx Business Media organises B2B exhibitions, conferences and industry events focused on manufacturing and engineering sectors.Through our online platforms and industrial magazines, we connect businesses, showcase innovations and create valuable industry opportunities.,',
       ],
-    },
+
+          },
   ],
   initialCategory: 'all',
   filterSectors: [],

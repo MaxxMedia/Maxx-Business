@@ -1527,109 +1527,111 @@ faq: {
       },
       overlayOpacity: 0.7,
       wideCol: true,
-      heading: { level: 2, text: 'Sponsorship & Activations' },
-    },
-    displayText: {
-      id: 'block-6a68c9afea12a',
-      content: [{ type: 'p', children: [' Sponsorship & Activations'] }],
-    },
-    introColumns: buildIntroColumns('Unlocking value, amplifying reach.', [
+     
+heading: { level: 2, text: 'Sponsorship & Brand Partnerships' },
+},
+displayText: {
+  id: 'block-6a68c9afea12a',
+  content: [{ type: 'p', children: ['Sponsorship & Brand Partnerships'] }],
+},
+introColumns: buildIntroColumns('Building Partnerships. Creating Brand Visibility.', [
+  {
+    type: 'p',
+    children: [
       {
-        type: 'p',
+        type: 'strong',
         children: [
-          {
-            type: 'strong',
-            children: [
-              'Strategic sponsorships designed to deliver measurable impact, not just visibility.',
-            ],
-          },
+          'Meaningful sponsorship opportunities that connect brands with the right industries, decision-makers and business audiences.',
         ],
       },
+    ],
+  },
+  {
+    type: 'p',
+    children: [
+      'Maxx Business Media offers sponsorship and brand partnership opportunities across its industrial exhibitions, conferences, summits and industry initiatives. We work with companies to identify suitable platforms and develop sponsorship packages that support their marketing, branding and business objectives.',
+    ],
+  },
+  {
+    type: 'p',
+    children: [
+      'From title and presenting sponsorships to conference sessions, exhibition branding and promotional partnerships, we help sponsors strengthen their industry presence and build valuable connections with manufacturers, technology providers, buyers and industry professionals.',
+    ],
+  },
+]),
+stackedCards: {
+  id: 'block-69cce6f705fe7',
+  backgroundColor: '#05010f',
+  panels: [
+    panel(
+      'Sponsorship strategy and customised packages',
       {
-        type: 'p',
-        children: [
-          'We help brands and rights holders create sponsorships that feel genuinely aligned, commercially robust and valuable to audiences. From strategy through to delivery, we turn partnership ambitions into meaningful, measurable outcomes.',
-        ],
+        src: '/wp-content/uploads/2026/11/PWC-Sponsorship.jpg',
+        alt: '',
+        width: '1024',
+        height: '681',
+        srcSet: '/wp-content/uploads/2026/11/PWC-Sponsorship.jpg 1024w',
       },
-      {
-        type: 'p',
-        children: [
-          'Our approach is built around innovation, transparency and sustainability, shaping sponsorships that deliver long‑term value for brands, partners and audiences.',
-        ],
-      },
-    ]),
-    stackedCards: {
-      id: 'block-69cce6f705fe7',
-      backgroundColor: '#05010f',
-      panels: [
-        panel(
-          'Strategic sponsorship planning aligned to brand, audience and growth goals',
-          {
-            src: '/wp-content/uploads/2026/11/PWC-Sponsorship.jpg',
-            alt: '',
-            width: '1024',
-            height: '681',
-            srcSet: '/wp-content/uploads/2026/11/PWC-Sponsorship.jpg 1024w',
-          },
-          [
-            'We begin by understanding your brand, audience and commercial goals, shaping sponsorship strategies that are focused, aligned, and commercially robust. Stakeholder insight and market intelligence help identify genuine value, while realistic revenue modelling supports confident growth decisions and long-term impact.',
-          ],
-        ),
-        panel(
-          'End‑to‑end management to simplify delivery and maximise value',
-          {
-            src: '/wp-content/uploads/2026/03/Sponsorship3-1024x681.jpg',
-            alt: 'Sibos sponsorship',
-            width: '1024',
-            height: '681',
-            srcSet:
-              '/wp-content/uploads/2026/03/Sponsorship3-1024x681.jpg 1024w, /wp-content/uploads/2026/03/Sponsorship3.jpg 1063w',
-          },
-          [
-            'We manage the full sponsorship journey, ensuring commitments are delivered clearly, consistently, and as part of the wider event experience. Packages are transparent and easy to understand, sponsorship is integrated naturally into the event narrative, and assets are tracked in a fair, structured way so value is clear for sponsors and audiences alike.',
-          ],
-        ),
-        panel(
-          'Creative activations that engage audiences and elevate the experience',
-          {
-            src: '/wp-content/uploads/2026/03/Sponsorship1-1024x681.jpg',
-            alt: 'Sibos sponsorship',
-            width: '1024',
-            height: '681',
-            srcSet: '/wp-content/uploads/2026/03/Sponsorship1-1024x681.jpg 1024w',
-          },
-          [
-            'We design sponsorship activations that are relevant, engaging, and aligned with brand values, creating experiences that people want to be part of.\u00a0',
-          ],
-        ),
-        panel(
-          'Data, analytics and ROI measurement to support confident investment decisions',
-          {
-            src: '/wp-content/uploads/2026/11/TheClearing-House.jpg',
-            alt: '',
-            width: '1024',
-            height: '681',
-            srcSet: '/wp-content/uploads/2026/11/TheClearing-House.jpg 1024w',
-          },
-          [
-            'We provide clear performance insight and measurable ROI through open, accurate and timely reporting. Engagement is tracked in real time during the event, followed by clear, actionable post‑event reporting and open‑book pricing, so value and results are always visible.',
-          ],
-        ),
-        panel(
-          'Responsible partnerships designed for long‑term value',
-          {
-            src: '/wp-content/uploads/2026/03/Sponsorship-4-1024x681.jpg',
-            alt: 'Mastercard advertising',
-            width: '1024',
-            height: '681',
-            srcSet: '/wp-content/uploads/2026/03/Sponsorship-4-1024x681.jpg 1024w',
-          },
-          [
-            'We prioritise responsible partnerships, circular design principles, and measurable sustainability outcomes. Through TRACE, every element of sponsorship is assessed, accountable, and aligned with wider event sustainability goals.',
-          ],
-        ),
+      [
+        'We develop sponsorship opportunities based on each event’s theme, audience profile and commercial objectives. From presenting and title sponsorships to platinum, gold, silver and supporting partner packages, we offer options suited to different marketing goals and investment levels.',
       ],
-    },
+    ),
+    panel(
+      'Exhibition and event brand visibility',
+      {
+        src: '/wp-content/uploads/2026/03/Sponsorship3-1024x681.jpg',
+        alt: 'Event sponsorship branding',
+        width: '1024',
+        height: '681',
+        srcSet:
+          '/wp-content/uploads/2026/03/Sponsorship3-1024x681.jpg 1024w, /wp-content/uploads/2026/03/Sponsorship3.jpg 1063w',
+      },
+      [
+        'We provide sponsors with opportunities to showcase their brands through event signage, entrance branding, stage backdrops, exhibition areas, registration zones, delegate materials, digital platforms and other promotional touchpoints.',
+      ],
+    ),
+    panel(
+      'Conference and summit sponsorships',
+      {
+        src: '/wp-content/uploads/2026/03/Sponsorship1-1024x681.jpg',
+        alt: 'Conference sponsorship',
+        width: '1024',
+        height: '681',
+        srcSet: '/wp-content/uploads/2026/03/Sponsorship1-1024x681.jpg 1024w',
+      },
+      [
+        'Our conference and summit sponsorship opportunities help brands engage directly with industry professionals and decision-makers. Options may include keynote and session sponsorships, speaker opportunities, panel participation, technical presentations, knowledge partnerships and delegate engagement.',
+      ],
+    ),
+    panel(
+      'Marketing, media and promotional partnerships',
+      {
+        src: '/wp-content/uploads/2026/11/TheClearing-House.jpg',
+        alt: '',
+        width: '1024',
+        height: '681',
+        srcSet: '/wp-content/uploads/2026/11/TheClearing-House.jpg 1024w',
+      },
+      [
+        'We extend sponsor visibility through event websites, email campaigns, social media promotions, digital advertisements, industry magazines and specialised platforms such as ToolingTrends.com and MetrologyUpdate.com. These channels help sponsors maintain visibility before, during and after an event.',
+      ],
+    ),
+    panel(
+      'Industry partnerships and audience engagement',
+      {
+        src: '/wp-content/uploads/2026/03/Sponsorship-4-1024x681.jpg',
+        alt: 'Industry brand partnership',
+        width: '1024',
+        height: '681',
+        srcSet: '/wp-content/uploads/2026/03/Sponsorship-4-1024x681.jpg 1024w',
+      },
+      [
+        'We collaborate with industry associations, technical institutions, media organisations and corporate partners to create relevant sponsorship opportunities. Our focus is on connecting sponsors with targeted business audiences, facilitating industry engagement and building lasting professional relationships.',
+      ],
+    ),
+  ],
+},
+
     workGrid: {
       id: 'block-69c5283fe2838',
       backgroundColor: '#05010f',
@@ -1680,16 +1682,16 @@ faq: {
     whyChooseHeading: buildWhyChooseHeading('Why Choose Maxx Business Media  for Sponsorship?'),
     whyChooseColumns: buildWhyChooseColumns([
       {
-        title: 'Innovation',
-        body: 'Creative, data-driven solutions that maximise value for both clients and sponsors.',
+        title: 'Industry Relevance',
+        body: 'We create meaningful opportunities that connect brands with the right industries, business audiences and decision-makers.',
       },
       {
-        title: 'Transparency',
-        body: 'Open-book pricing, clear deliverables, and honest communication at every stage.',
+        title: 'Commitment & Accountability',
+        body: 'We believe in clear communication, transparent sponsorship packages, defined deliverables and professional execution at every stage.',
       },
       {
-        title: 'Sustainability',
-        body: 'A proven track record of delivering responsible, impactful sponsorships that align with your values and goals.',
+        title: 'Long-Term Partnerships',
+        body: 'We build lasting relationships with exhibitors, sponsors, industry associations and business partners to support mutual growth and industry development.als.',
       },
     ]),
     whyChooseCta: buildWhyChooseCta('block-69ba97c864e58', '50px'),
@@ -1703,55 +1705,65 @@ faq: {
         parallaxSpeed: '.8',
       },
       [
-        'Clear, end to end sponsorship management',
-        'Creative, brand aligned activation concepts',
-        'Consistent digital and physical sponsor visibility',
-        'Transparent asset tracking and communication',
-        'Real time performance insight and post event ROI reporting',
-        'A human-first approach that builds strong sponsor relationships',
-      ],
+  'Customised sponsorship packages aligned with brand objectives',
+  'Brand visibility across exhibitions, conferences and summits',
+  'Integrated digital, print and on-site promotional opportunities',
+  'Conference branding, sponsor displays and event recognition',
+  'Targeted engagement with industry professionals and decision-makers',
+  'Professional sponsor coordination and transparent deliverables',
+],
     ),
-    faq: {
-      heading: 'Frequently Asked Questions',
-      items: [
-        faqItem(
-          'What is sponsorship activation?',
-          'Sponsorship activation is the process of bringing sponsorship agreements to life through engaging experiences, content and audience interactions that generate measurable value.',
-        ),
-        faqItem(
-          'How can sponsorship activation increase event ROI?',
-          'Effective sponsorship activation improves audience engagement, strengthens brand recall, increases sponsor satisfaction and delivers measurable commercial outcomes.',
-        ),
-        faqItem(
-          'Can Maxx Business Media  help secure event sponsors?',
-          'Yes. We support sponsorship strategy, package creation, prospect identification, sales support and sponsor relationship management.',
-        ),
-        faqItem(
-          'What sponsorship activation services do you provide?',
-          'Our services include sponsorship strategy, activation planning, creative concepts, sponsor fulfilment, asset management, audience engagement and ROI reporting.',
-        ),
-        faqItem(
-          'Can Maxx Business Media  manage sponsorship rights and fulfilment?',
-          'Yes. We can coordinate sponsorship assets, approvals, delivery deadlines, brand requirements and on-site fulfilment, helping organisers and sponsors understand what has been agreed and ensuring commitments are delivered consistently.',
-        ),
-        faqItem(
-          'How do you measure sponsorship success?',
-          'We track audience engagement, sponsor visibility, lead generation, commercial performance and brand impact through detailed reporting and analytics.',
-        ),
-        faqItem(
-          'Can sponsorship activations be integrated into conferences and exhibitions?',
-          'Yes. We create sponsorship experiences across conferences, exhibitions, live events, hospitality programmes and hybrid environments.',
-        ),
-        faqItem(
-          'Why choose Maxx Business Media  for sponsorship activation?',
-          'We combine commercial expertise, creative thinking and operational delivery to create sponsorship programmes that provide meaningful value for sponsors, organisers and audiences.',
-        ),
-        faqItem(
-          'How does Maxx Business Media ’s Human First approach make sponsorship activations more effective?',
-          'Our Human First approach begins with the value an activation should create for the audience, not simply the exposure it should generate for the sponsor. By aligning audience needs with sponsor objectives, we create relevant interactions that people choose to engage with, helping build stronger connections, better brand recall and more meaningful results.',
-        ),
-      ],
-    },
+   
+faq: {
+  heading: 'Frequently Asked Questions',
+  items: [
+    faqItem(
+      'What sponsorship opportunities does Maxx Business Media offer?',
+      'Maxx Business Media offers sponsorship opportunities across industrial exhibitions, conferences, business summits, awards and industry initiatives. These may include title sponsorship, presenting sponsorship, platinum, gold, silver and supporting partner packages.',
+    ),
+    faqItem(
+      'What is a presenting sponsor?',
+      'A presenting sponsor receives prominent brand recognition and association with an event. Depending on the package, benefits may include presenting sponsor status, logo visibility across key event promotions, branding at the venue and recognition during conference sessions and ceremonies.',
+    ),
+    faqItem(
+      'What is the difference between presenting, title and platinum sponsorship?',
+      'These categories represent different levels of event association and brand visibility. The benefits depend on the event and sponsorship structure. Presenting or title sponsorship generally offers a prominent association with the event, while platinum sponsorship provides a high level of visibility and promotional benefits.',
+    ),
+    faqItem(
+      'Can sponsorship packages be customised?',
+      'Yes. We can discuss customised sponsorship packages based on your company’s marketing objectives, target audience, preferred promotional opportunities and sponsorship budget.',
+    ),
+    faqItem(
+      'What branding benefits are available to sponsors?',
+      'Depending on the sponsorship package, benefits may include event website branding, digital promotions, email campaigns, social media visibility, exhibition signage, stage backdrops, delegate materials and sponsor recognition at the venue.',
+    ),
+    faqItem(
+      'Can companies sponsor conference sessions and technical presentations?',
+      'Yes. Opportunities may include keynote sessions, conference tracks, panel discussions, technical presentations, knowledge partnerships and delegate engagement, subject to the event programme and agreed sponsorship package.',
+    ),
+    faqItem(
+      'How does sponsorship help companies reach their target audience?',
+      'Sponsorship provides opportunities to connect with manufacturers, engineers, industry professionals, technology providers, buyers and decision-makers. It helps companies build brand awareness, strengthen industry relationships and promote their products and solutions.',
+    ),
+    faqItem(
+      'Does Maxx Business Media provide digital and media promotion for sponsors?',
+      'Yes. Depending on the package, sponsor visibility can be extended through event websites, email campaigns, social media, ToolingTrends.com, MetrologyUpdate.com and our industrial magazine platforms.',
+    ),
+    faqItem(
+      'How can a company become an event sponsor?',
+      'Companies interested in sponsorship can contact Maxx Business Media with their marketing objectives and preferred event. Our team will share the available sponsorship opportunities, package details, benefits and commercial terms.',
+    ),
+    faqItem(
+      'Can sponsors participate in more than one Maxx Business Media event?',
+      'Yes. Companies can explore sponsorship opportunities across multiple exhibitions and industry events. We can discuss suitable combined or customised partnership proposals based on event relevance and availability.',
+    ),
+    faqItem(
+      'How can I get the sponsorship proposal and pricing?',
+      'Please contact Maxx Business Media with your company details and sponsorship interests. Our team will share the relevant event profile, audience information, sponsorship benefits and available packages.',
+    ),
+  ],
+},
+
     relatedProjects: buildRelatedProjects([
       {
         slug: '',

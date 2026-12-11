@@ -31,9 +31,7 @@ export default function TeamPageView({
             The people creating powerful business connections
           </h2>
           <p className="m-0 text-[1.05rem] leading-[1.7] text-rapier-whitish">
-            Our multidisciplinary team brings together strategists, producers, designers, and
-            industry specialists dedicated to delivering memorable exhibitions, conferences, and
-            live experiences around the world.
+            Our team brings together industry professionals, event organisers and media specialists, working together to deliver impactful exhibitions, conferences and industrial media initiatives.
           </p>
         </div>
 
