@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
+import JobApplyModal from '@/components/careers/JobApplyModal';
 import { fetchJobPostings } from '@/lib/api';
 import type { EmploymentType, JobPostingItem } from '@/lib/types';
 
@@ -29,14 +30,6 @@ function refreshScrollTrigger() {
   });
 }
 
-function getApplyHref(job: JobPostingItem): string | null {
-  if (job.applyUrl) return job.applyUrl;
-  if (job.applyEmail) {
-    return `mailto:${job.applyEmail}?subject=${encodeURIComponent(`Application: ${job.title}`)}`;
-  }
-  return null;
-}
-
 export default function CareersView({
   initialJobs,
   departments,
@@ -51,6 +44,7 @@ export default function CareersView({
   const [selectedDepartment, setSelectedDepartment] = useState('');
   const [isLoading, setIsLoading] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
+  const [applyingJob, setApplyingJob] = useState<JobPostingItem | null>(null);
 
   const hasActiveFilter = Boolean(activeSearch || selectedType || selectedDepartment);
 
@@ -271,7 +265,6 @@ export default function CareersView({
         ) : (
           <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
             {jobs.map((job) => {
-              const applyHref = getApplyHref(job);
               const typeLabel =
                 EMPLOYMENT_TYPE_LABELS[job.employmentType] || job.employmentType;
 
@@ -334,16 +327,13 @@ export default function CareersView({
                     >
                       View role
                     </Link>
-                    {applyHref && (
-                      <a
-                        href={applyHref}
-                        target={job.applyUrl ? '_blank' : undefined}
-                        rel={job.applyUrl ? 'noopener noreferrer' : undefined}
-                        className="inline-flex items-center justify-center rounded-full bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] px-6 py-2 text-[0.95rem] font-semibold text-white no-underline transition-opacity hover:opacity-90"
-                      >
-                        Apply now
-                      </a>
-                    )}
+                    <button
+                      type="button"
+                      onClick={() => setApplyingJob(job)}
+                      className="inline-flex cursor-pointer items-center justify-center rounded-full bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] px-6 py-2 text-[0.95rem] font-semibold text-white transition-opacity hover:opacity-90"
+                    >
+                      Apply now
+                    </button>
                   </div>
                 </article>
               );
@@ -351,6 +341,13 @@ export default function CareersView({
           </div>
         )}
       </div>
+      {applyingJob && (
+        <JobApplyModal
+          job={applyingJob}
+          open={Boolean(applyingJob)}
+          onClose={() => setApplyingJob(null)}
+        />
+      )}
     </section>
   );
 }

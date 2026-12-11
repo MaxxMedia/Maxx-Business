@@ -1,6 +1,13 @@
 'use client';
 
 import React, { useCallback, useEffect, useState } from 'react';
+import AdminOverviewTab from '@/components/admin/AdminOverviewTab';
+import AdminSidebar, {
+  type AdminSidebarCounts,
+  type AdminTab,
+} from '@/components/admin/AdminSidebar';
+import ApplicationsManagementTab from '@/components/admin/ApplicationsManagementTab';
+import ContactManagementTab from '@/components/admin/ContactManagementTab';
 import JobsManagementTab from '@/components/admin/JobsManagementTab';
 import NewsManagementTab from '@/components/admin/NewsManagementTab';
 import {
@@ -12,12 +19,35 @@ import {
   type AdminUser,
 } from '@/lib/admin-api';
 
-type AdminTab = 'news' | 'jobs';
+const TAB_HEADER_META: Record<AdminTab, { title: string; subtitle: string }> = {
+  overview: {
+    title: 'Dashboard Overview',
+    subtitle: 'Monitor published news, active job postings, and incoming contact registrations.',
+  },
+  news: {
+    title: 'News & Blog Posts',
+    subtitle: 'Create, edit, publish, and manage articles across the News section.',
+  },
+  jobs: {
+    title: 'Job Postings',
+    subtitle: 'Publish open roles, update requirements, and manage active careers listings.',
+  },
+  applications: {
+    title: 'Job Applications',
+    subtitle: 'Review candidate submissions, download Cloudinary-hosted resumes, and update status.',
+  },
+  contact: {
+    title: 'Contact Registrations',
+    subtitle: 'Review enquiries submitted through the site Contact Us form and track follow-ups.',
+  },
+};
 
 export default function AdminDashboard() {
   const [user, setUser] = useState<AdminUser | null>(null);
   const [checkingSession, setCheckingSession] = useState(true);
-  const [activeTab, setActiveTab] = useState<AdminTab>('news');
+  const [activeTab, setActiveTab] = useState<AdminTab>('overview');
+  const [sidebarCounts, setSidebarCounts] = useState<AdminSidebarCounts>({});
+  const [mobileSidebarOpen, setMobileSidebarOpen] = useState(false);
 
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -69,6 +99,7 @@ export default function AdminDashboard() {
       const auth = await adminLogin(email, password);
       setUser(auth.user);
       setPassword('');
+      setActiveTab('overview');
       setTimeout(() => refreshScrollTrigger(), 50);
     } catch (err) {
       setLoginError(
@@ -83,20 +114,26 @@ export default function AdminDashboard() {
     clearAdminToken();
     setUser(null);
     setPassword('');
+    setMobileSidebarOpen(false);
     setTimeout(() => refreshScrollTrigger(), 50);
   }, []);
 
   const handleSessionExpired = useCallback(() => {
     clearAdminToken();
     setUser(null);
+    setMobileSidebarOpen(false);
     setLoginError('Your session has expired. Please sign in again.');
     setTimeout(() => refreshScrollTrigger(), 50);
   }, []);
 
-  const handleSwitchTab = (tab: AdminTab) => {
+  const handleSwitchTab = useCallback((tab: AdminTab) => {
     setActiveTab(tab);
     setTimeout(() => refreshScrollTrigger(), 50);
-  };
+  }, []);
+
+  const handleCountsLoaded = useCallback((counts: AdminSidebarCounts) => {
+    setSidebarCounts(counts);
+  }, []);
 
   if (checkingSession) {
     return (
@@ -122,7 +159,7 @@ export default function AdminDashboard() {
               Sign in
             </h1>
             <p className="m-0 text-sm text-rapier-whitish/80">
-              Manage Maxx Business Media  news articles and careers postings.
+              Manage Maxx Business Media news articles, careers, and contact registrations.
             </p>
           </div>
 
@@ -147,7 +184,7 @@ export default function AdminDashboard() {
                 autoComplete="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="admin@Maxx Business Media .com"
+                placeholder="admin@maxxbusinessmedia.in"
                 className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-3 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
               />
             </div>
@@ -184,77 +221,71 @@ export default function AdminDashboard() {
     );
   }
 
+  const headerMeta = TAB_HEADER_META[activeTab];
+
   return (
-    <div className="site-container py-8 md:py-12">
-      {/* Dashboard Header */}
-      <header className="mb-8 flex flex-col gap-5 rounded-2xl border border-white/10 bg-rapier-secondary p-6 md:flex-row md:items-center md:justify-between">
-        <div>
-          <div className="mb-2 flex flex-wrap items-center gap-2.5">
-            <span className="inline-flex bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] px-2.5 py-1 font-[Mulish,sans-serif] text-[0.72rem] font-semibold uppercase tracking-wider text-white">
-              Admin Dashboard
-            </span>
-            <span className="rounded-full border border-rapier-warm-yellow/40 bg-rapier-warm-yellow/10 px-2.5 py-0.5 text-xs font-semibold text-rapier-warm-yellow">
-              {user.role}
-            </span>
-          </div>
-          <h1 className="m-0 text-2xl font-bold tracking-tight text-white md:text-3xl">
-            Content &amp; Careers Manager
-          </h1>
-          <p className="mt-1 mb-0 text-xs text-rapier-whitish/80">
-            Signed in as <strong className="text-white">{user.name}</strong> ({user.email})
-          </p>
-        </div>
+    <div className="mx-auto max-w-[1440px] px-4 py-6 md:px-8 md:py-10">
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-[270px_minmax(0,1fr)]">
+        <AdminSidebar
+          activeTab={activeTab}
+          onSelectTab={handleSwitchTab}
+          user={user}
+          counts={sidebarCounts}
+          onLogout={handleLogout}
+          mobileOpen={mobileSidebarOpen}
+          onCloseMobile={() => setMobileSidebarOpen(false)}
+        />
 
-        <div className="flex flex-wrap items-center gap-3">
-          <div
-            role="tablist"
-            aria-label="Admin sections"
-            className="inline-flex rounded-full border border-white/15 bg-rapier-primary p-1"
-          >
+        <div className="min-w-0 space-y-6">
+          <header className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-white/10 bg-rapier-secondary p-5 md:p-6">
+            <div>
+              <h1 className="m-0 text-2xl font-bold tracking-tight text-white md:text-3xl">
+                {headerMeta.title}
+              </h1>
+              <p className="mt-1 mb-0 text-xs text-rapier-whitish/80">
+                {headerMeta.subtitle}
+              </p>
+            </div>
+
             <button
               type="button"
-              role="tab"
-              aria-selected={activeTab === 'news'}
-              onClick={() => handleSwitchTab('news')}
-              className={`cursor-pointer rounded-full px-5 py-2 text-xs font-semibold transition-colors ${
-                activeTab === 'news'
-                  ? 'bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] text-white'
-                  : 'text-rapier-whitish hover:text-white'
-              }`}
+              onClick={() => setMobileSidebarOpen(true)}
+              className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-white/25 px-4 py-2 text-xs font-semibold text-white hover:bg-white/10 lg:hidden"
             >
-              News Posts
+              <svg
+                className="h-4 w-4"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+              >
+                <path d="M3 6h18M3 12h18M3 18h18" strokeLinecap="round" />
+              </svg>
+              Menu
             </button>
-            <button
-              type="button"
-              role="tab"
-              aria-selected={activeTab === 'jobs'}
-              onClick={() => handleSwitchTab('jobs')}
-              className={`cursor-pointer rounded-full px-5 py-2 text-xs font-semibold transition-colors ${
-                activeTab === 'jobs'
-                  ? 'bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] text-white'
-                  : 'text-rapier-whitish hover:text-white'
-              }`}
-            >
-              Job Postings
-            </button>
-          </div>
+          </header>
 
-          <button
-            type="button"
-            onClick={handleLogout}
-            className="cursor-pointer rounded-full border border-white/25 px-5 py-2 text-xs font-semibold text-white transition-colors hover:border-white/60 hover:bg-white/10"
-          >
-            Sign Out
-          </button>
+          {activeTab === 'overview' && (
+            <AdminOverviewTab
+              onNavigate={handleSwitchTab}
+              onCountsLoaded={handleCountsLoaded}
+              onAuthError={handleSessionExpired}
+            />
+          )}
+          {activeTab === 'news' && (
+            <NewsManagementTab onAuthError={handleSessionExpired} />
+          )}
+          {activeTab === 'jobs' && (
+            <JobsManagementTab onAuthError={handleSessionExpired} />
+          )}
+          {activeTab === 'applications' && (
+            <ApplicationsManagementTab onAuthError={handleSessionExpired} />
+          )}
+          {activeTab === 'contact' && (
+            <ContactManagementTab onAuthError={handleSessionExpired} />
+          )}
         </div>
-      </header>
-
-      {/* Active Tab Content */}
-      {activeTab === 'news' ? (
-        <NewsManagementTab onAuthError={handleSessionExpired} />
-      ) : (
-        <JobsManagementTab onAuthError={handleSessionExpired} />
-      )}
+      </div>
     </div>
   );
 }

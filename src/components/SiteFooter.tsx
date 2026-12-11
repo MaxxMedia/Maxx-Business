@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
+import ContactForm from '@/components/ContactForm';
 
 export default function SiteFooter() {
   const pathname = usePathname();
@@ -231,12 +232,7 @@ export default function SiteFooter() {
 
             <div className="order-1 md:pt-2 lg:order-2">
               <div className="contact-form-container flex-grow">
-                <div
-                  className="hs-form-html"
-                  data-region="na1"
-                  data-form-id="e7a1250c-1509-4ab0-b6b4-3ed549364f15"
-                  data-portal-id="19610804"
-                />
+                <ContactForm source={variant} />
               </div>
             </div>
           </div>

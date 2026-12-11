@@ -9,6 +9,109 @@ export type EmploymentType =
   | 'FREELANCE'
   | 'INTERNSHIP';
 
+export type ContactStatus = 'NEW' | 'READ' | 'REPLIED' | 'ARCHIVED';
+
+export type ApplicationStatus =
+  | 'NEW'
+  | 'REVIEWING'
+  | 'SHORTLISTED'
+  | 'INTERVIEW'
+  | 'REJECTED'
+  | 'HIRED';
+
+export interface ApplicationJobSummary {
+  id: string;
+  slug: string;
+  title: string;
+  department: string;
+  location: string;
+}
+
+export interface JobApplicationItem {
+  id: string;
+  jobId: string;
+  job?: ApplicationJobSummary | null;
+  fullName: string;
+  email: string;
+  phone: string;
+  location?: string | null;
+  currentRole?: string | null;
+  yearsExperience?: string | null;
+  noticePeriod?: string | null;
+  linkedinUrl?: string | null;
+  portfolioUrl?: string | null;
+  coverLetter?: string | null;
+  resumeUrl: string;
+  resumePublicId?: string | null;
+  resumeFileName: string;
+  resumeMimeType?: string | null;
+  resumeSize?: number | null;
+  status: ApplicationStatus;
+  notes?: string | null;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface CreateJobApplicationInput {
+  jobId: string;
+  fullName: string;
+  email: string;
+  phone: string;
+  location?: string;
+  currentRole?: string;
+  yearsExperience?: string;
+  noticePeriod?: string;
+  linkedinUrl?: string;
+  portfolioUrl?: string;
+  coverLetter?: string;
+  resumeUrl: string;
+  resumePublicId?: string;
+  resumeFileName: string;
+  resumeMimeType?: string;
+  resumeSize?: number;
+}
+
+export interface PaginatedJobApplicationsResult {
+  items: JobApplicationItem[];
+  total: number;
+  page: number;
+  pageSize: number;
+  totalPages: number;
+}
+
+export interface ContactSubmissionItem {
+  id: string;
+  name: string;
+  email: string;
+  phone?: string | null;
+  company?: string | null;
+  subject?: string | null;
+  message: string;
+  source: string;
+  status: ContactStatus;
+  notes?: string | null;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface CreateContactSubmissionInput {
+  name: string;
+  email: string;
+  phone?: string;
+  company?: string;
+  subject?: string;
+  message: string;
+  source?: string;
+}
+
+export interface PaginatedContactSubmissionsResult {
+  items: ContactSubmissionItem[];
+  total: number;
+  page: number;
+  pageSize: number;
+  totalPages: number;
+}
+
 export interface NewsAdjacentPost {
   slug: string;
   title: string;

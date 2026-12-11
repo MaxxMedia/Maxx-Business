@@ -1,4 +1,21 @@
 import type { RichNode } from '@/lib/block-types';
+import type {
+  ApplicationStatus,
+  ContactStatus,
+  ContactSubmissionItem,
+  JobApplicationItem,
+  PaginatedContactSubmissionsResult,
+  PaginatedJobApplicationsResult,
+} from '@/lib/types';
+
+export type {
+  ApplicationStatus,
+  ContactStatus,
+  ContactSubmissionItem,
+  JobApplicationItem,
+  PaginatedContactSubmissionsResult,
+  PaginatedJobApplicationsResult,
+};
 
 export const ADMIN_TOKEN_STORAGE_KEY = 'maxx_admin_token';
 
@@ -488,6 +505,52 @@ const JOB_POSTING_FIELDS = `
   updatedAt
 `;
 
+const CONTACT_SUBMISSION_FIELDS = `
+  id
+  name
+  email
+  phone
+  company
+  subject
+  message
+  source
+  status
+  notes
+  createdAt
+  updatedAt
+`;
+
+const JOB_APPLICATION_FIELDS = `
+  id
+  jobId
+  job {
+    id
+    slug
+    title
+    department
+    location
+  }
+  fullName
+  email
+  phone
+  location
+  currentRole
+  yearsExperience
+  noticePeriod
+  linkedinUrl
+  portfolioUrl
+  coverLetter
+  resumeUrl
+  resumePublicId
+  resumeFileName
+  resumeMimeType
+  resumeSize
+  status
+  notes
+  createdAt
+  updatedAt
+`;
+
 export async function adminLogin(email: string, password: string): Promise<AuthPayload> {
   const data = await adminGqlRequest<{ login: AuthPayload }>(
     `
@@ -703,6 +766,158 @@ export async function deleteJobPosting(id: string): Promise<boolean> {
     { id }
   );
   return data.deleteJobPosting;
+}
+
+export async function fetchAdminContactSubmissions(params?: {
+  page?: number;
+  pageSize?: number;
+  status?: ContactStatus;
+  search?: string;
+}): Promise<PaginatedContactSubmissionsResult> {
+  const data = await adminGqlRequest<{
+    adminContactSubmissions: PaginatedContactSubmissionsResult;
+  }>(
+    `
+      query AdminContactSubmissions($page: Int, $pageSize: Int, $status: ContactStatus, $search: String) {
+        adminContactSubmissions(page: $page, pageSize: $pageSize, status: $status, search: $search) {
+          items {
+            ${CONTACT_SUBMISSION_FIELDS}
+          }
+          total
+          page
+          pageSize
+          totalPages
+        }
+      }
+    `,
+    {
+      page: params?.page ?? 1,
+      pageSize: params?.pageSize ?? 25,
+      status: params?.status,
+      search: normalizeOptionalString(params?.search),
+    }
+  );
+  return data.adminContactSubmissions;
+}
+
+export async function updateContactSubmission(
+  id: string,
+  input: { status?: ContactStatus; notes?: string | null }
+): Promise<ContactSubmissionItem> {
+  const data = await adminGqlRequest<{ updateContactSubmission: ContactSubmissionItem }>(
+    `
+      mutation UpdateContactSubmission($id: ID!, $input: UpdateContactSubmissionInput!) {
+        updateContactSubmission(id: $id, input: $input) {
+          ${CONTACT_SUBMISSION_FIELDS}
+        }
+      }
+    `,
+    {
+      id,
+      input: {
+        ...(input.status !== undefined ? { status: input.status } : {}),
+        ...(input.notes !== undefined
+          ? { notes: input.notes === null ? null : input.notes.trim() || null }
+          : {}),
+      },
+    }
+  );
+  return data.updateContactSubmission;
+}
+
+export async function deleteContactSubmission(id: string): Promise<boolean> {
+  const data = await adminGqlRequest<{ deleteContactSubmission: boolean }>(
+    `
+      mutation DeleteContactSubmission($id: ID!) {
+        deleteContactSubmission(id: $id)
+      }
+    `,
+    { id }
+  );
+  return data.deleteContactSubmission;
+}
+
+export async function fetchAdminJobApplications(params?: {
+  page?: number;
+  pageSize?: number;
+  jobId?: string;
+  status?: ApplicationStatus;
+  search?: string;
+}): Promise<PaginatedJobApplicationsResult> {
+  const data = await adminGqlRequest<{
+    adminJobApplications: PaginatedJobApplicationsResult;
+  }>(
+    `
+      query AdminJobApplications(
+        $page: Int
+        $pageSize: Int
+        $jobId: String
+        $status: ApplicationStatus
+        $search: String
+      ) {
+        adminJobApplications(
+          page: $page
+          pageSize: $pageSize
+          jobId: $jobId
+          status: $status
+          search: $search
+        ) {
+          items {
+            ${JOB_APPLICATION_FIELDS}
+          }
+          total
+          page
+          pageSize
+          totalPages
+        }
+      }
+    `,
+    {
+      page: params?.page ?? 1,
+      pageSize: params?.pageSize ?? 25,
+      jobId: normalizeOptionalString(params?.jobId),
+      status: params?.status,
+      search: normalizeOptionalString(params?.search),
+    }
+  );
+  return data.adminJobApplications;
+}
+
+export async function updateJobApplication(
+  id: string,
+  input: { status?: ApplicationStatus; notes?: string | null }
+): Promise<JobApplicationItem> {
+  const data = await adminGqlRequest<{ updateJobApplication: JobApplicationItem }>(
+    `
+      mutation UpdateJobApplication($id: ID!, $input: UpdateJobApplicationInput!) {
+        updateJobApplication(id: $id, input: $input) {
+          ${JOB_APPLICATION_FIELDS}
+        }
+      }
+    `,
+    {
+      id,
+      input: {
+        ...(input.status !== undefined ? { status: input.status } : {}),
+        ...(input.notes !== undefined
+          ? { notes: input.notes === null ? null : input.notes.trim() || null }
+          : {}),
+      },
+    }
+  );
+  return data.updateJobApplication;
+}
+
+export async function deleteJobApplication(id: string): Promise<boolean> {
+  const data = await adminGqlRequest<{ deleteJobApplication: boolean }>(
+    `
+      mutation DeleteJobApplication($id: ID!) {
+        deleteJobApplication(id: $id)
+      }
+    `,
+    { id }
+  );
+  return data.deleteJobApplication;
 }
 
 export function slugifyText(value: string): string {

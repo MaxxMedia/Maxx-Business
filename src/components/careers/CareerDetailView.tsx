@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import ApplyRoleButton from '@/components/careers/ApplyRoleButton';
 import { EMPLOYMENT_TYPE_LABELS } from '@/components/careers/CareersView';
 import type { JobPostingItem } from '@/lib/types';
 
@@ -18,11 +19,6 @@ export default function CareerDetailView({ job }: { job: JobPostingItem }) {
   const typeLabel = EMPLOYMENT_TYPE_LABELS[job.employmentType] || job.employmentType;
   const publishedDate = formatDate(job.publishedAt);
   const closingDate = formatDate(job.closingDate);
-  const applyHref =
-    job.applyUrl ||
-    (job.applyEmail
-      ? `mailto:${job.applyEmail}?subject=${encodeURIComponent(`Application: ${job.title}`)}`
-      : null);
 
   const descriptionParagraphs = job.description
     .split(/\n{2,}/)
@@ -177,22 +173,17 @@ export default function CareerDetailView({ job }: { job: JobPostingItem }) {
               </div>
 
               <div className="flex flex-col gap-3">
-                {applyHref ? (
+                <ApplyRoleButton job={job} label="Apply for this role" />
+
+                {job.applyUrl && (
                   <a
-                    href={applyHref}
-                    target={job.applyUrl ? '_blank' : undefined}
-                    rel={job.applyUrl ? 'noopener noreferrer' : undefined}
-                    className="inline-flex w-full items-center justify-center rounded-full bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] px-6 py-3 text-[1rem] font-semibold text-white no-underline transition-opacity hover:opacity-90"
+                    href={job.applyUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex w-full items-center justify-center rounded-full border border-white/25 px-6 py-2.5 text-[0.9rem] font-medium text-rapier-whitish no-underline transition-colors hover:border-white hover:text-white"
                   >
-                    Apply for this role
+                    External application link ↗
                   </a>
-                ) : (
-                  <Link
-                    href="/work-with-us#vacancies"
-                    className="inline-flex w-full items-center justify-center rounded-full bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] px-6 py-3 text-[1rem] font-semibold text-white no-underline transition-opacity hover:opacity-90"
-                  >
-                    Submit your details
-                  </Link>
                 )}
 
                 <Link

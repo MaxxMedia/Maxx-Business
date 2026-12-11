@@ -1,9 +1,13 @@
 import type { NewsEntry, RichNode } from '@/lib/block-types';
-import { GraphQLError, gqlRequest } from '@/lib/graphql';
+import { getApiBaseUrl, GraphQLError, gqlRequest } from '@/lib/graphql';
 import type {
   ApiResult,
+  ContactSubmissionItem,
+  CreateContactSubmissionInput,
+  CreateJobApplicationInput,
   EmploymentType,
   GqlNewsPost,
+  JobApplicationItem,
   JobPostingItem,
   PaginatedJobPostingsResult,
   PaginatedNewsPostsResult,
@@ -378,4 +382,131 @@ export async function fetchJobDepartments(): Promise<ApiResult<string[]>> {
   } catch (err) {
     return toUnavailableResult<string[]>(err);
   }
+}
+
+const SUBMIT_CONTACT_FORM_MUTATION = `
+  mutation SubmitContactForm($input: CreateContactSubmissionInput!) {
+    submitContactForm(input: $input) {
+      id
+      name
+      email
+      phone
+      company
+      subject
+      message
+      source
+      status
+      createdAt
+      updatedAt
+    }
+  }
+`;
+
+export async function submitContactForm(
+  input: CreateContactSubmissionInput
+): Promise<ContactSubmissionItem> {
+  const cleanInput: CreateContactSubmissionInput = {
+    name: input.name.trim(),
+    email: input.email.trim(),
+    message: input.message.trim(),
+    ...(input.phone?.trim() ? { phone: input.phone.trim() } : {}),
+    ...(input.company?.trim() ? { company: input.company.trim() } : {}),
+    ...(input.subject?.trim() ? { subject: input.subject.trim() } : {}),
+    ...(input.source?.trim() ? { source: input.source.trim() } : {}),
+  };
+
+  const data = await gqlRequest<{ submitContactForm: ContactSubmissionItem }>(
+    SUBMIT_CONTACT_FORM_MUTATION,
+    { input: cleanInput }
+  );
+  return data.submitContactForm;
+}
+
+export interface UploadedResumeMetadata {
+  url: string;
+  publicId: string;
+  fileName: string;
+  mimeType: string;
+  size: number;
+}
+
+export async function uploadResumeFile(file: File): Promise<UploadedResumeMetadata> {
+  const formData = new FormData();
+  formData.append('resume', file);
+
+  const response = await fetch(`${getApiBaseUrl()}/applications/upload-resume`, {
+    method: 'POST',
+    body: formData,
+  });
+
+  let payload: Partial<UploadedResumeMetadata> & { message?: string | string[] };
+  try {
+    payload = (await response.json()) as typeof payload;
+  } catch {
+    throw new Error(`Resume upload failed with HTTP ${response.status}.`);
+  }
+
+  if (!response.ok || !payload.url || !payload.fileName) {
+    const msg = Array.isArray(payload.message)
+      ? payload.message.join('; ')
+      : payload.message || `Resume upload failed (HTTP ${response.status}).`;
+    throw new Error(msg);
+  }
+
+  return {
+    url: payload.url,
+    publicId: payload.publicId ?? '',
+    fileName: payload.fileName,
+    mimeType: payload.mimeType ?? file.type ?? 'application/octet-stream',
+    size: payload.size ?? file.size,
+  };
+}
+
+const SUBMIT_JOB_APPLICATION_MUTATION = `
+  mutation SubmitJobApplication($input: CreateJobApplicationInput!) {
+    submitJobApplication(input: $input) {
+      id
+      jobId
+      fullName
+      email
+      phone
+      resumeUrl
+      resumeFileName
+      status
+      createdAt
+    }
+  }
+`;
+
+export async function submitJobApplication(
+  input: CreateJobApplicationInput
+): Promise<JobApplicationItem> {
+  const cleanInput: CreateJobApplicationInput = {
+    jobId: input.jobId,
+    fullName: input.fullName.trim(),
+    email: input.email.trim(),
+    phone: input.phone.trim(),
+    resumeUrl: input.resumeUrl.trim(),
+    resumeFileName: input.resumeFileName.trim(),
+    ...(input.location?.trim() ? { location: input.location.trim() } : {}),
+    ...(input.currentRole?.trim() ? { currentRole: input.currentRole.trim() } : {}),
+    ...(input.yearsExperience?.trim()
+      ? { yearsExperience: input.yearsExperience.trim() }
+      : {}),
+    ...(input.noticePeriod?.trim() ? { noticePeriod: input.noticePeriod.trim() } : {}),
+    ...(input.linkedinUrl?.trim() ? { linkedinUrl: input.linkedinUrl.trim() } : {}),
+    ...(input.portfolioUrl?.trim() ? { portfolioUrl: input.portfolioUrl.trim() } : {}),
+    ...(input.coverLetter?.trim() ? { coverLetter: input.coverLetter.trim() } : {}),
+    ...(input.resumePublicId?.trim() ? { resumePublicId: input.resumePublicId.trim() } : {}),
+    ...(input.resumeMimeType?.trim() ? { resumeMimeType: input.resumeMimeType.trim() } : {}),
+    ...(typeof input.resumeSize === 'number' && input.resumeSize > 0
+      ? { resumeSize: input.resumeSize }
+      : {}),
+  };
+
+  const data = await gqlRequest<{ submitJobApplication: JobApplicationItem }>(
+    SUBMIT_JOB_APPLICATION_MUTATION,
+    { input: cleanInput }
+  );
+  return data.submitJobApplication;
 }

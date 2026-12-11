@@ -44,6 +44,10 @@ export function getGraphQLEndpoint(): string {
   return normalizeGraphQLEndpoint(process.env.NEXT_PUBLIC_GRAPHQL_URL);
 }
 
+export function getApiBaseUrl(): string {
+  return getGraphQLEndpoint().replace(/\/graphql$/i, '');
+}
+
 export interface GraphQLRequestOptions {
   token?: string;
   cache?: RequestCache;
