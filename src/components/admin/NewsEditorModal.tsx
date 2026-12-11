@@ -7,6 +7,7 @@ import {
   createNewsPost,
   slugifyText,
   updateNewsPost,
+  uploadNewsCoverImage,
   type AdminNewsPost,
   type PostStatus,
 } from '@/lib/admin-api';
@@ -74,6 +75,7 @@ export default function NewsEditorModal({
   });
 
   const [saving, setSaving] = useState(false);
+  const [uploadingImage, setUploadingImage] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
@@ -98,6 +100,37 @@ export default function NewsEditorModal({
     setTitle(value);
     if (!isEditing && !slugManuallyEdited) {
       setSlug(slugifyText(value));
+    }
+  };
+
+  const handleCoverFileChange = async (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    e.target.value = '';
+    if (!file) return;
+
+    if (file.size > 10 * 1024 * 1024) {
+      setError('Cover image file size must be 10 MB or smaller.');
+      return;
+    }
+
+    setError(null);
+    setUploadingImage(true);
+    try {
+      const uploaded = await uploadNewsCoverImage(file);
+      setCoverImage(uploaded.url);
+    } catch (err) {
+      if (
+        typeof err === 'object' &&
+        err !== null &&
+        'isUnauthenticated' in err &&
+        (err as { isUnauthenticated: boolean }).isUnauthenticated
+      ) {
+        onAuthError();
+        return;
+      }
+      setError(err instanceof Error ? err.message : 'Failed to upload cover image.');
+    } finally {
+      setUploadingImage(false);
     }
   };
 
@@ -340,13 +373,51 @@ export default function NewsEditorModal({
               <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
                 Cover Image URL
               </label>
-              <input
-                type="text"
-                value={coverImage}
-                onChange={(e) => setCoverImage(e.target.value)}
-                placeholder="/wp-content/uploads/... or https://..."
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
-              />
+              <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center">
+                <input
+                  type="text"
+                  value={coverImage}
+                  onChange={(e) => setCoverImage(e.target.value)}
+                  placeholder="/wp-content/uploads/... or https://res.cloudinary.com/..."
+                  className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                />
+                <label
+                  className={`inline-flex shrink-0 cursor-pointer items-center justify-center rounded-full bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] px-5 py-2.5 text-xs font-semibold text-white transition-opacity hover:opacity-90 ${
+                    uploadingImage ? 'pointer-events-none opacity-60' : ''
+                  }`}
+                >
+                  <input
+                    type="file"
+                    accept="image/*,.jpg,.jpeg,.png,.webp,.gif,.avif,.svg"
+                    onChange={handleCoverFileChange}
+                    disabled={uploadingImage || saving}
+                    className="sr-only"
+                  />
+                  {uploadingImage ? 'Uploading...' : 'Upload Image'}
+                </label>
+              </div>
+
+              {coverImage.trim() && (
+                <div className="mt-3 flex items-center gap-4 rounded-xl border border-white/10 bg-rapier-primary/60 p-3">
+                  <img
+                    src={coverImage.trim()}
+                    alt="Cover preview"
+                    className="h-16 w-28 rounded-lg object-cover"
+                  />
+                  <div className="min-w-0 flex-1">
+                    <p className="m-0 truncate text-xs text-rapier-whitish">
+                      {coverImage.trim()}
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => setCoverImage('')}
+                    className="cursor-pointer rounded-full border border-white/20 px-3 py-1 text-xs text-rapier-whitish hover:border-white/50 hover:text-white"
+                  >
+                    Clear
+                  </button>
+                </div>
+              )}
             </div>
 
             <div className="md:col-span-2">
@@ -419,7 +490,7 @@ export default function NewsEditorModal({
             </button>
             <button
               type="submit"
-              disabled={saving || !bodyState.isValid}
+              disabled={saving || uploadingImage || !bodyState.isValid}
               className="cursor-pointer rounded-full bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] px-7 py-2.5 text-sm font-semibold text-white transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50"
             >
               {saving

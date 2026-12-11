@@ -983,6 +983,66 @@ export async function downloadApplicationResume(
   setTimeout(() => URL.revokeObjectURL(objectUrl), 10_000);
 }
 
+export interface UploadedCoverImageResult {
+  url: string;
+  publicId: string;
+  fileName: string;
+  mimeType: string;
+  size: number;
+}
+
+export async function uploadNewsCoverImage(file: File): Promise<UploadedCoverImageResult> {
+  const token = getAdminToken();
+  if (!token) {
+    throw new AdminApiError('Not authenticated. Please sign in again.', {
+      statusCode: 401,
+      isUnauthenticated: true,
+    });
+  }
+
+  const formData = new FormData();
+  formData.append('image', file);
+
+  const res = await fetch(`${getRestBaseUrl()}/news/upload-image`, {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${token}`,
+    },
+    body: formData,
+  });
+
+  if (res.status === 401) {
+    throw new AdminApiError('Session expired. Please sign in again.', {
+      statusCode: 401,
+      isUnauthenticated: true,
+    });
+  }
+
+  let payload: Partial<UploadedCoverImageResult> & { message?: string | string[] };
+  try {
+    payload = (await res.json()) as typeof payload;
+  } catch {
+    throw new AdminApiError(`Image upload failed with HTTP ${res.status}.`, {
+      statusCode: res.status,
+    });
+  }
+
+  if (!res.ok || !payload.url) {
+    const msg = Array.isArray(payload.message)
+      ? payload.message.join('; ')
+      : payload.message || `Image upload failed (HTTP ${res.status}).`;
+    throw new AdminApiError(msg, { statusCode: res.status });
+  }
+
+  return {
+    url: payload.url,
+    publicId: payload.publicId ?? '',
+    fileName: payload.fileName ?? file.name,
+    mimeType: payload.mimeType ?? file.type,
+    size: payload.size ?? file.size,
+  };
+}
+
 export function slugifyText(value: string): string {
   return value
     .toLowerCase()
