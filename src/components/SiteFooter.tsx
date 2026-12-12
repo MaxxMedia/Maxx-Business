@@ -98,7 +98,7 @@ export default function SiteFooter() {
                       src="/images/maxx-logo.png"
                       alt="MAXX"
                       width={2106}
-                      height={747}
+                      height={847}
                       className="h-10 w-auto max-w-full object-contain"
                       loading="lazy"
                       decoding="async"
