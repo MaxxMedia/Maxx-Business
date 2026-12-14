@@ -189,7 +189,7 @@ export default function AdminDashboard() {
                 autoComplete="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="admin@maxxbusinessmedia.in"
+                placeholder="admin@maxxmedia.in"
                 className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-3 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
               />
             </div>

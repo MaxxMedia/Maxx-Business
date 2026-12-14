@@ -24,12 +24,12 @@ export const PRIVACY_POLICY_DATA: PolicyPageData = {
         spanColor(
           '#e6e6e7',
           strong(
-            'Rapier Design Ltd (Maxx Business Media ), registered in England: No. 2245988, is based at The Old Barn, Unit 1 Hillside Farm, Great Amwell, Ware, Hertfordshire, SG12 9PW. We’re an award-winning creative agency producing exceptional live events, experiences and exhibitions across the globe.'
+            'Maxx Business Media Pvt. Ltd. is an India-based business-to-business (B2B) exhibition, conference and media company. We organise trade exhibitions, industry conferences and business events, and publish industry-focused magazines and digital content. Our business office is at T8/T9, Swastik Manandi Arcade, Seshadripuram, Bengaluru, Karnataka, India. For our registered-office details or corporate identification details, please contact us.'
           )
         )
       ),
       p(
-        'We operate conscientiously within the requirements of the General Data Protection Regulations 2018 and other electronic marketing legislation. We work within the principles of fair data processing, namely:'
+        'We handle personal data in accordance with applicable Indian laws, including the Digital Personal Data Protection Act, 2023 and the rules and provisions brought into force under it, together with other applicable information technology and privacy requirements. We aim to process personal data lawfully, fairly and transparently, and to use it only for clear and legitimate business purposes. Where a legal provision has a phased commencement, our practices will be aligned with the provisions applicable at the relevant time.'
       ),
       list([
         ['Using information in a way that people would reasonably expect'],
@@ -49,7 +49,7 @@ export const PRIVACY_POLICY_DATA: PolicyPageData = {
         'This statement covers how we treat any personal information that we collect and receive either from our website or as part of our broader operating processes.'
       ),
       p(
-        'We do not sell or pass on any personal information about our clients or prospects and we only use any information shared with us for running and improving our services and in that capacity operate as a data controller and, to the extent that we process the data, as a data processor.'
+        'We do not sell personal data. We use information shared with us to operate, administer and improve our exhibitions, conferences, publishing, advertising and related business services. Depending on the activity, Maxx Business Media Pvt. Ltd. may determine the purposes and means of processing (as a Data Fiduciary under the DPDP Act) or process information on behalf of an event partner or client under documented instructions.'
       ),
       p(
         'This statement tells you what information we collect, the steps we take to protect and secure it, how we use and share information, and finally, how you can contact us with questions or concerns.'
@@ -74,7 +74,7 @@ export const PRIVACY_POLICY_DATA: PolicyPageData = {
       p(
         '*Note: This website is not intended for children and we do not knowingly collect data relating to children.',
         br(),
-        ' We also maintain a simple prospect database justified under a Legitimate Interest assessment where we collate names and contact details of B2B decision makers who are known buyers of our type of service.'
+        ' We may maintain business contact records containing professional names, designations, company details and business contact information to identify relevant exhibitors, sponsors, advertisers, speakers, suppliers and industry professionals. We use such information only where we have an appropriate lawful basis and provide a way to opt out of promotional communications.'
       ),
       p(
         spanColor('#e6e6e7', '(b) Other User Information.'),
@@ -105,33 +105,33 @@ export const PRIVACY_POLICY_DATA: PolicyPageData = {
         spanColor('#ffffff', link('/cookie-policy', ['cookie policy']), '.'),
       ),
       heading(2, spanColor('#ffffff', 'Uses made of the information')),
-      p('We use this information held about you in the following ways:'),
+      p('We may use personal data for the following purposes, as relevant to your interaction with us:'),
       list([
         ['To ensure that content from our site is presented in the most effective manner to you and to your computer'],
         [
-          'To provide you with information, products or services that you request from us or which we feel may interest you, where you have consented to be contacted for such purposes',
+          'To send event updates, exhibitor and visitor information, industry news, magazine information, advertising opportunities and other relevant business communications where permitted by applicable law; you may opt out of promotional messages',
         ],
         ['To allow you to participate in interactive features of our service, when you choose to do so'],
         [
-          'To cross reference information you have supplied with information supplied by our client for purposes of verifying whether you are an authorised user',
+          'To verify registrations, bookings, payment status, exhibitor or visitor eligibility and other information necessary to administer an event or service',
         ],
         ['To notify you about changes to our service.'],
       ]),
       p(
-        'We may also contact you by email, post or telephone. Please note that where you have provided sensitive data to us, we shall only use your sensitive data for the purpose for which the data was provided to us.'
+        'We may contact you by email, telephone, SMS, messaging services or post, subject to applicable law and your communication preferences. We will handle any sensitive or specially protected information only where permitted by applicable law, for the specific purpose for which it was provided, and with appropriate safeguards.'
       ),
       p(
-        'You have the right to withdraw consent to marketing at any time by using the ‘unsubscribe’ or ‘opt-out’ mechanism on any emails we send you or by sending an email to ',
+        'You can opt out of promotional communications at any time by using the unsubscribe or opt-out mechanism in the message or by emailing ',
         spanColor('#ffffff', link(CONTACT_EMAIL_HREF, [CONTACT_EMAIL_TEXT])),
         ' (see also below). We strive to provide you with choices regarding certain personal data uses, particularly around marketing and advertising.'
       ),
       p(
-        'We have set out below, in a table format, a description of all the ways we plan to use your personal data, and which of the legal bases we rely on to do so. We have also identified what our legitimate interests are where appropriate.'
+        'The purpose for which we process personal data and the applicable legal basis will depend on the service, event or interaction. Where required, we will provide a notice describing the data collected, the purpose of processing, the manner of exercising your rights and the contact details for grievances.'
       ),
       p(
-        'Note that we may process your personal data for more than one lawful ground depending on the specific purpose for which we are using your data. Please email ',
+        'Please email ',
         spanColor('#ffffff', link(CONTACT_EMAIL_HREF, [CONTACT_EMAIL_TEXT])),
-        ' if you need details about the specific legal ground we are relying on to process your personal data where more than one ground has been set out in the table below.'
+        ' if you have a question about how we use your personal data or the basis on which it is processed.'
       ),
       p(
         'Please note that at the time you contact us, it may be the case that we no longer process, hold or store your personal information/data as data processor, in which case we would advise you of this and the need to contact the data controller.'
@@ -144,51 +144,51 @@ export const PRIVACY_POLICY_DATA: PolicyPageData = {
           spanColor('#ffffff', link(CONTACT_EMAIL_HREF, [CONTACT_EMAIL_TEXT])),
         ],
         [
-          'If Maxx Business Media  or substantially all of our assets are acquired by a third party, in which case personal data held by it about our customers will be one of the transferred assets.',
+          'If our business or any part of it is reorganised, merged, transferred or acquired, personal data may be transferred as part of that transaction, subject to applicable law and appropriate safeguards.',
         ],
         [
           'If we are under a duty to disclose or share your personal data in order to comply with any legal obligation, or in order to enforce or apply our Terms and Conditions and other agreements; or to protect the rights, property, or safety of our clients, customers or others.',
         ],
         [
-          `Our site may, from time to time, contain links to and from the websites of our partner networks, clients, affiliates or other external websites. If you follow a link to any of these websites, please note that these websites have their own privacy policies and that we do not accept any responsibility or liability for these privacy policies. Before you submit any personal data to our site, you may want to check the policies of our client, for whom we are collecting the data, and whom for your purposes is the data controller. In the absence of any details being listed on our site, you may contact us at${NBSP}hello@Maxx Business Media .com.`,
+          `Our site may, from time to time, contain links to and from the websites of our partner networks, clients, affiliates or other external websites. If you follow a link to any of these websites, please note that these websites have their own privacy policies and that we do not accept any responsibility or liability for these privacy policies. Before you submit any personal data to our site, you may want to check the policies of the relevant event organiser or service provider, where applicable. In the absence of any details being listed on our site, you may contact us at${NBSP}pad@maxxmedia.in.`,
         ],
       ]),
       heading(2, spanColor('#ffffff', 'Information Use, Legal Basis, Sharing, Disclosure, and Retention')),
       p(
         spanColor('#e6e6e7', '(a) Use and Legal Basis.'),
         br(),
-        ` Sales and Service Delivery.${NBSP} Maxx Business Media  uses personal data for developing and issuing sales proposals and for providing its products and services – and justifies this under the legal basis of “Contract”.`
+        ` Sales and Service Delivery.${NBSP} Maxx Business Media Pvt. Ltd. uses contact, booking and transaction information to respond to enquiries, prepare proposals, enter into agreements, allocate exhibition space, deliver conferences and publishing or advertising services, and fulfil contractual and legal obligations.`
       ),
       p(
         spanColor('#e6e6e7', 'Marketing Emails.'),
-        ` Maxx Business Media  uses personal data to update existing clients and prospective B2B client with information about our services.${NBSP} We justify this through a “Legitimate Interests” assessment and offer opt-out functionality for those no longer wishing to hear from us in this way.`
+        ` Maxx Business Media Pvt. Ltd. may send relevant B2B updates about its exhibitions, conferences, publications and services where permitted by applicable law and, where required, on the basis of consent. Every promotional email will include an unsubscribe or opt-out facility.`
       ),
       p(
-        'We also capture requests for marketing emails through our website sign-up function and justify this through “Legitimate Interests” and, again, offer functionality for those no longer wishing to hear from us in this way.'
+        'Where a person subscribes to a newsletter or requests marketing information, we use the details provided for that purpose and provide a practical way to withdraw consent or opt out.'
       ),
       p(
         spanColor('#e6e6e7', strong('Reminder / Engagement Emails to Third Party Exhibitors.')),
-        ` Maxx Business Media  uses data provided by event owner clients to inform and remind their exhibitors of key operational information and of our and others’ “official contractor” services – electrics, shell, furniture and flooring – to ensure that ordering deadlines are not missed and that requirements for these services are understood.${NBSP} We justify this through a “Legitimate Interests” assessment.`
+        ` Where Maxx Business Media Pvt. Ltd. is appointed to organise or manage an event, it may use exhibitor and visitor information to communicate event schedules, registration details, operational deadlines, venue instructions, safety information and relevant service-provider options. We use such information only for event administration and related purposes authorised by the event organiser and applicable law.`
       ),
       p(
         spanColor('#e6e6e7', strong('Engagement Emails and Vital Information to Event Registrants.'), NBSP),
-        ` Maxx Business Media  captures registration details of event attendees where it has been contracted to do so by third party event owners and justifies this through “Consent”. This may include rudimentary medical data captured for an attendees vital interest, such as dietary requirements, allergies or accessibility / inclusivity requirements.${NBSP}${NBSP} Our processes provide full transparency that this data is then shared with the event owner.`
+        ` We collect attendee registration details for events organised by us or, where appointed, on behalf of an event partner. Registration information may include name, company, designation, contact details and attendance preferences. Any dietary, accessibility or other sensitive information will be requested only where genuinely necessary, handled with appropriate safeguards and shared with the relevant event organiser or service provider only where authorised and necessary.`
       ),
       p(
         spanColor('#e6e6e7', strong('Administrative and Legal.')),
-        ' We process small amounts of employee and subcontractor data under the legal basis of “Contract” and, if in the Vital Interests of the data subject, or with specific consent, or to comply with Employment or Health and Safety or another Legal requirement will hold special category data such as medical history or driving convictions.'
+        ' We process employee, consultant and subcontractor information for recruitment, onboarding, payroll, benefits, workplace administration, contractual obligations, statutory compliance and workplace safety. Any sensitive information is restricted to authorised personnel and handled only where legally permitted and necessary.'
       ),
       p(
         spanColor('#e6e6e7', '(b) ', strong('Sharing'), '.'),
-        ` Maxx Business Media  does not share, sell, rent or trade personal information with any third parties for marketing or promotional purposes.${NBSP} It will only share limited data with suppliers where required operationally and with clients (where the data has been collected on their behalf in the first instance).`,
+        ` Maxx Business Media Pvt. Ltd. does not sell, rent or trade personal data. It may share relevant information with event venues, registration platforms, technology providers, payment processors, printers, logistics providers, professional advisers, contractors and event partners where required to deliver a service or operate an event. Where we process data for an event partner, we may share the relevant information with that partner in accordance with the agreed arrangements and applicable law.`,
         br(),
-        ' It does share small quantities of employee data for administrative and legal purposes.',
+        ' Employee and contractor information may be shared with payroll, accounting, insurance, professional and statutory service providers where necessary.',
         br(),
-        ` It also reserves the right to share data with relevant authorities if compelled to do so to comply with legal obligations.${NBSP} We will use third party payment processors for card transactions to pay for goods and services but these third parties are authorized to use the data only as necessary to provide these services to us and are prohibited from using your personal information for promotional purposes.`
+        ` We may also disclose information to government departments, regulators, courts, law-enforcement authorities or other persons where required by law or necessary to protect our legal rights. Payment transactions may be processed by third-party payment providers under their applicable terms and privacy policies.`
       ),
       p(
         spanColor('#e6e6e7', '(c) ', strong('Disclosure.')),
-        ' Maxx Business Media  may disclose personal information under the following circumstances:'
+        ' Maxx Business Media Pvt. Ltd.may disclose personal information under the following circumstances:'
       ),
       list([
         [
@@ -200,54 +200,53 @@ export const PRIVACY_POLICY_DATA: PolicyPageData = {
       ]),
       p(
         spanColor('#e6e6e7', '(d) Retention.'),
-        ` We will retain existing customer information for as long as a customer account is active with us or as needed to provide our services – and where required to comply with our legal obligations, resolve disputes, and enforce our agreements.${NBSP} We will retain all prospective customer data until any such time that we receive a request to opt-out.`
+        ` We retain personal data only for as long as reasonably necessary for the purpose for which it was collected, including event administration, contractual obligations, accounting, statutory compliance, dispute resolution and the establishment or defence of legal claims. Business contact information used for promotional communication will be reviewed periodically and suppressed or deleted when no longer required or when a valid opt-out request is received, subject to lawful retention requirements.`
       ),
       p('Details of retention periods for different aspects of your personal data are available upon request from us.'),
       heading(2, spanColor('#ffffff', 'Confidentiality and Security')),
       p(
-        `We use physical, electronic, and procedural safeguards to protect personal information – Our IT arrangements aspire to “Data Protection by Design” and should be able to detect a significant data breach. Where such a breach could result in discrimination, damage to reputation, financial loss, loss of confidentiality or any other significant economic or social disadvantage we will notify the ICO, if we are the Controller, or our client, in the event they are the Controller.${NBSP}${NBSP} Where a breach is likely to result in a high risk to the rights and freedoms of individual data subjects, we will also notify those concerned directly and at the earliest practical opportunity. We shall then fully investigate a data breach and implement corrective action to prevent recurrence.`
+        `We use physical, electronic, and procedural safeguards to protect personal information – Our IT arrangements aspire to “Data Protection by Design” and should be able to detect a significant data breach. Where such a breach could result in discrimination, damage to reputation, financial loss, loss of confidentiality or any other significant economic or social disadvantage we will notify the relevant person, client or authority as required by applicable Indian law and the contractual arrangements governing the processing.${NBSP}${NBSP} Where a breach is likely to result in a high risk to the rights and freedoms of individual data subjects, we will also notify those concerned directly and at the earliest practical opportunity. We will investigate security incidents and take reasonable corrective action to reduce the risk of recurrence.`
       ),
       p(
-        'By using our services or providing personal information to us, you are consenting to Maxx Business Media  communicating with you electronically regarding security, privacy, and administrative issues related to your use of our services. We may post a notice on our website if a security breach occurs. In these circumstances, we may also send an email to you at the email address you have provided to us.'
+        'By using our services or providing personal information to us, you are consenting to Maxx Business Media Pvt. Ltd.communicating with you electronically regarding security, privacy, and administrative issues related to your use of our services. We may post a notice on our website if a security breach occurs. In these circumstances, we may also send an email to you at the email address you have provided to us.'
       ),
       p(
         'Data transmissions over the Internet are not 100% secure. Consequently, we cannot guarantee or warrant the security of any information you transmit to us and you do so at your own risk. Once we receive your transmission, we use reasonable efforts to ensure security on our systems.'
       ),
-      heading(2, spanColor('#ffffff', 'Right to Be Informed')),
+      heading(2, spanColor('#ffffff', 'Your Privacy Rights')),
       p(
-        'We strive to ensure that all those engaging with us are informed of our arrangements for processing personal data through this Privacy Statement which is linked to from our email signatures and website home page.'
+        'Subject to the commencement and applicability of the relevant provisions of the Digital Personal Data Protection Act, 2023 and other applicable Indian laws, you may have the right to:'
       ),
-      heading(2, spanColor('#ffffff', 'Right of Access')),
+      list([
+        ['Obtain information about the personal data being processed and the processing activities, as provided under applicable law.'],
+        ['Request correction or updating of inaccurate or incomplete personal data.'],
+        ['Request erasure of personal data where the law permits, subject to information that we are required or permitted to retain.'],
+        ['Withdraw consent where processing is based on consent. Withdrawal will not affect the lawfulness of processing carried out before withdrawal.'],
+        ['Raise a grievance with Maxx Business Media Pvt. Ltd. regarding the processing of your personal data.'],
+        ['Nominate another individual to exercise your rights in the event of death or incapacity, where provided by applicable law.']
+      ]),
       p(
-        'We will respond to data requests within 1 month and will only charge for requests that are manifestly unfounded or excessive. If we have grounds to refuse a request we will inform the data subject and make them aware of their right to complain to the ICO or to seek civil action – again within 1 month of receiving the request'
+        'To exercise a privacy right or submit a grievance, email ',
+        spanColor('#ffffff', link(CONTACT_EMAIL_HREF, [CONTACT_EMAIL_TEXT])),
+        '. We may need to verify your identity before acting on your request. We will respond within the period prescribed by applicable law. Certain information may need to be retained where required by law, for contractual purposes or to establish, exercise or defend legal claims.'
       ),
-      heading(2, spanColor('#ffffff', 'Right to Rectification')),
+      heading(2, spanColor('#ffffff', 'Marketing Preferences')),
       p(
-        `For personal data obtained directly from a data subject under the legal basis of consent – and obtained indirectly from a data subject under the legal basis of legitimate interest – we will correct any inaccuracies in a data subject’s personal data upon receipt of a request.${NBSP} For personal data held under the legal basis of “Contract” or “Vital Interests” or “Legal Obligations” we will endeavour to correct the data upon request but may not be able to do so if changing the data may conflict with our legal obligations or disadvantage us in a future legal action.${NBSP} In cases where we cannot rectify the data for these reasons we shall inform the data subject and make them aware of their right to complain to the ICO or to seek civil action`
+        'You may opt out of promotional emails at any time by clicking the unsubscribe link in the email or by contacting us at ',
+        spanColor('#ffffff', link(CONTACT_EMAIL_HREF, [CONTACT_EMAIL_TEXT])),
+        '. Even if you opt out of marketing, we may still send non-promotional communications relating to an active booking, event registration, transaction, service or legal obligation.'
       ),
-      heading(2, spanColor('#ffffff', 'Right to Erasure')),
+      heading(2, spanColor('#ffffff', 'Children’s Personal Data')),
       p(
-        `For personal data obtained directly from a data subject under the legal basis of consent – and obtained indirectly from a data subject under the legal basis of legitimate interest – we will erase a data subject’s personal data upon receipt of a request / opt-out notification.${NBSP} For personal data held under the legal basis of “Contract” or “Vital Interests” or “Legal Obligations” we will endeavour to erase data upon request but will not be able to do so if holding the data is necessary to fulfil our legal obligations or may be necessary as evidence in a future legal action involving us.${NBSP} In cases where we cannot erase the data for these reasons we shall inform the data subject and make them aware of their right to complain to the ICO or to seek civil action`
-      ),
-      heading(2, spanColor('#ffffff', 'Right to Restrict Processing')),
-      p(
-        `For personal data obtained directly from a data subject under the legal basis of consent – and obtained indirectly from a data subject under the legal basis of legitimate interest – we will restrict the processing of a data subject’s personal data upon receipt of a request / opt-out notification.${NBSP} For personal data held under the legal basis of “Contract” or “Vital Interests” or “Legal Obligations” we will endeavour to facilitate the requested restriction upon request but will not be able to do so if restricting the processing of the data prevents us from fulfilling our legal obligations or the current processing of the data may be necessary as evidence in a future legal action involving us.${NBSP} In cases where we cannot restrict the processing of the data for these reasons we shall inform the data subject and make them aware of their right to complain to the ICO or to seek civil action`
-      ),
-      heading(2, spanColor('#ffffff', 'Right to Data Portability')),
-      p(
-        'For personal data obtained directly from a data subject under the legal basis of consent – we shall provide, upon receiving a request, the data that we hold in a standard, widely accessible format.'
-      ),
-      heading(2, spanColor('#ffffff', 'Right to Object')),
-      p(
-        'For personal data obtained directly from a data subject under the legal basis of consent – and obtained indirectly from a data subject under the legal basis of legitimate interest – we will cease to process a data subject’s personal data upon receipt of a request / opt-out notification.'
+        'Our websites, exhibitions and business services are intended primarily for business and industry audiences. We do not knowingly seek to collect personal data from children except where an event or programme specifically permits participation and the required parental or lawful guardian consent and safeguards are in place.'
       ),
       heading(2, spanColor('#ffffff', 'Changes to this Privacy Statement')),
       p(
-        'Maxx Business Media  reserves the right to revise, modify, or update this statement at any time. We will notify you via email about material changes in the way we treat personal data or by placing a prominent notice on this website.'
+        'Maxx Business Media Pvt. Ltd. may revise or update this Privacy Policy from time to time. The updated version will be published on this website with a revised effective date. We encourage you to review this page periodically.'
       ),
       heading(2, spanColor('#ffffff', 'Contacting Maxx Business Media ')),
       p(
-        'If you have a privacy concern regarding Maxx Business Media , or this statement, you may contact us via ',
+        'If you have a privacy question, request or grievance concerning Maxx Business Media Pvt. Ltd. or this Privacy Policy, please contact us at ',
         spanColor('#ffffff', link(CONTACT_EMAIL_HREF, [CONTACT_EMAIL_TEXT]))
       ),
     ]),

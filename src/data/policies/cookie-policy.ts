@@ -86,9 +86,9 @@ const COOKIE_CATEGORIES: CookieCategoryTable[] = [
         provider: [
           hubspot,
           br(),
-          ' landing.Maxx Business Media .com',
+          ' landing.Maxx Media .in',
           br(),
-          ' Maxx Business Media .com',
+          ' Maxx Media .in',
           br(),
           vimeo,
         ],
@@ -104,7 +104,7 @@ const COOKIE_CATEGORIES: CookieCategoryTable[] = [
           br(),
           hubspot,
           br(),
-          ' landing.Maxx Business Media .com',
+          ' landing.Maxx Media .in',
           br(),
           vimeo,
         ],
@@ -128,7 +128,7 @@ const COOKIE_CATEGORIES: CookieCategoryTable[] = [
       },
       {
         name: 'CookieConsent [x2]',
-        provider: ['landing.Maxx Business Media .com ', cookiebot],
+        provider: ['landing.Maxx Media .in ', cookiebot],
         purpose: 'Stores the user’s cookie consent state for the current domain',
         duration: '1 year',
         type: 'HTTP Cookie',
@@ -150,7 +150,7 @@ const COOKIE_CATEGORIES: CookieCategoryTable[] = [
       },
       {
         name: 'wpEmojiSettingsSupports',
-        provider: ['Maxx Business Media .com'],
+        provider: ['landing.Maxx Media .in'],
         purpose:
           'This cookie is part of a bundle of cookies which serve the purpose of content delivery and presentation. The cookies keep the correct state of font, blog/picture sliders, color themes and other website settings.',
         duration: 'Session',
