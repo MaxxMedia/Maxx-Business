@@ -9,7 +9,7 @@ export default function SustainabilityGlobalNetworkSection() {
 <GlobalNetworkBlock
   id="block-6989f5a6b8551"
   backgroundColor="#1e1a27"
-  mapImageSrc="/wp-content/uploads/2026/02/Maxx Business Media _Map-1-2-1.png"
+  mapImageSrc="/wp-content/uploads/2026/02/Rapiergroup_Map-1-2-1.png"
   mapImageAlt="Maxx Business Media Global Network"
 >
   <h2>

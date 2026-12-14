@@ -25,7 +25,7 @@ export default function OurApproachPage() {
       <OurApproachValuesSection />
       <OurApproachMediaSection />
       <OurApproachStandardsSection />
-      <OurApproachAwardsSection />
+      {/* <OurApproachAwardsSection /> */}
       <OurApproachTestimonialsSection />
     </main>
   );

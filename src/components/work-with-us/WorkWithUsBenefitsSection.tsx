@@ -97,11 +97,11 @@ export default function WorkWithUsBenefitsSection() {
           <>
             <p>
               <img
-                src="/wp-content/uploads/2026/06/Emma_Maxx Business Media .jpg"
+                src="/wp-content/uploads/2026/06/Emma_Rapiergroup.jpg"
                 alt=""
                 width="620"
                 height="620"
-                srcSet="/wp-content/uploads/2026/06/Emma_Maxx Business Media .jpg 620w"
+                srcSet="/wp-content/uploads/2026/06/Emma_Rapiergroup.jpg 620w"
                 sizes="auto, (max-width: 620px) 100vw, 620px"
                 loading="lazy"
                 decoding="async"
@@ -115,11 +115,11 @@ export default function WorkWithUsBenefitsSection() {
       <FullWidthMediaBlock
         id="block-6a86e38bc4970"
         mediaType="image"
-        src="/wp-content/uploads/2026/03/Luke-Snowden-Maxx Business Media .jpg"
+        src="/wp-content/uploads/2026/03/Luke-Snowden-Rapiergroup.jpg"
         alt="Maxx Business Media  team members"
         width="2048"
         height="745"
-        srcSet="/wp-content/uploads/2026/03/Luke-Snowden-Maxx Business Media .jpg 2048w"
+        srcSet="/wp-content/uploads/2026/03/Luke-Snowden-Rapiergroup.jpg 2048w"
         sizes="auto, (max-width: 2048px) 100vw, 2048px"
       />
     </>

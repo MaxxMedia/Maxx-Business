@@ -38,11 +38,11 @@ export default function WorkWithUsIntroSection() {
         id="block-6a86e38bc42b4"
         innerBorder
         mediaType="image"
-        src="/wp-content/uploads/2026/03/Maxx Business Media _Team.jpg"
+        src="/wp-content/uploads/2026/03/Rapiergroup_Team.jpg"
         alt="Maxx Business Media  team members"
         width="2048"
         height="745"
-        srcSet="/wp-content/uploads/2026/03/Maxx Business Media _Team.jpg 2048w"
+        srcSet="/wp-content/uploads/2026/03/Rapiergroup_Team.jpg 2048w"
         sizes="auto, (max-width: 2048px) 100vw, 2048px"
       />
     </>
