@@ -21,7 +21,6 @@ export const CORPORATE_SOCIAL_RESPONSIBILITY_DATA: PolicyPageData = {
       ),
       heading(3, spanColor('#fff', br(), ' 1. Our employees ')),
       p(
-        'We recognise that our employees are our most important resource. We are committed to the well-being and continual development of our people. We have a clear set of values that we communicate across the business and form the foundations to how we work.'
       ),
       p('Our key values are as follows:'),
       list([
