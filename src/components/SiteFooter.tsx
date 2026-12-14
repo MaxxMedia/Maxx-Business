@@ -194,43 +194,6 @@ export default function SiteFooter() {
                       </a>
                     </div>
                   </div>
-
-                  <div className="relative z-[1] mt-6 flex flex-row items-center justify-start gap-4 lg:absolute lg:right-[calc(50%-47vw-1rem)] lg:top-[60%] lg:mt-0 lg:flex-col lg:items-start lg:gap-2">
-                    <a
-                      href="https://registry.blockmarktech.com/certificates/785e37d2-465a-4f42-93e3-b780099baeba/?source=WEB"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="group relative block leading-none"
-                    >
-                      <img
-                        src="/wp-content/uploads/2026/05/cyber-essentials.png"
-                        alt="Cyber essentials accredited"
-                        className="block h-auto max-w-[80px] opacity-90 transition-opacity duration-300 group-hover:opacity-100 lg:max-w-[100px]"
-                        loading="lazy"
-                        decoding="async"
-                      />
-                    </a>
-                    <a
-                      href="https://registry.blockmarktech.com/certificates/785e37d2-465a-4f42-93e3-b780099baeba/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="group relative ml-0 block leading-none lg:ml-[50px] min-[1471px]:ml-[100px]"
-                    >
-                      <img
-                        src="/wp-content/uploads/2026/05/BM-White-Tooltip.png.png"
-                        alt="Cyber essentials accredited Tooltip"
-                        className="block h-auto max-w-[50px] opacity-90 transition-opacity duration-300 group-hover:opacity-100 lg:max-w-[60px]"
-                        loading="lazy"
-                        decoding="async"
-                      />
-                      <span
-                        className="pointer-events-none invisible absolute bottom-[calc(100%+0.4rem)] -left-8 z-[2] min-w-32 translate-y-1 rounded bg-black px-2 py-[0.45rem] text-center text-[0.75rem] leading-[1.2] text-white opacity-0 transition-all duration-200 after:absolute after:left-1/2 after:top-full after:-ml-[5px] after:border-[5px] after:border-transparent after:border-t-black group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-visible:visible group-focus-visible:translate-y-0 group-focus-visible:opacity-100"
-                        aria-hidden="true"
-                      >
-                        Issued to Rapier Design Limited. Issued by The IASME Consortium Ltd. Click for more info.
-                      </span>
-                    </a>
-                  </div>
                 </div>
               </div>
             </div>

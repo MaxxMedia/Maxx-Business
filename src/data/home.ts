@@ -10,7 +10,7 @@ export const HOME_HERO: HeroBannerProps = {
   id: 'block-6966266a4d053',
   fullHeight: true,
   borderBottomWhite: true,
-  videoSrc: '/wp-content/uploads/2026/03/Website-1920x1080-All-Stock-LOOP-Creative-CL.mp4',
+  videoSrc: 'wp-content/uploads/2026/03/maxx-v2.mp4',
   overlayOpacity: 0.45,
   wideCol: true,
   heading: { level: 1, text: 'Creating Powerful Business Connections' },
