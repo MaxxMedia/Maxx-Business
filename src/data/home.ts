@@ -33,7 +33,7 @@ export const HOME_SERVICES: ScrollServiceCard[] = [
     ],
     ctaLabel: 'Learn more',
     ctaHref: '/our-work/integrated-live-experiences',
-    imageSrc: '/wp-content/uploads/2026/03/Exhibitions and Trade Shows.webp',
+    imageSrc: '/wp-content/uploads/2026/Exhibitions/Exhibitions and Trade Shows.webp',
     imageAlt: 'Exhibition stands at Cisco World of Solutions',
     imageWidth: '2072',
     imageHeight: '1596',
