@@ -213,7 +213,7 @@ export default function SiteFooter() {
                   href="/our-work/integrated-live-experiences"
                   className="text-rapier-whitish no-underline transition-colors duration-300 hover:text-rapier-quinary"
                 >
-                  Industrial Media & Publishing2
+                  Industrial Media & Publishing
                 </Link>
               </li>
               <li>
