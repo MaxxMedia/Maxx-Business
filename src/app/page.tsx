@@ -26,7 +26,7 @@ export default function HomePage() {
       <HomeWorkSection />
       <HomeExhibitorsSection />
       <HomeMissionStatementSection />
-      <HomeAwardsSection />
+      {/* <HomeAwardsSection /> */}
       <HomeTeamMediaSection />
       <HomeWhyMaxxSection />
     </main>

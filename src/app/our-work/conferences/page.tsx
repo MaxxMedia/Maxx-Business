@@ -1,6 +1,15 @@
 import type { Metadata } from 'next';
-import WorkServicePageTemplate from '@/components/templates/WorkServicePageTemplate';
-import { WORK_SERVICES } from '@/data/work-services';
+import {
+  ConferencesCapabilitiesSection,
+  ConferencesCaseStudiesSection,
+  ConferencesFaqSection,
+  ConferencesHeroSection,
+  ConferencesHighlightsSection,
+  ConferencesIntroSection,
+  ConferencesLogoCarouselSection,
+  ConferencesRelatedProjectsSection,
+  ConferencesWhyChooseSection,
+} from '@/components/our-work/conferences';
 
 export const metadata: Metadata = {
   title: "UK's leading Professional Conference Organiser",
@@ -9,5 +18,17 @@ export const metadata: Metadata = {
 };
 
 export default function OurWorkConferencesPage() {
-  return <WorkServicePageTemplate data={WORK_SERVICES.conferences} />;
+  return (
+    <main>
+      <ConferencesHeroSection />
+      <ConferencesIntroSection />
+      <ConferencesCapabilitiesSection />
+      <ConferencesCaseStudiesSection />
+      <ConferencesWhyChooseSection />
+      <ConferencesHighlightsSection />
+      <ConferencesFaqSection />
+      <ConferencesRelatedProjectsSection />
+      <ConferencesLogoCarouselSection />
+    </main>
+  );
 }
