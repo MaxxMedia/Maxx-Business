@@ -251,46 +251,7 @@ export default function SiteFooter() {
             </ul>
 
             <ul className="mb-0 flex list-none flex-wrap justify-center gap-6 p-0 text-center lg:gap-x-10">
-              <li>
-                <Link
-                  href="/our-work/defence-and-aerospace"
-                  className="text-rapier-whitish no-underline transition-colors duration-300 hover:text-rapier-quinary"
-                >
-                  Aerospace &amp; Defence
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/our-work/automotive"
-                  className="text-rapier-whitish no-underline transition-colors duration-300 hover:text-rapier-quinary"
-                >
-                  Automotive
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/our-work/financial-services"
-                  className="text-rapier-whitish no-underline transition-colors duration-300 hover:text-rapier-quinary"
-                >
-                  Financial Services
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/our-work/technology"
-                  className="text-rapier-whitish no-underline transition-colors duration-300 hover:text-rapier-quinary"
-                >
-                  Technology
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/our-work/pharmaceutical"
-                  className="text-rapier-whitish no-underline transition-colors duration-300 hover:text-rapier-quinary"
-                >
-                  Pharmaceutical &amp; Healthcare
-                </Link>
-              </li>
+             
             </ul>
           </div>
         </div>
@@ -310,14 +271,7 @@ export default function SiteFooter() {
                 Careers
               </Link>
             </li>
-            <li className="w-full py-2 md:w-auto md:px-[0.6rem] md:py-0">
-              <Link
-                href="/news"
-                className="text-[#b4b3b7] no-underline transition-colors duration-300 hover:text-rapier-quinary"
-              >
-                News
-              </Link>
-            </li>
+          
             <li className="w-full py-2 md:w-auto md:px-[0.6rem] md:py-0">
               <Link
                 href="/privacy-policy"
@@ -336,25 +290,8 @@ export default function SiteFooter() {
                 Cookie Policy
               </Link>
             </li>
-            <li className="w-full py-2 md:w-auto md:px-[0.6rem] md:py-0">
-              <Link
-                href="/modern-slavery-statement"
-                rel="nofollow"
-                className="text-[#b4b3b7] no-underline transition-colors duration-300 hover:text-rapier-quinary"
-              >
-                Modern Slavery Statement
-              </Link>
-            </li>
-            <li className="w-full py-2 md:w-auto md:px-[0.6rem] md:py-0">
-              <Link
-                href="/corporate-social-responsibility"
-                rel="nofollow"
-                className="text-[#b4b3b7] no-underline transition-colors duration-300 hover:text-rapier-quinary"
-              >
-                Corporate Social Responsibility
-              </Link>
-            </li>
-            <li className="w-full py-2 md:w-auto md:px-[0.6rem] md:py-0">
+            
+              <li className="w-full py-2 md:w-auto md:px-[0.6rem] md:py-0">
               <Link
                 href="/terms-and-conditions"
                 rel="nofollow"
@@ -363,15 +300,7 @@ export default function SiteFooter() {
                 Terms and Conditions
               </Link>
             </li>
-            <li className="w-full py-2 md:w-auto md:px-[0.6rem] md:py-0">
-              <Link
-                href="/admin"
-                rel="nofollow"
-                className="text-[#b4b3b7]/70 no-underline transition-colors duration-300 hover:text-rapier-quinary"
-              >
-                Admin
-              </Link>
-            </li>
+            
           </ul>
         </div>
       </div>

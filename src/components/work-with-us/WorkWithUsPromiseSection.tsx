@@ -27,27 +27,7 @@ export default function WorkWithUsPromiseSection() {
           >
             Show vacancies
           </a>
-        </>
-      }
-      sidebarContent={
-        <>
-          <h4>Want to know more?</h4>
-          <p>
-            View our{' '}
-            <span style={{ color: '#cdcccf' }}>
-              <a href="/modern-slavery-statement" target="_blank" rel="noopener">
-                Modern Slavery Statement
-              </a>
-            </span>{' '}
-            and{' '}
-            <span style={{ color: '#cdcccf' }}>
-              <a href="/corporate-social-responsibility" target="_blank" rel="noopener">
-                Corporate Social Responsibility Policy
-              </a>
-            </span>
-            .
-          </p>
-          <p>&nbsp;</p>
+                 
           <h4>Privacy</h4>
           <p>
             By submitting your application—whether for a specific role or speculatively—you consent
