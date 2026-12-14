@@ -1,6 +1,10 @@
 import type { Metadata } from 'next';
-import WorkSectorPageTemplate from '@/components/templates/WorkSectorPageTemplate';
-import { WORK_SECTORS } from '@/data/work-sectors';
+import {
+  AutomotiveCaseStudiesSection,
+  AutomotiveFaqSection,
+  AutomotiveHeroSection,
+  AutomotiveServicesSection,
+} from '@/components/our-work/automotive';
 
 export const metadata: Metadata = {
   title: 'UK Based Automotive Events Agency',
@@ -9,5 +13,12 @@ export const metadata: Metadata = {
 };
 
 export default function OurWorkAutomotivePage() {
-  return <WorkSectorPageTemplate data={WORK_SECTORS.automotive} />;
+  return (
+    <main>
+      <AutomotiveHeroSection />
+      <AutomotiveServicesSection />
+      <AutomotiveCaseStudiesSection />
+      <AutomotiveFaqSection />
+    </main>
+  );
 }

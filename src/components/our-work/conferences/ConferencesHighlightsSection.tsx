@@ -1,7 +1,45 @@
 import TwoColumnContentMedia from '@/components/blocks/TwoColumnContentMedia';
-import { WORK_SERVICES } from '@/data/work-services';
 
 /** Split highlights list and conference media section for `/our-work/conferences`. */
 export default function ConferencesHighlightsSection() {
-  return <TwoColumnContentMedia {...WORK_SERVICES.conferences.highlights} />;
+  return (
+    <TwoColumnContentMedia
+      id="block-696f960594e01"
+      contentBackgroundColor="#262154"
+      media={{
+        type: 'image',
+        src: '/wp-content/uploads/2026/01/Rectangle-18-1024x681.jpg',
+        alt: 'Renault Dealer Conference',
+        srcSet: '/wp-content/uploads/2026/01/Rectangle-18-1024x681.jpg 1024w',
+        sizes: 'auto, (min-width: 992px) 50vw, 100vw',
+      }}
+    >
+      <h3>
+        <span style={{ color: '#ffffff' }}>Service highlights</span>
+      </h3>
+      <ul>
+        <li>
+          <p>Exhibition planning, strategy and professional trade show management</p>
+        </li>
+        <li>
+          <p>Conference, summit and industry forum organisation</p>
+        </li>
+        <li>
+          <p>Exhibitor acquisition, stall booking and exhibitor management</p>
+        </li>
+        <li>
+          <p>Sponsorship development, brand partnerships and activation</p>
+        </li>
+        <li>
+          <p>Visitor promotion, audience development and digital marketing</p>
+        </li>
+        <li>
+          <p>Industry networking, B2B meetings and business matchmaking</p>
+        </li>
+        <li>
+          <p>Consumer exhibitions, fitness festivals, food festivals and dog shows</p>
+        </li>
+      </ul>
+    </TwoColumnContentMedia>
+  );
 }

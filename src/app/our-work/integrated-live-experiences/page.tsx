@@ -1,6 +1,15 @@
 import type { Metadata } from 'next';
-import WorkServicePageTemplate from '@/components/templates/WorkServicePageTemplate';
-import { WORK_SERVICES } from '@/data/work-services';
+import {
+  IntegratedLiveCapabilitiesSection,
+  IntegratedLiveCaseStudiesSection,
+  IntegratedLiveFaqSection,
+  IntegratedLiveHeroSection,
+  IntegratedLiveHighlightsSection,
+  IntegratedLiveIntroSection,
+  IntegratedLiveLogoCarouselSection,
+  IntegratedLiveRelatedProjectsSection,
+  IntegratedLiveWhyChooseSection,
+} from '@/components/our-work/integrated-live-experiences';
 
 export const metadata: Metadata = {
   title: 'Industrial Media & Publishing | Maxx Business Media ',
@@ -9,5 +18,17 @@ export const metadata: Metadata = {
 };
 
 export default function OurWorkIntegratedLiveExperiencesPage() {
-  return <WorkServicePageTemplate data={WORK_SERVICES['integrated-live-experiences']} />;
+  return (
+    <main>
+      <IntegratedLiveHeroSection />
+      <IntegratedLiveIntroSection />
+      <IntegratedLiveCapabilitiesSection />
+      <IntegratedLiveCaseStudiesSection />
+      <IntegratedLiveWhyChooseSection />
+      <IntegratedLiveHighlightsSection />
+      <IntegratedLiveFaqSection />
+      <IntegratedLiveRelatedProjectsSection />
+      <IntegratedLiveLogoCarouselSection />
+    </main>
+  );
 }

@@ -1,6 +1,10 @@
 import type { Metadata } from 'next';
-import WorkSectorPageTemplate from '@/components/templates/WorkSectorPageTemplate';
-import { WORK_SECTORS } from '@/data/work-sectors';
+import {
+  PharmaceuticalCaseStudiesSection,
+  PharmaceuticalFaqSection,
+  PharmaceuticalHeroSection,
+  PharmaceuticalServicesSection,
+} from '@/components/our-work/pharmaceutical';
 
 export const metadata: Metadata = {
   title: 'Pharma Conference Organiser',
@@ -9,5 +13,12 @@ export const metadata: Metadata = {
 };
 
 export default function OurWorkPharmaceuticalPage() {
-  return <WorkSectorPageTemplate data={WORK_SECTORS.pharmaceutical} />;
+  return (
+    <main>
+      <PharmaceuticalHeroSection />
+      <PharmaceuticalServicesSection />
+      <PharmaceuticalCaseStudiesSection />
+      <PharmaceuticalFaqSection />
+    </main>
+  );
 }

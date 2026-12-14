@@ -1,0 +1,9 @@
+export { default as EventsCapabilitiesSection } from './EventsCapabilitiesSection';
+export { default as EventsCaseStudiesSection } from './EventsCaseStudiesSection';
+export { default as EventsFaqSection } from './EventsFaqSection';
+export { default as EventsHeroSection } from './EventsHeroSection';
+export { default as EventsHighlightsSection } from './EventsHighlightsSection';
+export { default as EventsIntroSection } from './EventsIntroSection';
+export { default as EventsLogoCarouselSection } from './EventsLogoCarouselSection';
+export { default as EventsRelatedProjectsSection } from './EventsRelatedProjectsSection';
+export { default as EventsWhyChooseSection } from './EventsWhyChooseSection';

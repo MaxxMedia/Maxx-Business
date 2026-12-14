@@ -1,6 +1,15 @@
 import type { Metadata } from 'next';
-import WorkServicePageTemplate from '@/components/templates/WorkServicePageTemplate';
-import { WORK_SERVICES } from '@/data/work-services';
+import {
+  SponsorshipCapabilitiesSection,
+  SponsorshipCaseStudiesSection,
+  SponsorshipFaqSection,
+  SponsorshipHeroSection,
+  SponsorshipHighlightsSection,
+  SponsorshipIntroSection,
+  SponsorshipLogoCarouselSection,
+  SponsorshipRelatedProjectsSection,
+  SponsorshipWhyChooseSection,
+} from '@/components/our-work/sponsorship-activation';
 
 export const metadata: Metadata = {
   title: 'Event Sponsorship Activation & Brand Experiences | Maxx Business Media ',
@@ -9,5 +18,17 @@ export const metadata: Metadata = {
 };
 
 export default function OurWorkSponsorshipActivationPage() {
-  return <WorkServicePageTemplate data={WORK_SERVICES['sponsorship-activation']} />;
+  return (
+    <main>
+      <SponsorshipHeroSection />
+      <SponsorshipIntroSection />
+      <SponsorshipCapabilitiesSection />
+      <SponsorshipCaseStudiesSection />
+      <SponsorshipWhyChooseSection />
+      <SponsorshipHighlightsSection />
+      <SponsorshipFaqSection />
+      <SponsorshipRelatedProjectsSection />
+      <SponsorshipLogoCarouselSection />
+    </main>
+  );
 }

@@ -1,6 +1,15 @@
 import type { Metadata } from 'next';
-import WorkServicePageTemplate from '@/components/templates/WorkServicePageTemplate';
-import { WORK_SERVICES } from '@/data/work-services';
+import {
+  EventsCapabilitiesSection,
+  EventsCaseStudiesSection,
+  EventsFaqSection,
+  EventsHeroSection,
+  EventsHighlightsSection,
+  EventsIntroSection,
+  EventsLogoCarouselSection,
+  EventsRelatedProjectsSection,
+  EventsWhyChooseSection,
+} from '@/components/our-work/events';
 
 export const metadata: Metadata = {
   title: 'Professional Events Organisers',
@@ -9,5 +18,17 @@ export const metadata: Metadata = {
 };
 
 export default function OurWorkEventsPage() {
-  return <WorkServicePageTemplate data={WORK_SERVICES.events} />;
+  return (
+    <main>
+      <EventsHeroSection />
+      <EventsIntroSection />
+      <EventsCapabilitiesSection />
+      <EventsCaseStudiesSection />
+      <EventsWhyChooseSection />
+      <EventsHighlightsSection />
+      <EventsFaqSection />
+      <EventsRelatedProjectsSection />
+      <EventsLogoCarouselSection />
+    </main>
+  );
 }

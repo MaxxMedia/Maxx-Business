@@ -1,0 +1,9 @@
+export { default as IntegratedLiveCapabilitiesSection } from './IntegratedLiveCapabilitiesSection';
+export { default as IntegratedLiveCaseStudiesSection } from './IntegratedLiveCaseStudiesSection';
+export { default as IntegratedLiveFaqSection } from './IntegratedLiveFaqSection';
+export { default as IntegratedLiveHeroSection } from './IntegratedLiveHeroSection';
+export { default as IntegratedLiveHighlightsSection } from './IntegratedLiveHighlightsSection';
+export { default as IntegratedLiveIntroSection } from './IntegratedLiveIntroSection';
+export { default as IntegratedLiveLogoCarouselSection } from './IntegratedLiveLogoCarouselSection';
+export { default as IntegratedLiveRelatedProjectsSection } from './IntegratedLiveRelatedProjectsSection';
+export { default as IntegratedLiveWhyChooseSection } from './IntegratedLiveWhyChooseSection';

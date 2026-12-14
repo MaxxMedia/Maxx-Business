@@ -1,0 +1,9 @@
+export { default as SponsorshipCapabilitiesSection } from './SponsorshipCapabilitiesSection';
+export { default as SponsorshipCaseStudiesSection } from './SponsorshipCaseStudiesSection';
+export { default as SponsorshipFaqSection } from './SponsorshipFaqSection';
+export { default as SponsorshipHeroSection } from './SponsorshipHeroSection';
+export { default as SponsorshipHighlightsSection } from './SponsorshipHighlightsSection';
+export { default as SponsorshipIntroSection } from './SponsorshipIntroSection';
+export { default as SponsorshipLogoCarouselSection } from './SponsorshipLogoCarouselSection';
+export { default as SponsorshipRelatedProjectsSection } from './SponsorshipRelatedProjectsSection';
+export { default as SponsorshipWhyChooseSection } from './SponsorshipWhyChooseSection';

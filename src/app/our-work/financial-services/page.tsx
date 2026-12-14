@@ -1,6 +1,10 @@
 import type { Metadata } from 'next';
-import WorkSectorPageTemplate from '@/components/templates/WorkSectorPageTemplate';
-import { WORK_SECTORS } from '@/data/work-sectors';
+import {
+  FinancialServicesCaseStudiesSection,
+  FinancialServicesFaqSection,
+  FinancialServicesHeroSection,
+  FinancialServicesOverviewSection,
+} from '@/components/our-work/financial-services';
 
 export const metadata: Metadata = {
   title: 'Financial Services Event Management',
@@ -9,5 +13,12 @@ export const metadata: Metadata = {
 };
 
 export default function OurWorkFinancialServicesPage() {
-  return <WorkSectorPageTemplate data={WORK_SECTORS['financial-services']} />;
+  return (
+    <main>
+      <FinancialServicesHeroSection />
+      <FinancialServicesOverviewSection />
+      <FinancialServicesCaseStudiesSection />
+      <FinancialServicesFaqSection />
+    </main>
+  );
 }

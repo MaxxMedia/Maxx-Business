@@ -1,6 +1,11 @@
 import type { Metadata } from 'next';
-import WorkSectorPageTemplate from '@/components/templates/WorkSectorPageTemplate';
-import { WORK_SECTORS } from '@/data/work-sectors';
+import {
+  DefenceCaseStudiesSection,
+  DefenceFaqSection,
+  DefenceGallerySection,
+  DefenceHeroSection,
+  DefenceServicesSection,
+} from '@/components/our-work/defence-and-aerospace';
 
 export const metadata: Metadata = {
   title: 'UK Based Aerospace & Defence Events Agency - Maxx Business Media ',
@@ -9,5 +14,13 @@ export const metadata: Metadata = {
 };
 
 export default function OurWorkDefenceAndAerospacePage() {
-  return <WorkSectorPageTemplate data={WORK_SECTORS['defence-and-aerospace']} />;
+  return (
+    <main>
+      <DefenceHeroSection />
+      <DefenceServicesSection />
+      <DefenceCaseStudiesSection />
+      <DefenceGallerySection />
+      <DefenceFaqSection />
+    </main>
+  );
 }

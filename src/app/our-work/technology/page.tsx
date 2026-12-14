@@ -1,6 +1,10 @@
 import type { Metadata } from 'next';
-import WorkSectorPageTemplate from '@/components/templates/WorkSectorPageTemplate';
-import { WORK_SECTORS } from '@/data/work-sectors';
+import {
+  TechnologyCaseStudiesSection,
+  TechnologyFaqSection,
+  TechnologyHeroSection,
+  TechnologyServicesSection,
+} from '@/components/our-work/technology';
 
 export const metadata: Metadata = {
   title: 'Tech Event Agency',
@@ -9,5 +13,12 @@ export const metadata: Metadata = {
 };
 
 export default function OurWorkTechnologyPage() {
-  return <WorkSectorPageTemplate data={WORK_SECTORS.technology} />;
+  return (
+    <main>
+      <TechnologyHeroSection />
+      <TechnologyServicesSection />
+      <TechnologyCaseStudiesSection />
+      <TechnologyFaqSection />
+    </main>
+  );
 }
