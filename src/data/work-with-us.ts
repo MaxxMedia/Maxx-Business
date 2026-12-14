@@ -6,11 +6,11 @@ export const WORK_WITH_US_HERO: HeroBannerProps = {
   id: 'block-6980d106d2c83',
   aspectRatioClass: 'xl:aspect-[200/49] 2xl:aspect-[40/9]',
   image: {
-    src: '/wp-content/uploads/2026/03/Maxx Business Media -team.jpg',
+    src: '/wp-content/uploads/2026/03/Rapiergroup-team.jpg',
     alt: 'Maxx Business Media  team members',
     width: '2048',
     height: '745',
-    srcSet: '/wp-content/uploads/2026/03/Maxx Business Media -team.jpg 2048w',
+    srcSet: '/wp-content/uploads/2026/03/Rapiergroup-team.jpg 2048w',
     sizes: '100vw',
   },
   overlayOpacity: 0.5,
@@ -89,7 +89,7 @@ export const WORK_WITH_US_TALENT_SECTIONS: CompanyHistoryCard[] = [
 export const WORK_WITH_US_TEAM_CARDS: WorkHereCardItem[] = [
   {
     slideDirection: 'left',
-    photoSrc: '/wp-content/uploads/2026/03/Kerry-Maxx Business Media .jpg',
+    photoSrc: '/wp-content/uploads/2026/03/Kerry-Rapiergroup.jpg',
     photoAlt: 'Kerry Oldern Mentern',
     quote: [
       {
@@ -104,7 +104,7 @@ export const WORK_WITH_US_TEAM_CARDS: WorkHereCardItem[] = [
   },
   {
     slideDirection: 'left',
-    photoSrc: '/wp-content/uploads/2026/02/Phil_Armstrong-Maxx Business Media .jpg',
+    photoSrc: '/wp-content/uploads/2026/02/Phil_Armstrong-Rapiergroup.jpg',
     photoAlt: 'Phil Armstrong',
     quote: [
       {
@@ -134,7 +134,7 @@ export const WORK_WITH_US_TEAM_CARDS: WorkHereCardItem[] = [
   },
   {
     slideDirection: 'right',
-    photoSrc: '/wp-content/uploads/2026/03/Rajvi-Maxx Business Media .jpg',
+    photoSrc: '/wp-content/uploads/2026/03/Rajvi-Rapiergroup.jpg',
     photoAlt: 'Rajvi from Maxx Business Media ',
     quote: [
       {

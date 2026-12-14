@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import { useEffect, useRef } from 'react';
 import type { LogoSlide } from '@/lib/block-types';
 
@@ -70,11 +71,11 @@ export default function LogoCarouselBlock({
                 key={idx}
                 className="swiper-slide !flex !h-auto items-center justify-center opacity-70 transition-all duration-300 hover:opacity-100"
               >
-                <img
+                <Image
                   src={logo.src}
                   alt={logo.alt}
-                  loading="lazy"
-                  decoding="async"
+                  width={150}
+                  height={50}
                   className="h-auto max-h-[50px] w-auto max-w-[150px] object-contain"
                 />
               </div>

@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import { useState } from 'react';
 
 export interface ImageGalleryItem {
@@ -66,14 +67,12 @@ export default function ImageGalleryBlock({
                 } before:pointer-events-none before:absolute before:inset-0 before:z-[1] before:transition-colors before:duration-500`}
               >
                 <div className="relative h-full w-full overflow-hidden rounded-lg">
-                  <img
+                  <Image
                     src={item.src}
                     alt={item.alt}
-                    width={item.width}
-                    height={item.height}
-                    loading="lazy"
-                    decoding="async"
-                    className="block h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                    fill
+                    sizes="(max-width: 767px) 100vw, 60vw"
+                    className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
                   />
                   {item.caption && (
                     <div

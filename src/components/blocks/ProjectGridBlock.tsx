@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import Link from 'next/link';
 import { useState } from 'react';
 import type { ProjectCardItem } from '@/lib/block-types';
@@ -84,12 +85,12 @@ export default function ProjectGridBlock({
               >
                 <div className="flex h-full flex-col overflow-hidden rounded-[20px] border-[3px] border-rapier-tertiary bg-rapier-tertiary">
                   <div className="relative bg-[#111] after:block after:pb-[66%]">
-                    <img
+                    <Image
                       src={card.image}
                       alt={card.alt}
-                      loading="lazy"
-                      decoding="async"
-                      className="absolute left-0 top-0 h-full w-full object-cover"
+                      fill
+                      sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
+                      className="object-cover"
                     />
                   </div>
                   <div className="flex-1 px-8 pb-8 pt-6">
@@ -111,12 +112,12 @@ export default function ProjectGridBlock({
               >
                 <div className="flex h-full flex-col overflow-hidden rounded-[20px] border-[3px] border-rapier-tertiary bg-rapier-tertiary">
                   <div className="relative bg-[#111] after:block after:pb-[66%]">
-                    <img
+                    <Image
                       src={item.cardImage}
                       alt={item.cardAlt}
-                      loading="lazy"
-                      decoding="async"
-                      className="absolute left-0 top-0 h-full w-full object-cover"
+                      fill
+                      sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
+                      className="object-cover"
                     />
                   </div>
                   <div className="flex-1 px-8 pb-8 pt-6">

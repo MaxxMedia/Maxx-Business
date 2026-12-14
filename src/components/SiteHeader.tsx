@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
@@ -90,13 +91,13 @@ export default function SiteHeader() {
                 className="my-0 mr-4 inline-block whitespace-nowrap pl-2 xl:my-[1.313rem] xl:py-0 xl:pl-0"
                 href="/"
               >
-                <img
+                <Image
                   src="/images/maxx-logo.png"
                   alt="MAXX"
                   width={2106}
                   height={747}
+                  priority
                   className="h-10 w-auto max-w-full object-contain"
-                  decoding="async"
                 />
               </Link>
 

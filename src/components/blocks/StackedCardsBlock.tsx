@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import RichText from '@/components/RichText';
 import type { RichSlot } from '@/lib/block-types';
@@ -147,15 +148,12 @@ export default function StackedCardsBlock({
                             isActive ? 'border-rapier-warm-yellow' : 'border-transparent'
                           }`}
                         >
-                          <img
+                          <Image
                             src={panel.imageSrc}
                             alt={panel.imageAlt ?? ''}
-                            width={panel.imageWidth}
-                            height={panel.imageHeight}
-                            srcSet={panel.imageSrcSet}
-                            sizes={panel.imageSizes}
-                            loading="lazy"
-                            decoding="async"
+                            width={Number(panel.imageWidth) || 2072}
+                            height={Number(panel.imageHeight) || 1596}
+                            sizes={panel.imageSizes || '(max-width: 991px) 100vw, 66vw'}
                             className="block h-auto max-h-[450px] w-full rounded-md object-cover"
                           />
                         </div>

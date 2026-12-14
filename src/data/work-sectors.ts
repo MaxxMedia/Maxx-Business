@@ -507,7 +507,7 @@ export const WORK_SECTORS: Record<WorkSectorSlug, WorkSectorPageData> = {
         {
           slug: 'denza-flash-charging-showcase',
           title: 'DENZA Flash Charging Showcase',
-          cardImage: '/wp-content/uploads/2026/07/DENZA-Maxx Business Media -Flash-Charging-4-1024x676.jpg',
+          cardImage: '/wp-content/uploads/2026/07/DENZA-Rapiergroup-Flash-Charging-4-1024x676.jpg',
           cardAlt: 'DENZA cars and a FLASH charger outside',
         },
         {
@@ -669,7 +669,7 @@ export const WORK_SECTORS: Record<WorkSectorSlug, WorkSectorPageData> = {
         {
           slug: 'alk-at-eaaci-2026',
           title: 'ALK at EAACI',
-          cardImage: '/wp-content/uploads/2026/06/ALK-EAACI-Maxx Business Media -6-1024x676.jpg',
+          cardImage: '/wp-content/uploads/2026/06/ALK-EAACI-Rapiergroup-6-1024x676.jpg',
           cardAlt: 'ALK Eaaci Rapier Group',
         },
         {

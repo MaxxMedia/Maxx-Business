@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import Link from 'next/link';
 import { useState } from 'react';
 import RichText from '@/components/RichText';
@@ -126,12 +127,12 @@ export default function WorkGridBlock({
                 <div className="relative aspect-[4/3] overflow-hidden rounded-lg md:aspect-square">
                   <div className="relative h-full w-full overflow-hidden bg-rapier-primary">
                     {item.cardImage ? (
-                      <img
+                      <Image
                         src={item.cardImage}
                         alt={item.cardAlt}
-                        loading="lazy"
-                        decoding="async"
-                        className="ajax-parallax absolute left-0 -top-6 h-[calc(100%+3rem)] w-full rounded-lg object-cover transition-transform duration-500 group-hover:scale-105 md:top-0 md:h-full md:rounded-none"
+                        fill
+                        sizes="(max-width: 767px) 100vw, 50vw"
+                        className="ajax-parallax object-cover transition-transform duration-500 group-hover:scale-105"
                       />
                     ) : (
                       <div className="h-full w-full bg-[linear-gradient(135deg,#05010f,#262154)]" />

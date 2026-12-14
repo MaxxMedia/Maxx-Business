@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import { useState } from 'react';
 import RichText from '@/components/RichText';
 import type { TwoColumnContentMediaProps } from '@/lib/block-types';
@@ -42,12 +43,12 @@ export default function TwoColumnContentMedia({
           ) : (
             <>
               {media.src && (
-                <img
+                <Image
                   src={media.src}
                   alt={media.alt ?? ''}
-                  loading="lazy"
-                  decoding="async"
-                  className="block h-full w-full object-cover"
+                  fill
+                  sizes={media.sizes || '(max-width: 991px) 100vw, 50vw'}
+                  className="object-cover"
                 />
               )}
               <button
@@ -64,14 +65,12 @@ export default function TwoColumnContentMedia({
           )}
         </div>
       ) : (
-        <img
+        <Image
           src={media.src}
           alt={media.alt ?? ''}
-          srcSet={media.srcSet}
-          sizes={media.sizes}
-          loading="lazy"
-          decoding="async"
-          className={`block h-full w-full object-cover ${
+          fill
+          sizes={media.sizes || '(max-width: 991px) 100vw, 50vw'}
+          className={`object-cover ${
             media.parallaxSpeed ? 'parallax-img' : ''
           }`}
           data-speed={media.parallaxSpeed}

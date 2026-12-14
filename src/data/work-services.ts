@@ -198,7 +198,7 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         width: '2072',
         height: '1596',
         srcSet:
-          '/wp-content/uploads/2020/03/Audi-Pro-Track-and-Graduation-5.jpg 2072w, /wp-content/uploads/2026/Events/Corporate Events.jpg 1024w',
+          '/wp-content/uploads/2020/03/Audi-Pro-Track-and-Graduation-5.jpg 2072w, /wp-content/uploads/2026/Events/Corporate Events.webp 1024w',
         sizes: '100vw',
       },
       overlayOpacity: 0.7,
@@ -239,12 +239,12 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'End-to-end event planning and management',
           {
-            src: '/wp-content/uploads/2026/Events/manage.jpg',
+            src: '/wp-content/uploads/2026/Events/manage.webp',
             alt: 'Corporate event and hospitality management',
             width: '1024',
             height: '676',
             srcSet:
-              '/wp-content/uploads/2026/Events/manage.jpg 1024w, /wp-content/uploads/2026/Events/manage.jpg 2048w',
+              '/wp-content/uploads/2026/Events/manage.webp 1024w, /wp-content/uploads/2026/Events/manage.webp 2048w',
           },
           [
             'We manage every stage of an event, from concept development and planning to venue coordination, programme management, production and on-site execution. Whether it is a corporate gathering, industry conference, business summit, award ceremony or product launch, we focus on delivering professionally organised events that achieve their objectives.',
@@ -254,11 +254,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Corporate events and business conferences',
           {
-            src: '/wp-content/uploads/2026/Events/Corporate Events.jpg',
+            src: '/wp-content/uploads/2026/Events/Corporate Events.webp',
             alt: 'Corporate event and professional gathering',
             width: '1024',
             height: '789',
-            srcSet: '/wp-content/uploads/2026/Events/Corporate Events.jpg 1024w',
+            srcSet: '/wp-content/uploads/2026/Events/Corporate Events.webp 1024w',
           },
           [
             { type: 'strong', children: ['Corporate Events:'] },
@@ -277,12 +277,12 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Awards, recognition and industry networking',
           {
-            src: '/wp-content/uploads/2026/Events/develop sponsorship.jpg',
+            src: '/wp-content/uploads/2026/Events/develop sponsorship.webp',
             alt: 'Business event and industry networking',
             width: '1024',
             height: '789',
             srcSet:
-              '/wp-content/uploads/2026/Events/develop sponsorship.jpg 1024w',
+              '/wp-content/uploads/2026/Events/develop sponsorship.webp 1024w',
           },
           [
             { type: 'strong', children: ['Awards & Recognition:'] },
@@ -301,11 +301,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Event production and operational management',
           {
-            src: '/wp-content/uploads/2026/Events/Venue & Logistics.jpg',
+            src: '/wp-content/uploads/2026/Events/Venue and Logistics.webp',
             alt: 'Professional event production and management',
             width: '1024',
             height: '789',
-            srcSet: '/wp-content/uploads/2026/Events/Venue & Logistics.jpg 1024w',
+            srcSet: '/wp-content/uploads/2026/Events/Venue and Logistics.webp 1024w',
           },
           [
             { type: 'strong', children: ['Venue & Logistics:'] },
@@ -324,11 +324,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Marketing, promotion and audience engagement',
           {
-            src: '/wp-content/uploads/2026/Events/support events.jpg',
+            src: '/wp-content/uploads/2026/Events/support events.webp',
             alt: 'Corporate event audience engagement',
             width: '1024',
             height: '789',
-            srcSet: '/wp-content/uploads/2026/Events/support events.jpg 1024w',
+            srcSet: '/wp-content/uploads/2026/Events/support events.webp 1024w',
           },
           [
             'We support events with integrated promotional strategies through digital marketing, email campaigns, social media, industry publications and media partnerships. Our focus is on reaching the right audience, encouraging participation and maximising event visibility and engagement.',
@@ -338,12 +338,12 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Sponsorship and strategic partnerships',
           {
-            src: '/wp-content/uploads/2026/Events/develop sponsorship.jpg',
+            src: '/wp-content/uploads/2026/Events/develop sponsorship.webp',
             alt: 'Corporate sponsorship and business partnerships',
             width: '1024',
             height: '789',
             srcSet:
-              '/wp-content/uploads/2026/Events/develop sponsorship.jpg 1024w',
+              '/wp-content/uploads/2026/Events/develop sponsorship.webp 1024w',
           },
           [
             'We develop sponsorship opportunities and strategic partnerships that connect brands with relevant business audiences. From sponsorship planning and partner coordination to brand visibility and promotional integration, we help organisations maximise their participation and engagement.',
@@ -368,7 +368,7 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
           slug: 'denza-flash-charging-showcase',
           title: 'DENZA Flash Charging Showcase',
           cardImage:
-            '/wp-content/uploads/2026/07/DENZA-Maxx Business Media -Flash-Charging-4-1024x676.jpg',
+            '/wp-content/uploads/2026/07/DENZA-Rapiergroup-Flash-Charging-4-1024x676.jpg',
           cardAlt: 'DENZA cars and a FLASH charger outside',
         },
         {
@@ -526,7 +526,7 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
       {
         slug: '',
         title: 'DENZA Flash Charging Showcase',
-        image: '/wp-content/uploads/2026/07/DENZA-Maxx Business Media -Flash-Charging-4.jpg',
+        image: '/wp-content/uploads/2026/07/DENZA-Rapiergroup-Flash-Charging-4.jpg',
         alt: 'DENZA cars and a FLASH charger outside',
       },
       {
@@ -589,12 +589,12 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'End-to-end conference management',
           {
-            src: '/wp-content/uploads/2026/conference/concept development.jpg',
+            src: '/wp-content/uploads/2026/conference/concept development.webp',
             alt: 'PRI-in-Person Conference',
             width: '1024',
             height: '789',
             srcSet:
-              '/wp-content/uploads/2026/conference/concept development.jpg 1024w',
+              '/wp-content/uploads/2026/conference/concept development.webp 1024w',
           },
           [
             'From concept development and programme planning to speaker coordination, delegate management, sponsorship and on-site execution, we manage every aspect of conference organisation. Whether it is an industry summit, technical conference or business forum, we ensure a seamless experience that encourages knowledge sharing, networking and meaningful engagement.',
@@ -603,11 +603,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Strategic Planning, Content & Event Execution',
           {
-            src: '/wp-content/uploads/2026/conference/Strategic Planning.jpg',
+            src: '/wp-content/uploads/2026/conference/Strategic Planning.webp',
             alt: 'PRI in Person',
             width: '1024',
             height: '789',
-            srcSet: '/wp-content/uploads/2026/conference/Strategic Planning.jpg 1024w',
+            srcSet: '/wp-content/uploads/2026/conference/Strategic Planning.webp 1024w',
           },
           [
             { type: 'strong', children: ['Strategic Planning:'] },
@@ -625,11 +625,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Seamless logistics and delegate experience',
           {
-            src: '/wp-content/uploads/2026/conference/Event Logistics.jpg',
+            src: '/wp-content/uploads/2026/conference/Event Logistics.webp',
             alt: 'Cisco Event Theatres',
             width: '1024',
             height: '789',
-            srcSet: '/wp-content/uploads/2026/conference/Event Logistics.jpg 1024w',
+            srcSet: '/wp-content/uploads/2026/conference/Event Logistics.webp 1024w',
           },
           [
             { type: 'strong', children: ['Event Logistics:'] },
@@ -643,11 +643,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Post-Event Evaluation & Reporting',
           {
-            src: '/wp-content/uploads/2026/conference/Event Performance.jpg',
+            src: '/wp-content/uploads/2026/conference/Event Performance.webp',
             alt: 'PRI in Person',
             width: '1024',
             height: '789',
-            srcSet: '/wp-content/uploads/2026/conference/Event Performance.jpg 1024w',
+            srcSet: '/wp-content/uploads/2026/conference/Event Performance.webp 1024w',
           },
           [
             { type: 'strong', children: ['Event Performance:'] },
@@ -661,11 +661,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Sustainable Event Practices',
           {
-            src: '/wp-content/uploads/2026/conference/promote.jpg',
+            src: '/wp-content/uploads/2026/conference/promote.webp',
             alt: 'Cisco Event Theatres',
             width: '1024',
             height: '789',
-            srcSet: '/wp-content/uploads/2026/conference/promote.jpg 1024w',
+            srcSet: '/wp-content/uploads/2026/conference/promote.webp 1024w',
           },
           [
             'We promote responsible resource utilisation, waste reduction and the use of reusable materials across our exhibitions and conferences. By adopting practical, environmentally conscious measures in event planning, production and execution, we strive to minimise environmental impact and encourage sustainable industry practices.',
@@ -702,7 +702,7 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         {
           slug: 'pri-in-person-conference',
           title: 'PRI in Person – Conference',
-          cardImage: '/wp-content/uploads/2026/conference/concept development.jpg',
+          cardImage: '/wp-content/uploads/2026/conference/concept development.webp',
           cardAlt: 'PRI-in-Person Conference',
         },
         {
@@ -882,11 +882,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Specialised industrial media platforms',
           {
-            src: '/wp-content/uploads/2026/Exhibitions/develop focused.jpg',
+            src: '/wp-content/uploads/2026/Exhibitions/develop focused.webp',
             alt: 'Industrial media and publishing',
             width: '1024',
             height: '789',
-            srcSet: '/wp-content/uploads/2026/Exhibitions/develop focused.jpg 1024w',
+            srcSet: '/wp-content/uploads/2026/Exhibitions/develop focused.webp 1024w',
           },
           [
             'We develop focused media platforms that serve specific industrial sectors and professional communities. Our platforms deliver relevant industry news, technology developments, company updates, product information and business insights, helping manufacturers and technology providers connect with their target markets.',
@@ -896,11 +896,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'ToolingTrends.com – The tooling industry platform',
           {
-            src: '/wp-content/uploads/2026/Exhibitions/industry Coverage.jpg',
+            src: '/wp-content/uploads/2026/Exhibitions/industry Coverage.webp',
             alt: 'Tooling, die and mould manufacturing technology',
             width: '1024',
             height: '789',
-            srcSet: '/wp-content/uploads/2026/Exhibitions/industry Coverage.jpg 1024w',
+            srcSet: '/wp-content/uploads/2026/Exhibitions/industry Coverage.webp 1024w',
           },
           [
             { type: 'strong', children: ['Industry Coverage:'] },
@@ -919,12 +919,12 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'MetrologyUpdate.com – Precision measurement and quality',
           {
-            src: '/wp-content/uploads/2026/Exhibitions/Metrology & Measurement.jpg',
+            src: '/wp-content/uploads/2026/Exhibitions/Metrology and Measurement.webp',
             alt: 'Precision metrology and industrial measurement',
             width: '1024',
             height: '789',
             srcSet:
-              '/wp-content/uploads/2026/Exhibitions/Metrology & Measurement.jpg 1024w, /wp-content/uploads/2026/Exhibitions/Metrology & Measurement.jpg 2048w',
+              '/wp-content/uploads/2026/Exhibitions/Metrology and Measurement.webp 1024w, /wp-content/uploads/2026/Exhibitions/Metrology and Measurement.webp 2048w',
           },
           [
             { type: 'strong', children: ['Metrology & Measurement:'] },
@@ -943,11 +943,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Industrial magazines – Print and digital publishing',
           {
-            src: '/wp-content/uploads/2026/Exhibitions/Industry Publications.jpg',
+            src: '/wp-content/uploads/2026/Exhibitions/Industry Publications.webp',
             alt: 'Industrial magazine and publishing',
             width: '1024',
             height: '789',
-            srcSet: '/wp-content/uploads/2026/Exhibitions/Industry Publications.jpg 1024w',
+            srcSet: '/wp-content/uploads/2026/Exhibitions/Industry Publications.webp 1024w',
           },
           [
             { type: 'strong', children: ['Industry Publications:'] },
@@ -966,11 +966,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Advertising, branding and business promotion',
           {
-            src: '/wp-content/uploads/2026/Exhibitions/Digital Advertising.jpg',
+            src: '/wp-content/uploads/2026/Exhibitions/Digital Advertising.webp',
             alt: 'Industrial business promotion and marketing',
             width: '1024',
             height: '789',
-            srcSet: '/wp-content/uploads/2026/Exhibitions/Digital Advertising.jpg 1024w',
+            srcSet: '/wp-content/uploads/2026/Exhibitions/Digital Advertising.webp 1024w',
           },
           [
             { type: 'strong', children: ['Digital Advertising:'] },
@@ -989,11 +989,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Industry knowledge, networking and market connections',
           {
-            src: '/wp-content/uploads/2026/Exhibitions/Industry Engagement.jpg',
+            src: '/wp-content/uploads/2026/Exhibitions/Industry Engagement.webp',
             alt: 'Industrial business networking and industry connections',
             width: '1024',
             height: '576',
-            srcSet: '/wp-content/uploads/2026/Exhibitions/Industry Engagement.jpg 1024w',
+            srcSet: '/wp-content/uploads/2026/Exhibitions/Industry Engagement.webp 1024w',
           },
           [
             { type: 'strong', children: ['Industry Engagement:'] },
@@ -1172,7 +1172,7 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         width: '2072',
         height: '1596',
         srcSet:
-          '/wp-content/uploads/2025/10/Banco-KEVE-and-BCI-4.jpg 2072w, /wp-content/uploads/2026/Networking/Sponsorship Development.jpg 1024w',
+          '/wp-content/uploads/2025/10/Banco-KEVE-and-BCI-4.jpg 2072w, /wp-content/uploads/2026/Networking/Sponsorship Development.webp 1024w',
         sizes: '100vw',
       },
       overlayOpacity: 0.7,
@@ -1214,11 +1214,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'End-to-end exhibition planning and organisation',
           {
-            src: '/wp-content/uploads/2026/Networking/Conference Development.jpg',
+            src: '/wp-content/uploads/2026/Networking/Conference Development.webp',
             alt: 'Professional exhibition organisation',
             width: '1024',
             height: '789',
-            srcSet: '/wp-content/uploads/2026/Networking/Conference Development.jpg 1024w',
+            srcSet: '/wp-content/uploads/2026/Networking/Conference Development.webp 1024w',
           },
           [
             'From concept development and strategic planning to venue selection, floor plan management, exhibitor coordination and on-site execution, we manage every stage of the exhibition lifecycle. Our objective is to create professionally organised trade shows that deliver measurable business opportunities.',
@@ -1228,11 +1228,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Exhibitor acquisition and strategic marketing',
           {
-            src: '/wp-content/uploads/2026/Networking/Exhibitor Acquisition.jpg',
+            src: '/wp-content/uploads/2026/Networking/Exhibitor Acquisition.webp',
             alt: 'Exhibitors showcasing products and technologies',
             width: '1024',
             height: '789',
-            srcSet: '/wp-content/uploads/2026/Networking/Exhibitor Acquisition.jpg 1024w',
+            srcSet: '/wp-content/uploads/2026/Networking/Exhibitor Acquisition.webp 1024w',
           },
           [
             { type: 'strong', children: ['Exhibitor Acquisition:'] },
@@ -1251,11 +1251,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Industry conferences and knowledge platforms',
           {
-            src: '/wp-content/uploads/2026/Networking/concept development.jpg',
+            src: '/wp-content/uploads/2026/Networking/concept development.webp',
             alt: 'Industry conference and business networking',
             width: '1024',
             height: '789',
-            srcSet: '/wp-content/uploads/2026/Networking/concept development.jpg 1024w',
+            srcSet: '/wp-content/uploads/2026/Networking/concept development.webp 1024w',
           },
           [
             { type: 'strong', children: ['Conference Development:'] },
@@ -1274,11 +1274,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Sponsorship, partnerships and business development',
           {
-            src: '/wp-content/uploads/2026/Networking/Sponsorship Development.jpg',
+            src: '/wp-content/uploads/2026/Networking/Sponsorship Development.webp',
             alt: 'Exhibition sponsorship and brand engagement',
             width: '1024',
             height: '789',
-            srcSet: '/wp-content/uploads/2026/Networking/Sponsorship Development.jpg 1024w',
+            srcSet: '/wp-content/uploads/2026/Networking/Sponsorship Development.webp 1024w',
           },
           [
             { type: 'strong', children: ['Sponsorship Development:'] },
@@ -1297,11 +1297,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Exhibition operations and event management',
           {
-            src: '/wp-content/uploads/2026/Networking/team-coordinates.jpg',
+            src: '/wp-content/uploads/2026/Networking/team-coordinates.webp',
             alt: 'Exhibition operations and event management',
             width: '1024',
             height: '789',
-            srcSet: '/wp-content/uploads/2026/Networking/team-coordinates.jpg 1024w',
+            srcSet: '/wp-content/uploads/2026/Networking/team-coordinates.webp 1024w',
           },
           [
             'Our team coordinates venue operations, exhibition infrastructure, exhibitor services, registrations, visitor management, technical requirements and on-site execution. We focus on delivering seamless event experiences for exhibitors, sponsors, speakers and visitors.',
@@ -1311,11 +1311,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Industry media and year-round engagement',
           {
-            src: '/wp-content/uploads/2026/Networking/industry-focused.jpg',
+            src: '/wp-content/uploads/2026/Networking/industry-focused.webp',
             alt: 'Industry media and business communication',
             width: '1024',
             height: '789',
-            srcSet: '/wp-content/uploads/2026/Networking/industry-focused.jpg 1024w',
+            srcSet: '/wp-content/uploads/2026/Networking/industry-focused.webp 1024w',
           },
           [
             'Through our industry-focused media platforms and publications, we extend engagement beyond the exhibition floor. We connect businesses with relevant industry information, market developments, technology updates and promotional opportunities throughout the year.',
@@ -1346,7 +1346,7 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         {
           slug: 'alk-at-eaaci-2026',
           title: 'ALK at EAACI',
-          cardImage: '/wp-content/uploads/2026/06/ALK-EAACI-Maxx Business Media -6-1024x676.jpg',
+          cardImage: '/wp-content/uploads/2026/06/ALK-EAACI-Rapiergroup-6-1024x676.jpg',
           cardAlt: 'ALK Eaaci Rapier Group',
         },
         {
@@ -1382,13 +1382,13 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         {
           slug: 'banco-keve-bci',
           title: 'Banco KEVE & BCI',
-          cardImage: '/wp-content/uploads/2026/Networking/Sponsorship Development.jpg',
+          cardImage: '/wp-content/uploads/2026/Networking/Sponsorship Development.webp',
           cardAlt: 'BCI exhibition stand',
         },
         {
           slug: 'alk-at-eaaci-2025',
           title: 'ALK at EAACI',
-          cardImage: '/wp-content/uploads/2026/Networking/concept development.jpg',
+          cardImage: '/wp-content/uploads/2026/Networking/concept development.webp',
           cardAlt: 'ALK exhibition stand',
         },
       ],
@@ -1506,7 +1506,7 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
       {
         slug: '',
         title: 'ALK at EAACI',
-        image: '/wp-content/uploads/2026/06/ALK-EAACI-Maxx Business Media -6.jpg',
+        image: '/wp-content/uploads/2026/06/ALK-EAACI-Rapiergroup-6.jpg',
         alt: 'ALK Eaaci Rapier Group',
       },
     ]),
@@ -1566,11 +1566,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Sponsorship strategy and customised packages',
           {
-            src: '/wp-content/uploads/2026/11/PWC-Sponsorship.jpg',
-            alt: '',
-            width: '1024',
-            height: '681',
-            srcSet: '/wp-content/uploads/2026/11/PWC-Sponsorship.jpg 1024w',
+            src: '/wp-content/uploads/2026/sponsorship/sponsorship activation 1.webp',
+            alt: 'Sponsorship strategy and customised packages',
+            width: '2072',
+            height: '1596',
+            srcSet: '/wp-content/uploads/2026/sponsorship/sponsorship activation 1.webp 2072w',
           },
           [
             'We develop sponsorship opportunities based on each event’s theme, audience profile and commercial objectives. From presenting and title sponsorships to platinum, gold, silver and supporting partner packages, we offer options suited to different marketing goals and investment levels.',
@@ -1579,12 +1579,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Exhibition and event brand visibility',
           {
-            src: '/wp-content/uploads/2026/03/Sponsorship3-1024x681.jpg',
+            src: '/wp-content/uploads/2026/sponsorship/sponsorship activation 2.webp',
             alt: 'Event sponsorship branding',
-            width: '1024',
-            height: '681',
-            srcSet:
-              '/wp-content/uploads/2026/03/Sponsorship3-1024x681.jpg 1024w, /wp-content/uploads/2026/03/Sponsorship3.jpg 1063w',
+            width: '2072',
+            height: '1596',
+            srcSet: '/wp-content/uploads/2026/sponsorship/sponsorship activation 2.webp 2072w',
           },
           [
             'We provide sponsors with opportunities to showcase their brands through event signage, entrance branding, stage backdrops, exhibition areas, registration zones, delegate materials, digital platforms and other promotional touchpoints.',
@@ -1593,11 +1592,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Conference and summit sponsorships',
           {
-            src: '/wp-content/uploads/2026/03/Sponsorship1-1024x681.jpg',
+            src: '/wp-content/uploads/2026/sponsorship/sponsorship activation 3.webp',
             alt: 'Conference sponsorship',
-            width: '1024',
-            height: '681',
-            srcSet: '/wp-content/uploads/2026/03/Sponsorship1-1024x681.jpg 1024w',
+            width: '2072',
+            height: '1596',
+            srcSet: '/wp-content/uploads/2026/sponsorship/sponsorship activation 3.webp 2072w',
           },
           [
             'Our conference and summit sponsorship opportunities help brands engage directly with industry professionals and decision-makers. Options may include keynote and session sponsorships, speaker opportunities, panel participation, technical presentations, knowledge partnerships and delegate engagement.',
@@ -1606,11 +1605,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Marketing, media and promotional partnerships',
           {
-            src: '/wp-content/uploads/2026/11/TheClearing-House.jpg',
-            alt: '',
-            width: '1024',
-            height: '681',
-            srcSet: '/wp-content/uploads/2026/11/TheClearing-House.jpg 1024w',
+            src: '/wp-content/uploads/2026/sponsorship/sponsorship activation 4.webp',
+            alt: 'Marketing, media and promotional partnerships',
+            width: '2072',
+            height: '1596',
+            srcSet: '/wp-content/uploads/2026/sponsorship/sponsorship activation 4.webp 2072w',
           },
           [
             'We extend sponsor visibility through event websites, email campaigns, social media promotions, digital advertisements, industry magazines and specialised platforms such as ToolingTrends.com and MetrologyUpdate.com. These channels help sponsors maintain visibility before, during and after an event.',
@@ -1619,11 +1618,11 @@ export const WORK_SERVICES: Record<WorkServiceSlug, WorkServicePageData> = {
         panel(
           'Industry partnerships and audience engagement',
           {
-            src: '/wp-content/uploads/2026/03/Sponsorship-4-1024x681.jpg',
+            src: '/wp-content/uploads/2026/sponsorship/sponsorship activation 5.webp',
             alt: 'Industry brand partnership',
-            width: '1024',
-            height: '681',
-            srcSet: '/wp-content/uploads/2026/03/Sponsorship-4-1024x681.jpg 1024w',
+            width: '2072',
+            height: '1596',
+            srcSet: '/wp-content/uploads/2026/sponsorship/sponsorship activation 5.webp 2072w',
           },
           [
             'We collaborate with industry associations, technical institutions, media organisations and corporate partners to create relevant sponsorship opportunities. Our focus is on connecting sponsors with targeted business audiences, facilitating industry engagement and building lasting professional relationships.',

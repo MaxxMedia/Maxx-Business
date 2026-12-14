@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
@@ -94,14 +95,12 @@ export default function SiteFooter() {
               <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
                 <div className="mb-8 md:mb-0">
                   <Link href="/" className="mb-4 inline-block" aria-label="MAXX home">
-                    <img
+                    <Image
                       src="/images/maxx-logo.png"
                       alt="MAXX"
                       width={2106}
-                      height={847}
+                      height={747}
                       className="h-10 w-auto max-w-full object-contain"
-                      loading="lazy"
-                      decoding="async"
                     />
                   </Link>
                   <address className="mb-0 font-light not-italic leading-[1.8] opacity-80">

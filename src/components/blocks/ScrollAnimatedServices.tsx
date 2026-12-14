@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import Link from 'next/link';
 import { useEffect, useRef } from 'react';
 import RichText from '@/components/RichText';
@@ -121,15 +122,12 @@ export default function ScrollAnimatedServices({
                   </div>
 
                   <div className="mt-0 w-full overflow-hidden rounded-lg lg:w-5/12">
-                    <img
+                    <Image
                       src={card.imageSrc}
                       alt={card.imageAlt}
-                      width={card.imageWidth}
-                      height={card.imageHeight}
-                      srcSet={card.imageSrcSet}
-                      sizes={card.imageSizes}
-                      loading="lazy"
-                      decoding="async"
+                      width={Number(card.imageWidth) || 2072}
+                      height={Number(card.imageHeight) || 1596}
+                      sizes={card.imageSizes || '(max-width: 1023px) 100vw, 42vw'}
                       className="block h-auto w-full rounded-lg object-cover"
                     />
                   </div>

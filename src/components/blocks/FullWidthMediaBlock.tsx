@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import { useRef, useState } from 'react';
 import type { FullWidthMediaBlockProps } from '@/lib/block-types';
 
@@ -132,22 +133,26 @@ export default function FullWidthMediaBlock({
         )}
 
         {mediaType === 'image' && src && (
-          <img
-            src={src}
-            alt={alt}
-            width={width}
-            height={height}
-            srcSet={srcSet}
-            sizes={sizes}
-            loading="lazy"
-            decoding="async"
-            data-speed={parallaxSpeed}
-            className={`block w-full ${
-              minHeight
-                ? `absolute inset-0 object-cover ${parallaxSpeed ? 'parallax-img h-[120%]' : 'h-full'}`
-                : 'h-auto'
-            }`}
-          />
+          minHeight ? (
+            <Image
+              src={src}
+              alt={alt}
+              fill
+              sizes={sizes || '100vw'}
+              data-speed={parallaxSpeed}
+              className={`object-cover ${parallaxSpeed ? 'parallax-img' : ''}`}
+            />
+          ) : (
+            <Image
+              src={src}
+              alt={alt}
+              width={Number(width) || 2048}
+              height={Number(height) || 745}
+              sizes={sizes || '100vw'}
+              data-speed={parallaxSpeed}
+              className="block h-auto w-full"
+            />
+          )
         )}
       </div>
     </section>

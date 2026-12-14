@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import RichText from '@/components/RichText';
 import type { ThreeColumnsBlockProps } from '@/lib/block-types';
 
@@ -17,12 +18,12 @@ export default function ThreeColumnsBlock({
     >
       {backgroundImage && (
         <div className="absolute left-0 top-0 z-0 h-full w-full">
-          <img
+          <Image
             src={backgroundImage.src}
-            alt={backgroundImage.alt}
-            loading="lazy"
-            decoding="async"
-            className="h-full w-full object-cover"
+            alt={backgroundImage.alt ?? ''}
+            fill
+            sizes="100vw"
+            className="object-cover"
           />
           {overlayOpacity !== undefined && (
             <div
