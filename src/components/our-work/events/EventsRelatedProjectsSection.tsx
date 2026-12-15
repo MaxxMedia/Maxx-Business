@@ -3,21 +3,21 @@ import ProjectGridBlock from '@/components/blocks/ProjectGridBlock';
 const RELATED_EVENTS_PROJECTS = [
   {
     slug: '',
-    title: 'Mid-Year Executive Seminar',
+    title: 'Fitness Fest – Event',
     image: '/images/casestudy/Events/Casestudy1.jpg',
-    alt: '',
+    alt: 'Fitness Fest – Event',
   },
   {
     slug: '',
-    title: 'DENZA Flash Charging Showcase',
+    title: 'Diemex – Exhibition',
     image: '/images/casestudy/Events/Casestudy2.jpg',
-    alt: 'DENZA cars and a FLASH charger outside',
+    alt: 'Diemex – Exhibition',
   },
   {
     slug: '',
-    title: 'BAE Systems AGM',
+    title: 'Indiamet – Exhibition',
     image: '/images/casestudy/Events/Casestudy3.jpg',
-    alt: '',
+    alt: 'Indiamet – Exhibition',
   },
 ];
 

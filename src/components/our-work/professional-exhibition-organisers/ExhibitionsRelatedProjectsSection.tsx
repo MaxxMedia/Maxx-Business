@@ -3,21 +3,21 @@ import ProjectGridBlock from '@/components/blocks/ProjectGridBlock';
 const RELATED_EXHIBITION_PROJECTS = [
   {
     slug: '',
-    title: 'BAE Systems at DSEI',
+    title: 'Diemex – Exhibition',
     image: '/images/casestudy/Exhibition/Casestudy1.jpg',
-    alt: '',
+    alt: 'Diemex – Exhibition',
   },
   {
     slug: '',
-    title: 'BAE Systems Farnborough',
+    title: 'Indiamet – Exhibition',
     image: '/images/casestudy/Exhibition/Casestudy2.jpg',
     alt: '',
   },
   {
     slug: '',
-    title: 'ALK at EAACI',
+    title: 'Indiamet – Exhibition',
     image: '/images/casestudy/Exhibition/Casestudy3.jpg',
-    alt: 'ALK Eaaci Rapier Group',
+    alt: 'Indiamet – Exhibition',
   },
 ];
 

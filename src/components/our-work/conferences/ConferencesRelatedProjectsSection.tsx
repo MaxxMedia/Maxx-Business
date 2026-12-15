@@ -3,21 +3,21 @@ import ProjectGridBlock from '@/components/blocks/ProjectGridBlock';
 const RELATED_CONFERENCE_PROJECTS = [
   {
     slug: '',
-    title: 'Renault Pro+ Conference',
+    title: 'Diemex Conference',
     image: '/images/casestudy/Conference/Casestudy1.jpg',
-    alt: 'Renault Pro Conference',
+    alt: 'Diemex Conference',
   },
   {
     slug: '',
-    title: 'PRI in Person – Conference',
+    title: 'Indiamet – Conference',
     image: '/images/casestudy/Conference/Casestudy2.jpg',
-    alt: 'PRI-in-Person Conference',
+    alt: 'Diemex Conference',
   },
   {
     slug: '',
-    title: 'Renault Group Dealer Conference',
+    title: 'Fitness Fest Conference',
     image: '/images/casestudy/Conference/Casestudy3.jpg',
-    alt: 'Renault Group Dealer Conference',
+    alt: 'Fitness Fest Conference',
   },
 ];
 
