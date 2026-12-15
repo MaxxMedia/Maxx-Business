@@ -115,11 +115,11 @@ export default function WorkWithUsBenefitsSection() {
       <FullWidthMediaBlock
         id="block-6a86e38bc4970"
         mediaType="image"
-        src="/wp-content/uploads/2026/03/Luke-Snowden-Rapiergroup.jpg"
+        src="/images/who-we-are/ourpromise.png"
         alt="Maxx Business Media  team members"
         width="2048"
         height="745"
-        srcSet="/wp-content/uploads/2026/03/Luke-Snowden-Rapiergroup.jpg 2048w"
+        srcSet="/images/who-we-are/ourpromise.png 2048w"
         sizes="auto, (max-width: 2048px) 100vw, 2048px"
       />
     </>

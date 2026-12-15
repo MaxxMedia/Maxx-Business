@@ -6,7 +6,7 @@ export default function SustainabilitySplitSection() {
     <FullwidthSplitBlock
       id="block-698b5488cf554"
       image={{
-        src: '/wp-content/uploads/2026/02/image-10.png',
+        src: '/images/who-we-are/sus.png',
         alt: 'A green forest scene',
         parallaxSpeed: '.8',
       }}

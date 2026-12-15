@@ -24,11 +24,11 @@ export default async function CareersPage() {
         id="careers-hero"
         aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
         image={{
-          src: '/images/team/teamwork.jpg',
+          src: '/images/team/teamwork.jpeg',
           alt: 'Maxx Business Media  team members',
           width: '2048',
           height: '745',
-          srcSet: '/images/team/teamwork.jpg 2048w',
+          srcSet: '/images/team/teamwork.jpeg 2048w',
           sizes: '100vw',
         }}
         overlayOpacity={0.6}

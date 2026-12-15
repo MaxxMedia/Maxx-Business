@@ -114,38 +114,38 @@ export const HOME_SERVICES: ScrollServiceCard[] = [
 
 export const HOME_WORK_GALLERY: ImageGalleryItem[] = [
   {
-    src: '/wp-content/uploads/2026/our-work/Outside 1.webp',
+    src: '/wp-content/uploads/2026/our-work/Outside1.webp',
     alt: '',
     width: '3200',
     height: '2400',
-    caption: 'Sibos',
+    caption: 'DIEMEX 2027',
   },
   {
-    src: '/wp-content/uploads/2026/our-work/Outside 2.webp',
+    src: '/wp-content/uploads/2026/our-work/Outside2.webp',
     alt: 'Swift stand at Sibos',
     width: '3200',
     height: '2400',
-    caption: 'Swift stand at Sibos',
+    caption: 'DIEMEX 2027',
   },
   {
-    src: '/wp-content/uploads/2026/our-work/Outside 3.webp',
+    src: '/wp-content/uploads/2026/our-work/Outside3.webp',
     alt: 'Exhibition stands at Cisco World of Solutions',
     width: '3200',
     height: '2400',
-    caption: 'Cisco Live World of Solutions',
+    caption: 'Fitness Fest Expo',
   },
   {
-    src: '/wp-content/uploads/2026/our-work/Outside 4.webp',
+    src: '/wp-content/uploads/2026/our-work/Outside4.webp',
     alt: 'PRI in Person',
     width: '3200',
     height: '2400',
-    caption: 'PRI in Person',
+    caption: 'FITNESS FEST EXPO',
   },
   {
-    src: '/wp-content/uploads/2026/our-work/Outside 5.webp',
+    src: '/wp-content/uploads/2026/our-work/Outside5.webp',
     alt: 'RCOG World Congress',
     width: '3200',
     height: '2400',
-    caption: 'RCOG World Congress',
+    caption: 'INDIAMET EXPO',
   },
 ];

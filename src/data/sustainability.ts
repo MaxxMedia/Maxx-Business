@@ -4,11 +4,11 @@ export const SUSTAINABILITY_HERO: HeroBannerProps = {
   id: 'block-698358d4dbdb1',
   aspectRatioClass: 'xl:aspect-[200/49] 2xl:aspect-[40/9]',
   image: {
-    src: '/wp-content/uploads/2026/02/image-10.png',
+    src: '/images/who-we-are/ourpromise.png',
     alt: 'A green forest scene',
     width: '844',
     height: '606',
-    srcSet: '/wp-content/uploads/2026/02/image-10.png 844w',
+    srcSet: '/images/who-we-are/ourpromise.png 844w',
     sizes: '100vw',
   },
   wideCol: true,
