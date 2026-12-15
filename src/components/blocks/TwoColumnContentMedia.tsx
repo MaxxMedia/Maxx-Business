@@ -74,6 +74,7 @@ export default function TwoColumnContentMedia({
             media.parallaxSpeed ? 'parallax-img' : ''
           }`}
           data-speed={media.parallaxSpeed}
+          suppressHydrationWarning={Boolean(media.parallaxSpeed)}
         />
       )}
     </div>

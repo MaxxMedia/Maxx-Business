@@ -78,7 +78,7 @@ export default function ProjectGridBlock({
 
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
           {cards.map((card) => (
-            <div key={card.slug}>
+            <div key={card.slug || `${card.title}-${card.image}`}>
               <Link
                 href={`/portfolio/${card.slug}`}
                 className="block h-full no-underline transition-transform duration-300 hover:-translate-y-[5px]"

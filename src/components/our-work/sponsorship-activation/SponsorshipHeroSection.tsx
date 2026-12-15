@@ -9,11 +9,11 @@ export default function SponsorshipHeroSection() {
         id="block-696a6f1c11873"
         aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
         image={{
-          src: '/wp-content/uploads/2026/11/Visa1.jpg',
+          src: '/images/headder/sponsorship.jpg',
           alt: '',
           width: '2048',
           height: '1352',
-          srcSet: '/wp-content/uploads/2026/11/Visa1.jpg 2048w',
+          srcSet: '/images/headder/sponsorship.jpg 2048w',
           sizes: '100vw',
         }}
         overlayOpacity={0.7}

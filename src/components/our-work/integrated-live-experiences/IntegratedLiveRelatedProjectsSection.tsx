@@ -4,19 +4,19 @@ const RELATED_INTEGRATED_LIVE_PROJECTS = [
   {
     slug: '',
     title: 'Sibos',
-    image: '/wp-content/uploads/2026/11/Sibos26_7-2048x1578.jpg',
-    alt: '',
+    image: '/images/casestudy/Indusrtial Media/Casestudy1.jpg',
+    alt: 'Sibos',
   },
   {
     slug: '',
     title: 'Swift Stand at Sibos',
-    image: '/wp-content/uploads/2026/03/SS03-2048x1578.jpg',
+    image: '/images/casestudy/Indusrtial Media/Casestudy2.jpg',
     alt: 'Swift stand at Sibos',
   },
   {
     slug: '',
     title: 'Sibos',
-    image: '/wp-content/uploads/2026/03/EXStage-2048x1578.jpg',
+    image: '/images/casestudy/Indusrtial Media/Casestudy3.jpg',
     alt: 'Sibos exhibitor stage',
   },
 ];

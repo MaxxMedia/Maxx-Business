@@ -3,21 +3,21 @@ import ProjectGridBlock from '@/components/blocks/ProjectGridBlock';
 const RELATED_SPONSORSHIP_PROJECTS = [
   {
     slug: '',
-    title: 'Denza Sponsorship',
-    image: '/wp-content/uploads/2026/03/Denza3-2048x1578.jpg',
-    alt: 'Denza launch event',
+    title: 'Diemex - Sponsorship',
+    image: '/images/casestudy/sponsorship/Casestudy1.jpg',
+    alt: 'Diemex sponsorship',
   },
   {
     slug: '',
-    title: 'Sibos Sponsorship',
-    image: '/wp-content/uploads/2026/03/Sponsorship_4-2048x1578.jpg',
-    alt: 'Sibos outdoor sponsorship',
+    title: 'Diemex – Outdoor Sponsorship',
+    image: '/images/casestudy/sponsorship/Casestudy2.jpg',
+    alt: 'Diemex outdoor sponsorship',
   },
   {
     slug: '',
-    title: 'Cisco World of Solutions – Sponsorship',
-    image: '/wp-content/uploads/2026/03/Cisco_Sponsorship6-2048x1578.jpg',
-    alt: 'Cisco sponsorship',
+    title: 'Indiamet – Sponsorship',
+    image: '/images/casestudy/sponsorship/Casestudy3.jpg',
+    alt: 'Indiamet sponsorship',
   },
 ];
 

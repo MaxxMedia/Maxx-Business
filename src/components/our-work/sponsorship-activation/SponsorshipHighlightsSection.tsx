@@ -8,9 +8,9 @@ export default function SponsorshipHighlightsSection() {
       contentBackgroundColor="#262154"
       media={{
         type: 'image',
-        src: '/wp-content/uploads/2026/11/SibosSA1.jpg',
+        src: '/images/highlights/sponsorship.jpg',
         alt: '',
-        srcSet: '/wp-content/uploads/2026/11/SibosSA1.jpg 1024w',
+        srcSet: '/images/highlights/sponsorship.jpg 1024w',
         sizes: 'auto, (min-width: 992px) 50vw, 100vw',
         parallaxSpeed: '.8',
       }}
