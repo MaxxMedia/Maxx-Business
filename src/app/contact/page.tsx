@@ -15,7 +15,7 @@ export default function ContactPage() {
         id="contact-hero"
         aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
         image={{
-          src: '/wp-content/uploads/2026/03/Rapiergroup-team.jpg',
+          src: '/images/team/teamwork.jpg',
           alt: 'Maxx Business Media team',
           width: '2048',
           height: '745',
