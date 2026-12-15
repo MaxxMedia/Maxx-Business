@@ -5,26 +5,26 @@ const SPONSORSHIP_FILTERS = [{ label: 'Sponsorship & Activations', value: 'spons
 const SPONSORSHIP_CASE_STUDIES = [
   {
     slug: 'denza-rpo-80th-anniversary-gala',
-    title: 'Denza Sponsorship',
-    cardImage: '/wp-content/uploads/2026/03/Denza3-1024x789.jpg',
+    title: 'Diemex Exhibition Sponsorship',
+    cardImage: '/images/casestudy/sponsorship/Casestudy1.jpg',
     cardAlt: 'Denza launch event',
   },
   {
     slug: 'sibos-sponsorship',
-    title: 'Sibos Sponsorship',
-    cardImage: '/wp-content/uploads/2026/03/Sponsorship_4-1024x789.jpg',
+    title: 'Diemex Exhibition Sponsorship',
+    cardImage: '/images/casestudy/sponsorship/Casestudy2.jpg',
     cardAlt: 'Sibos outdoor sponsorship',
   },
   {
     slug: 'cisco-world-of-solutions-sponsorship',
-    title: 'Cisco World of Solutions – Sponsorship',
-    cardImage: '/wp-content/uploads/2026/03/Cisco_Sponsorship6-1024x789.jpg',
+    title: 'Indiametal Exhibition Sponsorship',
+    cardImage: '/images/casestudy/sponsorship/Casestudy3.jpg',
     cardAlt: 'Cisco sponsorship',
   },
   {
     slug: 'later-life-lending-summit-sponsorship',
-    title: 'Later Life Lending Summit – Sponsorship',
-    cardImage: '/wp-content/uploads/2026/03/LLLS4-1024x789.jpg',
+    title: 'Indiametal Exhibition Sponsorship',
+    cardImage: '/images/casestudy/sponsorship/Casestudy4.jpg',
     cardAlt: 'Later Life Lending Summit',
   },
 ];

@@ -5,32 +5,32 @@ const CONFERENCE_FILTERS = [{ label: 'Conferences', value: 'conferences' }];
 const CONFERENCE_CASE_STUDIES = [
   {
     slug: 'renault-pro-conference',
-    title: 'Renault Pro+ Conference',
-    cardImage: '/images/casestudy/Events/Casestudy2.jpg',
+    title: 'Fitness Fest Conference',
+    cardImage: '/images/casestudy/Conference/Casestudy1.jpg',
     cardAlt: 'Renault Pro Conference',
   },
   {
     slug: 'pri-in-person-conference',
-    title: 'PRI in Person – Conference',
-    cardImage: '/wp-content/uploads/2026/conference/concept development.webp',
+    title: 'Diemex Exhibition',
+    cardImage: '/images/casestudy/Conference/Casestudy2.jpg',
     cardAlt: 'PRI-in-Person Conference',
   },
   {
     slug: 'renault-group-uk-dealer-conference',
-    title: 'Renault Group Dealer Conference',
-    cardImage: '/wp-content/uploads/2023/06/Renault-Group-Dealer-Conference-6-1024x789.jpg',
+        title: 'Diemex Exhibition',
+        cardImage: '/images/casestudy/Conference/Casestudy3.jpg',
     cardAlt: 'Renault Group Dealer Conference',
   },
   {
     slug: 'cisco-world-of-solutions-live-theatres',
-    title: 'Cisco World of Solutions – Live Theatres',
-    cardImage: '/wp-content/uploads/2026/03/Cisco-Theatres-6-1024x789.jpg',
+    title: 'Diemex Exhibition',
+    cardImage: '/images/casestudy/Conference/Casestudy4.jpg',
     cardAlt: 'Cisco Event Theatres',
   },
   {
     slug: 'later-life-lending-summit',
-    title: 'Later Life Lending Summit',
-    cardImage: '/wp-content/uploads/2026/03/LLLS-Sheffield-1024x789.jpg',
+    title: 'Diemex Exhibition',
+    cardImage: '/images/casestudy/Conference/Casestudy5.jpg',
     cardAlt: 'Later Life Lending Summit stage',
   },
 ];
