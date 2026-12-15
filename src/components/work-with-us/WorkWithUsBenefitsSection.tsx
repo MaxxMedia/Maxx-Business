@@ -97,11 +97,11 @@ export default function WorkWithUsBenefitsSection() {
           <>
             <p>
               <img
-                src="/wp-content/uploads/2026/06/Emma_Rapiergroup.jpg"
+                src="/images/who-we-are/careerand-personality.png"
                 alt=""
                 width="620"
                 height="620"
-                srcSet="/wp-content/uploads/2026/06/Emma_Rapiergroup.jpg 620w"
+                srcSet="/images/who-we-are/careerand-personality.png 620w"
                 sizes="auto, (max-width: 620px) 100vw, 620px"
                 loading="lazy"
                 decoding="async"

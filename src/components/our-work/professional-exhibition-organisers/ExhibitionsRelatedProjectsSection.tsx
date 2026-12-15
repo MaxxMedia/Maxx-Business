@@ -4,19 +4,19 @@ const RELATED_EXHIBITION_PROJECTS = [
   {
     slug: '',
     title: 'BAE Systems at DSEI',
-    image: '/wp-content/uploads/2026/08/BAE-Systems-6.jpg',
+    image: '/images/casestudy/Exhibition/Casestudy1.jpg',
     alt: '',
   },
   {
     slug: '',
     title: 'BAE Systems Farnborough',
-    image: '/wp-content/uploads/2026/08/BAE-Systems-1.jpg',
+    image: '/images/casestudy/Exhibition/Casestudy2.jpg',
     alt: '',
   },
   {
     slug: '',
     title: 'ALK at EAACI',
-    image: '/wp-content/uploads/2026/06/ALK-EAACI-Rapiergroup-6.jpg',
+    image: '/images/casestudy/Exhibition/Casestudy3.jpg',
     alt: 'ALK Eaaci Rapier Group',
   },
 ];

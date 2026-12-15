@@ -247,16 +247,16 @@ export const OUR_APPROACH_AWARDS: AwardSlide[] = [
 
 export const OUR_APPROACH_TESTIMONIALS: TestimonialItem[] = [
   {
-    photoSrc: '/wp-content/uploads/2026/03/Cisco-Live-World-of-Solutions-7.jpg',
-    photoAlt: 'Exhibition stands at Cisco World of Solutions',
+    photoSrc: '/wp-content/uploads/2026/our-work/Outside1.webp',
+    photoAlt: 'Diemex exhibition stands',
     quote:
       'The strength of the Maxx Business Media  team not only lies in their creativity but also on the work ethic and professionalism. I strongly recommend them to anyone who is looking to take their event to the next level.',
     clientName: 'Marketing Manager',
     clientCompany: 'Cisco Live World of Solutions\u200b',
   },
   {
-    photoSrc: '/wp-content/uploads/2026/03/PRI-in-Person-3.jpg',
-    photoAlt: 'PRI in Person',
+    photoSrc: '/wp-content/uploads/2026/our-work/Outside4.webp',
+    photoAlt: 'Fitness Fest Expo',
     quote:
       'You really get a sense of being in safe hands when working with Maxx Business Media  and I would not hesitate in recommending them to any event planner.',
     clientName: 'Event Director',

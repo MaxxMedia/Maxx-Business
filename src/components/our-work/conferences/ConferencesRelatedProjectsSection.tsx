@@ -4,19 +4,19 @@ const RELATED_CONFERENCE_PROJECTS = [
   {
     slug: '',
     title: 'Renault Pro+ Conference',
-    image: '/wp-content/uploads/2026/06/Renault-Pro-Conference1.jpg',
+    image: '/images/casestudy/Conference/Casestudy1.jpg',
     alt: 'Renault Pro Conference',
   },
   {
     slug: '',
     title: 'PRI in Person – Conference',
-    image: '/wp-content/uploads/2026/03/PRI-in-Person-Conference7-2048x1578.jpg',
+    image: '/images/casestudy/Conference/Casestudy2.jpg',
     alt: 'PRI-in-Person Conference',
   },
   {
     slug: '',
     title: 'Renault Group Dealer Conference',
-    image: '/wp-content/uploads/2023/06/Renault-Group-Dealer-Conference-6-2048x1578.jpg',
+    image: '/images/casestudy/Conference/Casestudy3.jpg',
     alt: 'Renault Group Dealer Conference',
   },
 ];

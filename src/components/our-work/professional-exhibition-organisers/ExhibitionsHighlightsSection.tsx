@@ -8,9 +8,9 @@ export default function ExhibitionsHighlightsSection() {
       contentBackgroundColor="#262154"
       media={{
         type: 'image',
-        src: '/wp-content/uploads/2026/01/Rectangle-18-1024x681.jpg',
+        src: '/images/highlights/Exhibiton.jpg',
         alt: 'Renault Dealer Conference',
-        srcSet: '/wp-content/uploads/2026/01/Rectangle-18-1024x681.jpg 1024w',
+        srcSet: '/images/highlights/Exhibiton.jpg 1024w',
         sizes: 'auto, (min-width: 992px) 50vw, 100vw',
       }}
     >

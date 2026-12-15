@@ -79,7 +79,7 @@ export const OUR_WORK_GRID: WorkGridBlockProps = {
     {
       slug: 'renault-pro-conference',
       title: 'Renault Pro+ Conference',
-      cardImage: '/wp-content/uploads/2026/06/Renault-Pro-Conference1-1024x676.jpg',
+      cardImage: '/images/casestudy/Events/Casestudy2.jpg',
       cardAlt: 'Renault Pro Conference',
     },
     {

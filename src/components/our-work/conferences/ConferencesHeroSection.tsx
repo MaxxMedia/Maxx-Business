@@ -9,11 +9,11 @@ export default function ConferencesHeroSection() {
         id="block-696a6f1c11873"
         aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
         image={{
-          src: '/wp-content/uploads/2025/08/RCOG-World-Congress-3.jpg',
+          src: '/images/headder/Conference.jpg',
           alt: 'RCOG World Congress Event',
           width: '2072',
           height: '1596',
-          srcSet: '/wp-content/uploads/2025/08/RCOG-World-Congress-3.jpg 2072w',
+          srcSet: '/images/headder/Conference.jpg 2072w',
           sizes: '100vw',
         }}
         overlayOpacity={0.7}

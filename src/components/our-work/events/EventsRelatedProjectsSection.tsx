@@ -4,19 +4,19 @@ const RELATED_EVENTS_PROJECTS = [
   {
     slug: '',
     title: 'Mid-Year Executive Seminar',
-    image: '/wp-content/uploads/2026/08/Executive-summit-2.jpg',
+    image: '/images/casestudy/Events/Casestudy1.jpg',
     alt: '',
   },
   {
     slug: '',
     title: 'DENZA Flash Charging Showcase',
-    image: '/wp-content/uploads/2026/07/DENZA-Rapiergroup-Flash-Charging-4.jpg',
+    image: '/images/casestudy/Events/Casestudy2.jpg',
     alt: 'DENZA cars and a FLASH charger outside',
   },
   {
     slug: '',
     title: 'BAE Systems AGM',
-    image: '/wp-content/uploads/2026/08/BAE-AGM-2.jpg',
+    image: '/images/casestudy/Events/Casestudy3.jpg',
     alt: '',
   },
 ];
