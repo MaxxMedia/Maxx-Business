@@ -95,7 +95,7 @@ export const WORK_WITH_US_TEAM_CARDS: WorkHereCardItem[] = [
       {
         type: 'p',
         children: [
-          '““I enjoy bringing ideas to life through creative communication, engaging content and meaningful industry connections. Every project is an opportunity to inform, inspire and create value.””',
+          '“I enjoy bringing ideas to life through creative communication, engaging content and meaningful industry connections. Every project is an opportunity to inform, inspire and create value.”',
         ],
       },
     ],
@@ -110,7 +110,7 @@ export const WORK_WITH_US_TEAM_CARDS: WorkHereCardItem[] = [
       {
         type: 'p',
         children: [
-          '““I believe in building strong business relationships through trust, clear communication and a customer-focused approach. Every connection is an opportunity to create value and grow together.””',
+          '“I believe in building strong business relationships through trust, clear communication and a customer-focused approach. Every connection is an opportunity to create value and grow together.”',
         ],
       },
     ],
@@ -125,7 +125,7 @@ export const WORK_WITH_US_TEAM_CARDS: WorkHereCardItem[] = [
       {
         type: 'p',
         children: [
-          '““My first year at Maxx Business Media has been a valuable learning experience. I enjoy connecting with clients, building relationships and contributing to the growth of our exhibitions and business opportunities.””',
+          '“My first year at Maxx Business Media has been a valuable learning experience. I enjoy connecting with clients, building relationships and contributing to the growth of our exhibitions and business opportunities.”',
         ],
       },
     ],
@@ -140,7 +140,7 @@ export const WORK_WITH_US_TEAM_CARDS: WorkHereCardItem[] = [
       {
         type: 'p',
         children: [
-          '“"“At Maxx Business Media, I enjoy creating digital campaigns that connect businesses with the right audiences, strengthen brand visibility and promote our exhibitions and industry platforms.”.””',
+          '“At Maxx Business Media, I enjoy creating digital campaigns that connect businesses with the right audiences, strengthen brand visibility and promote our exhibitions and industry platforms.”',
         ],
       },
     ],

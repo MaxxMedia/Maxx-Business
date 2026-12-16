@@ -40,6 +40,11 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/cisco-world-of-solutions-live-theatres",
+        destination: "/portfolio/cisco-world-of-solutions-live-theatres",
+        permanent: true,
+      },
+      {
         source: "/post-event-report",
         destination: "/news/post-event-report",
         permanent: true,

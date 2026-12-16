@@ -9,6 +9,7 @@ export interface VacancyCard {
   content: RichSlot;
   applyHref?: string;
   applyLabel?: string;
+  onApply?: () => void;
 }
 
 export interface VacanciesBlockProps {
@@ -95,7 +96,15 @@ export default function VacanciesBlock({
                       <RichText nodes={card.content} />
                     </div>
                   </div>
-                  {card.applyHref && card.applyLabel && (
+                  {card.onApply && card.applyLabel ? (
+                    <button
+                      type="button"
+                      onClick={card.onApply}
+                      className="inline-block cursor-pointer whitespace-nowrap rounded-[1.5rem] border-0 bg-white px-8 py-[0.6rem] text-[1rem] font-semibold text-rapier-blue transition-colors duration-200 hover:bg-rapier-light-white hover:text-[#1e1a42]"
+                    >
+                      {card.applyLabel}
+                    </button>
+                  ) : card.applyHref && card.applyLabel ? (
                     <a
                       href={card.applyHref}
                       target="_blank"
@@ -104,7 +113,7 @@ export default function VacanciesBlock({
                     >
                       {card.applyLabel}
                     </a>
-                  )}
+                  ) : null}
                 </div>
               </article>
             ))}

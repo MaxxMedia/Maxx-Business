@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 };
 
 export default async function WorkWithUsPage() {
-  const jobsRes = await fetchJobPostings({ page: 1, pageSize: 20 });
+  const jobsRes = await fetchJobPostings({ page: 1, pageSize: 50 });
   const activeJobs = jobsRes.data?.items ?? [];
 
   return (

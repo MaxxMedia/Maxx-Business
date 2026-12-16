@@ -13,11 +13,11 @@ export const OUR_APPROACH_HERO: HeroBannerProps = {
   id: 'block-6970c47f6701a',
   aspectRatioClass: 'xl:aspect-[200/49] 2xl:aspect-[40/9]',
   image: {
-    src: '/wp-content/uploads/2026/02/image-9.png',
+    src: '/images/headder/Ourapproach.jpg',
     alt: 'Maxx Business Media  team at an event',
     width: '1728',
     height: '901',
-    srcSet: '/wp-content/uploads/2026/02/image-9.png 1728w',
+    srcSet: '/images/headder/Ourapproach.jpg 1728w',
     sizes: '100vw',
   },
   overlayOpacity: 0.7,

@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import { useEffect, useRef } from 'react';
 import RichText from '@/components/RichText';
 import type { RichSlot } from '@/lib/block-types';
@@ -52,11 +53,10 @@ export default function WorkHereBlock({
         });
         cardEls.forEach((card) => {
           const dir = card.getAttribute('data-slide');
-          const xFrom = dir === 'left' ? -80 : 80;
-          tl.fromTo(
+          const xFrom = dir === 'left' ? -40 : 40;
+          tl.from(
             card,
-            { opacity: 0, x: xFrom },
-            { opacity: 1, x: 0, duration: 0.7, ease: 'power3.out' },
+            { opacity: 0, x: xFrom, duration: 0.7, ease: 'power3.out' },
             dir === 'left' ? 0 : 0.15
           );
         });
@@ -70,23 +70,20 @@ export default function WorkHereBlock({
   }, []);
 
   const renderCard = (card: WorkHereCardItem, idx: number) => {
-    const isLeft = card.slideDirection === 'left';
     return (
       <div
         key={idx}
         data-slide={card.slideDirection}
-        className={`wh-card rounded-xl border border-white/15 bg-rapier-primary/60 p-4 opacity-0 shadow-[0_4px_20px_rgba(0,0,0,0.2)] lg:p-5 ${
-          isLeft ? 'ml-0 lg:-ml-14' : 'mx-0 lg:-mr-14'
-        }`}
+        className="wh-card rounded-xl border border-white/15 bg-rapier-primary/60 p-4 shadow-[0_4px_20px_rgba(0,0,0,0.2)] lg:p-5"
       >
         <div className="flex h-auto flex-col items-start gap-4 md:h-full md:flex-row md:items-stretch md:gap-0">
-          <div className="mx-auto h-[100px] w-[100px] shrink-0 overflow-hidden rounded-full md:m-0 md:mr-5 md:h-full md:min-h-[170px] md:w-[210px] md:rounded-lg">
-            <img
+          <div className="relative mx-auto h-[100px] w-[100px] shrink-0 overflow-hidden rounded-full md:m-0 md:mr-5 md:h-auto md:min-h-[190px] md:w-[210px] md:self-stretch md:rounded-lg">
+            <Image
               src={card.photoSrc}
               alt={card.photoAlt}
-              loading="lazy"
-              decoding="async"
-              className="block h-full w-full object-cover object-top"
+              fill
+              sizes="(max-width: 767px) 100px, 210px"
+              className="object-cover object-top"
             />
           </div>
           <div className="flex w-full min-w-0 flex-1 flex-col justify-start">

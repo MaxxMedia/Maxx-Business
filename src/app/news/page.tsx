@@ -33,11 +33,11 @@ export default async function NewsPage() {
         id="block-696e663bd1ea1"
         aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
         image={{
-          src: '/wp-content/uploads/2026/03/Rapiergroup_Services.jpg',
+          src: '/images/headder/news.jpg',
           alt: 'Sibos closing event',
           width: '2072',
           height: '1000',
-          srcSet: '/wp-content/uploads/2026/03/Rapiergroup_Services.jpg 2072w',
+          srcSet: '/images/headder/news.jpg 2072w',
           sizes: '100vw',
         }}
         overlayOpacity={0.7}

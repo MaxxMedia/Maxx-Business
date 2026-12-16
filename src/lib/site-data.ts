@@ -9,7 +9,13 @@ export const NEWS = newsJson as NewsEntry[];
 
 export function getPortfolioBySlug(slug: string): PortfolioEntry | undefined {
   const decoded = decodeURIComponent(slug);
-  return PORTFOLIO.find((item) => item.slug === slug || item.slug === decoded);
+  const lower = decoded.toLowerCase();
+  return PORTFOLIO.find(
+    (item) =>
+      item.slug === slug ||
+      item.slug === decoded ||
+      item.slug.toLowerCase() === lower,
+  );
 }
 
 export function getNewsBySlug(slug: string): NewsEntry | undefined {

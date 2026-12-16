@@ -22,7 +22,7 @@ export default function WorkWithUsCultureSection() {
       bottom={
         <>
           <p>
-            WWe encourage our team to learn, grow and achieve their best, both professionally and personally. At Maxx Business Media, we believe in teamwork, mutual respect and a collaborative approach. We value initiative, responsibility and a willingness to take on challenges. Every team member plays an important role in delivering successful exhibitions, conferences and media initiatives.
+            We encourage our team to learn, grow and achieve their best, both professionally and personally. At Maxx Business Media, we believe in teamwork, mutual respect and a collaborative approach. We value initiative, responsibility and a willingness to take on challenges. Every team member plays an important role in delivering successful exhibitions, conferences and media initiatives.
           </p>
           <p>
             We understand that organising exhibitions and events requires flexibility, coordination and commitment. We encourage a supportive work environment where people can contribute ideas, take ownership of their responsibilities and maintain a healthy work-life balance. Our goal is to build a motivated team that grows together while creating meaningful opportunities for the industries we serve.

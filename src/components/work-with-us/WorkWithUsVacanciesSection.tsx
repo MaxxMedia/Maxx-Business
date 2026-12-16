@@ -1,7 +1,12 @@
+'use client';
+
 import Link from 'next/link';
+import { useEffect, useState } from 'react';
 import VacanciesBlock, { type VacancyCard } from '@/components/blocks/VacanciesBlock';
 import { EMPLOYMENT_TYPE_LABELS } from '@/components/careers/CareersView';
+import JobApplyModal from '@/components/careers/JobApplyModal';
 import { VACANCY_FILTER_OPTIONS } from '@/data/work-with-us';
+import { fetchJobPostings } from '@/lib/api';
 import type { JobPostingItem } from '@/lib/types';
 
 interface WorkWithUsVacanciesSectionProps {
@@ -9,26 +14,49 @@ interface WorkWithUsVacanciesSectionProps {
   backendUnavailable: boolean;
 }
 
-/** Current vacancies listing with employment-type filtering and fallback state. */
+/** Current vacancies listing synced with DB postings and the /careers application popup modal. */
 export default function WorkWithUsVacanciesSection({
   activeJobs,
   backendUnavailable,
 }: WorkWithUsVacanciesSectionProps) {
+  const [jobs, setJobs] = useState<JobPostingItem[]>(activeJobs);
+  const [isUnavailable, setIsUnavailable] = useState(backendUnavailable);
+  const [applyingJob, setApplyingJob] = useState<JobPostingItem | null>(null);
+
+  useEffect(() => {
+    setJobs(activeJobs);
+    setIsUnavailable(backendUnavailable);
+  }, [activeJobs, backendUnavailable]);
+
+  // Retry client-side if SSR hit a cold start or empty response
+  useEffect(() => {
+    if (!backendUnavailable && activeJobs.length > 0) return;
+    let cancelled = false;
+
+    fetchJobPostings({ page: 1, pageSize: 50 }).then((res) => {
+      if (cancelled || res.backendUnavailable || !res.data) return;
+      setJobs(res.data.items);
+      setIsUnavailable(false);
+      window.requestAnimationFrame(() => {
+        import('gsap/ScrollTrigger').then(({ ScrollTrigger }) => ScrollTrigger.refresh());
+      });
+    });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [activeJobs.length, backendUnavailable]);
+
   const vacancyCards: VacancyCard[] =
-    activeJobs.length > 0
-      ? activeJobs.map((job) => {
+    jobs.length > 0
+      ? jobs.map((job) => {
           const typeLabel =
             EMPLOYMENT_TYPE_LABELS[job.employmentType] || job.employmentType;
-          const applyHref =
-            job.applyUrl ||
-            (job.applyEmail
-              ? `mailto:${job.applyEmail}?subject=${encodeURIComponent(`Application: ${job.title}`)}`
-              : undefined);
 
           return {
             employmentType: job.employmentType,
-            applyHref,
-            applyLabel: applyHref ? 'Apply now' : undefined,
+            applyLabel: 'Apply now',
+            onApply: () => setApplyingJob(job),
             content: (
               <>
                 <div className="mb-3 flex flex-wrap items-center justify-center gap-2 md:justify-start">
@@ -70,7 +98,7 @@ export default function WorkWithUsVacanciesSection({
         })
       : [
           {
-            content: backendUnavailable ? (
+            content: isUnavailable ? (
               <>
                 <p>
                   Our live vacancies feed is temporarily unavailable. Please visit our{' '}
@@ -96,27 +124,37 @@ export default function WorkWithUsVacanciesSection({
         ];
 
   return (
-    <VacanciesBlock
-      id="vacancies"
-      title="Our current vacancies"
-      description={
-        <>
-          <p>
-            Join a team where creativity meets collaboration. At Maxx Business Media , we’re
-            passionate about delivering exceptional experiences and empowering our people to thrive.
-          </p>
-          <div className="mt-5">
-            <Link
-              href="/careers"
-              className="inline-block rounded-full bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] px-7 py-2.5 text-[1rem] font-semibold text-white no-underline transition-opacity hover:opacity-90"
-            >
-              Explore all careers &amp; search roles
-            </Link>
-          </div>
-        </>
-      }
-      filterOptions={activeJobs.length > 0 ? VACANCY_FILTER_OPTIONS : []}
-      cards={vacancyCards}
-    />
+    <>
+      <VacanciesBlock
+        id="vacancies"
+        title="Our current vacancies"
+        description={
+          <>
+            <p>
+              Join a team where creativity meets collaboration. At Maxx Business Media , we’re
+              passionate about delivering exceptional experiences and empowering our people to thrive.
+            </p>
+            <div className="mt-5">
+              <Link
+                href="/careers"
+                className="inline-block rounded-full bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] px-7 py-2.5 text-[1rem] font-semibold text-white no-underline transition-opacity hover:opacity-90"
+              >
+                Explore all careers &amp; search roles
+              </Link>
+            </div>
+          </>
+        }
+        filterOptions={jobs.length > 0 ? VACANCY_FILTER_OPTIONS : []}
+        cards={vacancyCards}
+      />
+
+      {applyingJob && (
+        <JobApplyModal
+          job={applyingJob}
+          open={Boolean(applyingJob)}
+          onClose={() => setApplyingJob(null)}
+        />
+      )}
+    </>
   );
 }
