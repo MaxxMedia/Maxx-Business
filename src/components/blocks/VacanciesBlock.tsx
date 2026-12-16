@@ -1,12 +1,13 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import RichText from '@/components/RichText';
 import type { RichSlot } from '@/lib/block-types';
 
 export interface VacancyCard {
   employmentType?: string;
   content: RichSlot;
+  applyButton?: ReactNode;
   applyHref?: string;
   applyLabel?: string;
   onApply?: () => void;
@@ -96,7 +97,9 @@ export default function VacanciesBlock({
                       <RichText nodes={card.content} />
                     </div>
                   </div>
-                  {card.onApply && card.applyLabel ? (
+                  {card.applyButton ? (
+                    card.applyButton
+                  ) : card.onApply && card.applyLabel ? (
                     <button
                       type="button"
                       onClick={card.onApply}

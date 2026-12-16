@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { submitJobApplication, uploadResumeFile } from '@/lib/api';
 import type { JobPostingItem } from '@/lib/types';
 
@@ -74,7 +75,7 @@ export default function JobApplyModal({ job, open, onClose }: JobApplyModalProps
     }
   }, [open, job.id]);
 
-  if (!open) return null;
+  if (!open || typeof document === 'undefined') return null;
 
   const handleFieldChange =
     (field: keyof ApplicationFormState) =>
@@ -155,9 +156,9 @@ export default function JobApplyModal({ job, open, onClose }: JobApplyModalProps
     }
   };
 
-  return (
+  return createPortal(
     <div
-      className="fixed inset-0 z-[140] flex items-center justify-center overflow-y-auto bg-black/80 p-4 backdrop-blur-xs"
+      className="fixed inset-0 z-[1100] flex items-center justify-center overflow-y-auto bg-black/80 p-4 backdrop-blur-xs"
       role="dialog"
       aria-modal="true"
       aria-labelledby="apply-modal-title"
@@ -461,6 +462,7 @@ export default function JobApplyModal({ job, open, onClose }: JobApplyModalProps
           </form>
         )}
       </div>
-    </div>
+    </div>,
+    document.body
   );
 }

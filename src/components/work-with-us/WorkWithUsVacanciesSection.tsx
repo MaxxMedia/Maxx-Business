@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import VacanciesBlock, { type VacancyCard } from '@/components/blocks/VacanciesBlock';
 import { EMPLOYMENT_TYPE_LABELS } from '@/components/careers/CareersView';
-import JobApplyModal from '@/components/careers/JobApplyModal';
+import ApplyRoleButton from '@/components/careers/ApplyRoleButton';
 import { VACANCY_FILTER_OPTIONS } from '@/data/work-with-us';
 import { fetchJobPostings } from '@/lib/api';
 import type { JobPostingItem } from '@/lib/types';
@@ -21,7 +21,6 @@ export default function WorkWithUsVacanciesSection({
 }: WorkWithUsVacanciesSectionProps) {
   const [jobs, setJobs] = useState<JobPostingItem[]>(activeJobs);
   const [isUnavailable, setIsUnavailable] = useState(backendUnavailable);
-  const [applyingJob, setApplyingJob] = useState<JobPostingItem | null>(null);
 
   useEffect(() => {
     setJobs(activeJobs);
@@ -55,8 +54,13 @@ export default function WorkWithUsVacanciesSection({
 
           return {
             employmentType: job.employmentType,
-            applyLabel: 'Apply now',
-            onApply: () => setApplyingJob(job),
+            applyButton: (
+              <ApplyRoleButton
+                job={job}
+                label="Apply now"
+                className="inline-block cursor-pointer whitespace-nowrap rounded-[1.5rem] border-0 bg-white px-8 py-[0.6rem] text-[1rem] font-semibold text-maxx-blue transition-colors duration-200 hover:bg-maxx-light-white hover:text-[#1e1a42]"
+              />
+            ),
             content: (
               <>
                 <div className="mb-3 flex flex-wrap items-center justify-center gap-2 md:justify-start">
@@ -147,14 +151,6 @@ export default function WorkWithUsVacanciesSection({
         filterOptions={jobs.length > 0 ? VACANCY_FILTER_OPTIONS : []}
         cards={vacancyCards}
       />
-
-      {applyingJob && (
-        <JobApplyModal
-          job={applyingJob}
-          open={Boolean(applyingJob)}
-          onClose={() => setApplyingJob(null)}
-        />
-      )}
     </>
   );
 }
