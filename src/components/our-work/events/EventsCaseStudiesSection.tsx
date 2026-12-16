@@ -4,53 +4,52 @@ const EVENTS_FILTERS = [{ label: 'Events', value: 'events' }];
 
 const EVENTS_CASE_STUDIES = [
   {
-    slug: 'mid-year-executive-seminar',
-    title: 'Mid-Year Executive Seminar',
+    slug: 'fitness-fest-expo',
+    title: 'Fitness Fest Live – Strength & Functional Fitness Arena',
     cardImage: '/images/casestudy/Events/Casestudy1.jpg',
-    cardAlt: '',
+    cardAlt: 'Athletes competing in the Fitness Fest functional fitness arena',
   },
   {
     slug: 'denza-flash-charging-showcase',
-    title: 'DENZA Flash Charging Showcase',
+    title: 'DIEMEX Tooling & Die Engineering Live Showcase',
     cardImage: '/images/casestudy/Events/Casestudy2.jpg',
-    cardAlt: 'DENZA cars and a FLASH charger outside',
+    cardAlt: 'DIEMEX exhibitor booth demonstrating precision press and die tooling',
   },
   {
     slug: 'bae-systems-agm',
-    title: 'BAE Systems AGM',
+    title: 'IndiaMetExpo 3D Laser Scanning & Calibration Demo',
     cardImage: '/images/casestudy/Events/Casestudy3.jpg',
-    cardAlt: '',
+    cardAlt: 'Engineers performing 3D laser metrology scanning on a precision part',
   },
   {
     slug: 'motability-scheme-live-digital-event-ecosystem',
-    title: 'Motability Scheme Live – Digital Event Ecosystem',
-    cardImage:
-      '/images/casestudy/Events/Casestudy4.jpg',
-    cardAlt: 'Someone using a laptop to register for event tickets for Motability Scheme Live',
+    title: 'DIEMEX Press Tools & Stamping Exhibitor Showcase',
+    cardImage: '/images/casestudy/Events/Casestudy4.jpg',
+    cardAlt: 'DIEMEX automotive stamping and press tools exhibition booth',
   },
   {
-    slug: 'fitness-fest-expo',
-    title: 'Fitness Fest Expo – Community & Brand Festival',
+    slug: 'mid-year-executive-seminar',
+    title: 'IndiaMetExpo & DIEMEX Executive Industry Seminar',
     cardImage: '/images/casestudy/Events/Casestudy5.jpg',
-    cardAlt: 'Fitness Fest Expo Community and Brand Festival',
+    cardAlt: 'Industry leaders attending an executive seminar at IndiaMetExpo and DIEMEX',
   },
   {
     slug: 'sibos-food-hall-closing-event',
-    title: 'Sibos Food Hall & Closing Event',
+    title: 'DIEMEX & IndiaMetExpo Industry Leadership Panel',
     cardImage: '/images/casestudy/Events/Casestudy6.jpg',
-    cardAlt: 'Sibos closing event',
-  },
-  {
-    slug: 'austral-uk-press-launch',
-    title: 'Renault Group Press Launch',
-    cardImage: '/images/casestudy/Events/Casestudy7.jpg',
-    cardAlt: 'Renault Group Press Launch',
+    cardAlt: 'Speakers on stage during the DIEMEX and IndiaMetExpo leadership panel',
   },
   {
     slug: 'audi-pro-track-and-graduation',
-    title: 'Audi Pro Track and Graduation',
+    title: 'Fitness Fest Expo – Equipment, Workouts & Brand Activation',
+    cardImage: '/images/casestudy/Events/Casestudy7.jpg',
+    cardAlt: 'Fitness Fest exhibition hall live workout and brand activation zone',
+  },
+  {
+    slug: 'austral-uk-press-launch',
+    title: 'DIEMEX Flagship Exhibitor Launch & Networking Stage',
     cardImage: '/images/casestudy/Events/Casestudy8.jpg',
-    cardAlt: 'Audi Pro Track and Graduation',
+    cardAlt: 'DIEMEX central pavilion stage and exhibitor networking lounge',
   },
 ];
 

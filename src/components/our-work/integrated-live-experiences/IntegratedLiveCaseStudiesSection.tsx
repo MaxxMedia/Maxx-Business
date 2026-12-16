@@ -30,10 +30,10 @@ const INTEGRATED_LIVE_CASE_STUDIES = [
     cardAlt: 'MetrologyUpdate.com Precision Measurement Media',
   },
   {
-    slug: 'fitness-fest-expo',
-    title: 'Fitness Fest Expo – Community & Brand Festival',
+    slug: 'diemex-robotics-automation-media',
+    title: 'DIEMEX Robotics & Smart Manufacturing Media',
     cardImage: '/images/casestudy/Indusrtial Media/Casestudy5.jpg',
-    cardAlt: 'Fitness Fest Expo Community and Brand Festival',
+    cardAlt: 'DIEMEX Robotics and Smart Manufacturing Industrial Media',
   },
   {
     slug: 'maxx-industrial-print-magazines',

@@ -22,10 +22,10 @@ const SPONSORSHIP_CASE_STUDIES = [
     cardAlt: 'IndiaMetExpo Conference and Stage Sponsorship',
   },
   {
-    slug: 'fitness-fest-brand-partnership',
-    title: 'Fitness Fest & Industrial Media Brand Partnerships',
+    slug: 'indiametexpo-brand-partnerships',
+    title: 'IndiaMetExpo & Industrial Media Brand Partnerships',
     cardImage: '/images/casestudy/sponsorship/Casestudy4.jpg',
-    cardAlt: 'Fitness Fest and Media Brand Partnerships',
+    cardAlt: 'IndiaMetExpo Exhibition Booth and Brand Partnerships',
   },
 ];
 

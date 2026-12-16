@@ -91,7 +91,12 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/portfolio/later-life-lending-summit-sponsorship",
-        destination: "/portfolio/fitness-fest-brand-partnership",
+        destination: "/portfolio/indiametexpo-brand-partnerships",
+        permanent: true,
+      },
+      {
+        source: "/portfolio/fitness-fest-brand-partnership",
+        destination: "/portfolio/indiametexpo-brand-partnerships",
         permanent: true,
       },
       {
