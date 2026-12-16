@@ -3,25 +3,18 @@ import HeroBanner from '@/components/blocks/HeroBanner';
 import BlogListingBlock, { NewsletterSubscribePanel } from '@/components/blocks/BlogListingBlock';
 import { fetchFeaturedNewsPost, fetchNewsCategories, fetchNewsPosts } from '@/lib/api';
 import NewsBackendNotice from '@/app/news/_components/NewsBackendNotice';
+import { buildPageMetadata } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
 
-export const metadata: Metadata = {
-  title: 'News & Insights | Maxx Business Media',
+export const metadata: Metadata = buildPageMetadata({
+  title: 'News & Insights | DIEMEX, IndiaMetExpo & Fitness Fest | Maxx Business Media',
   description:
     'Latest news, industry insights, and announcements from Maxx Business Media — covering DIEMEX, IndiaMetExpo, Fitness Fest, ToolingTrends.com, and MetrologyUpdate.com.',
-  openGraph: {
-    title: 'News & Insights | Maxx Business Media',
-    description:
-      'Latest news, industry insights, and announcements from Maxx Business Media — covering DIEMEX, IndiaMetExpo, Fitness Fest, ToolingTrends.com, and MetrologyUpdate.com.',
-    url: '/news',
-  },
-  twitter: {
-    title: 'News & Insights | Maxx Business Media',
-    description:
-      'Industry updates, event announcements, and manufacturing insights from Maxx Business Media.',
-  },
-};
+  path: '/news',
+  image: '/images/headder/news.jpg',
+  imageAlt: 'Maxx Business Media news and insights',
+});
 
 export default async function NewsPage() {
   const [featuredRes, categoriesRes] = await Promise.all([

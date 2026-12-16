@@ -65,9 +65,9 @@ const CONFERENCE_FAQ_ITEMS: FaqItem[] = [
     question: 'Does Maxx Business Media organise consumer events and festivals?',
     answer: (
       <p>
-        Yes. In addition to B2B exhibitions and conferences, we organise consumer-focused events such
-        as fitness festivals, food festivals, dog shows and lifestyle events that bring brands and
-        communities together.
+        Yes. In addition to B2B exhibitions and conferences, we organise live public and corporate
+        events including Fitness Fest Expo, corporate awards nights and brand activations that bring
+        brands and communities together.
       </p>
     ),
   },

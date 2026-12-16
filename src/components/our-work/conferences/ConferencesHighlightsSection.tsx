@@ -19,25 +19,25 @@ export default function ConferencesHighlightsSection() {
       </h3>
       <ul>
         <li>
-          <p>Exhibition planning, strategy and professional trade show management</p>
+          <p>Conference concept development, agenda strategy and programme curation</p>
         </li>
         <li>
-          <p>Conference, summit and industry forum organisation</p>
+          <p>Technical speaker acquisition, keynote management and panel moderation</p>
         </li>
         <li>
-          <p>Exhibitor acquisition, stall booking and exhibitor management</p>
+          <p>Delegate registration, VIP invitation management and audience development</p>
         </li>
         <li>
-          <p>Sponsorship development, brand partnerships and activation</p>
+          <p>OEM buyer-seller forums, leadership roundtables and B2B networking sessions</p>
         </li>
         <li>
-          <p>Visitor promotion, audience development and digital marketing</p>
+          <p>Stage production, audio-visual coordination and onsite conference operations</p>
         </li>
         <li>
-          <p>Industry networking, B2B meetings and business matchmaking</p>
+          <p>Conference stage sponsorship, knowledge partner branding and live activations</p>
         </li>
         <li>
-          <p>Consumer exhibitions, fitness festivals, food festivals and dog shows</p>
+          <p>Post-event delegate analytics, outcome reporting and editorial coverage</p>
         </li>
       </ul>
     </TwoColumnContentMedia>

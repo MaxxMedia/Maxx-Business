@@ -28,7 +28,7 @@ export default function EventsRelatedProjectsSection() {
       id="block-696a1708e55fc"
       backgroundColor="#1e1a27"
       introTitle="Related case studies"
-      introDescription="It’s our simple passion and purpose and along with our niche, connecting people and brands, it keeps us focused on what we are all about."
+      introDescription="Explore how Maxx Business Media brings communities, athletes, and corporate audiences together through Fitness Fest Expo, executive programmes, and live brand experiences."
       cards={RELATED_EVENTS_PROJECTS}
     />
   );

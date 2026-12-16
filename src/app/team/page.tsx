@@ -2,25 +2,18 @@ import type { Metadata } from 'next';
 import HeroBanner from '@/components/blocks/HeroBanner';
 import TeamPageView from '@/components/team/TeamPageView';
 import { fetchTeamMembers } from '@/lib/api';
+import { buildPageMetadata } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
 
-export const metadata: Metadata = {
-  title: 'Our Team | Maxx Business Media',
+export const metadata: Metadata = buildPageMetadata({
+  title: 'Our Team | Leadership & Event Specialists | Maxx Business Media',
   description:
     'Meet the leadership, exhibition directors, conference producers, and industrial media specialists behind Maxx Business Media, DIEMEX, IndiaMetExpo, and Fitness Fest.',
-  openGraph: {
-    title: 'Our Team | Maxx Business Media',
-    description:
-      'Meet the leadership, exhibition directors, conference producers, and industrial media specialists behind Maxx Business Media, DIEMEX, IndiaMetExpo, and Fitness Fest.',
-    url: '/team',
-  },
-  twitter: {
-    title: 'Our Team | Maxx Business Media',
-    description:
-      'Meet the leadership and specialists behind Maxx Business Media exhibitions, conferences, and industrial publishing.',
-  },
-};
+  path: '/team',
+  image: '/images/team/teamwork.jpeg',
+  imageAlt: 'Maxx Business Media team',
+});
 
 export default async function TeamPage() {
   const teamRes = await fetchTeamMembers();

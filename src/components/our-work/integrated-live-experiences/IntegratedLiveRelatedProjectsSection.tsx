@@ -28,7 +28,7 @@ export default function IntegratedLiveRelatedProjectsSection() {
       id="block-696a1708e55fc"
       backgroundColor="#1e1a27"
       introTitle="Related case studies"
-      introDescription="It’s our simple passion and purpose and along with our niche, connecting people and brands, it keeps us focused on what we are all about."
+      introDescription="Explore how Maxx Business Media connects manufacturing buyers, engineers, and brands through ToolingTrends.com, MetrologyUpdate.com, DIEMEX, and our industrial media platforms."
       cards={RELATED_INTEGRATED_LIVE_PROJECTS}
     />
   );

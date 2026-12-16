@@ -10,26 +10,16 @@ import {
   IntegratedLiveRelatedProjectsSection,
   IntegratedLiveWhyChooseSection,
 } from '@/components/our-work/integrated-live-experiences';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'Industrial Media & Publishing | Maxx Business Media',
+export const metadata: Metadata = buildPageMetadata({
+  title: 'Industrial Media & Publishing (ToolingTrends & MetrologyUpdate) | Maxx Business Media',
   description:
     'B2B industrial publishing, print and digital magazines, and industry portals including ToolingTrends.com and MetrologyUpdate.com by Maxx Business Media.',
-  openGraph: {
-    title: 'Industrial Media & Publishing | Maxx Business Media',
-    description:
-      'B2B industrial publishing, print and digital magazines, and portals including ToolingTrends.com and MetrologyUpdate.com.',
-    url: '/our-work/integrated-live-experiences',
-    images: [{ url: '/images/headder/Industral.jpg', alt: 'Maxx Business Media Industrial Media and Publishing' }],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Industrial Media & Publishing | Maxx Business Media',
-    description:
-      'B2B industrial media, print magazines, ToolingTrends.com, and MetrologyUpdate.com by Maxx Business Media.',
-    images: ['/images/headder/Industral.jpg'],
-  },
-};
+  path: '/our-work/integrated-live-experiences',
+  image: '/images/headder/Industral.jpg',
+  imageAlt: 'Maxx Business Media Industrial Media and Publishing',
+});
 
 export default function OurWorkIntegratedLiveExperiencesPage() {
   return (

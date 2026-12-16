@@ -22,7 +22,7 @@ export const HOME_HERO: HeroBannerProps = {
 export const HOME_SERVICES: ScrollServiceCard[] = [
   {
     title: 'Exhibitions & Trade Shows',
-    href: '/our-work/integrated-live-experiences',
+    href: '/our-work/professional-exhibition-organisers',
     description: [
       {
         type: 'p',
@@ -32,7 +32,7 @@ export const HOME_SERVICES: ScrollServiceCard[] = [
       },
     ],
     ctaLabel: 'Learn more',
-    ctaHref: '/our-work/integrated-live-experiences',
+    ctaHref: '/our-work/professional-exhibition-organisers',
     imageSrc: '/wp-content/uploads/2026/Exhibitions/Exhibitions and Trade Shows.webp',
     imageAlt: 'DIEMEX and IndiaMetExpo exhibition and trade show floor',
     imageWidth: '2072',
@@ -57,20 +57,20 @@ export const HOME_SERVICES: ScrollServiceCard[] = [
     imageHeight: '1596',
   },
   {
-    title: 'Industry Networking & Business Forums',
-    href: '/our-work/professional-exhibition-organisers',
+    title: 'Industrial Media & Publishing',
+    href: '/our-work/integrated-live-experiences',
     description: [
       {
         type: 'p',
         children: [
-          'We create opportunities for meaningful business connections through industry networking events, B2B meetings and business forums. By bringing manufacturers, suppliers, technology providers and decision-makers together, we encourage collaboration, strengthen industry relationships and open doors to new business opportunities.',
+          'Through ToolingTrends.com, MetrologyUpdate.com, Maxx Industrial Magazines and exhibition show dailies, we connect print, digital and live trade show ecosystems across manufacturing, engineering, tooling and precision metrology. By uniting authoritative editorial coverage, product spotlights and targeted B2B campaigns, we help businesses strengthen visibility and reach decision-makers year-round.',
         ],
       },
     ],
     ctaLabel: 'Learn more',
-    ctaHref: '/our-work/professional-exhibition-organisers',
+    ctaHref: '/our-work/integrated-live-experiences',
     imageSrc: '/wp-content/uploads/2026/Networking/Business Forum.webp',
-    imageAlt: 'Maxx Business Media B2B industry networking and business forum',
+    imageAlt: 'Maxx Business Media industrial media, ToolingTrends.com and MetrologyUpdate.com publishing',
     imageWidth: '2072',
     imageHeight: '1596',
   },
@@ -81,7 +81,7 @@ export const HOME_SERVICES: ScrollServiceCard[] = [
       {
         type: 'p',
         children: [
-          'We create and organise engaging public events and consumer-focused festivals that bring communities, brands and enthusiasts together. From fitness festivals and food festivals to pet exhibitions, dog shows and lifestyle events, we deliver exciting experiences that promote participation, entertainment, brand engagement and community connections.',
+          'We create and organise engaging live events, corporate programmes and public festivals that bring communities, brands and industry audiences together. From Fitness Fest Expo and functional training arenas to awards ceremonies, executive gatherings and brand activations, we deliver purposeful experiences that drive participation, brand engagement and lasting connections.',
         ],
       },
     ],

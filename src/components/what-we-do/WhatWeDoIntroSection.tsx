@@ -23,24 +23,25 @@ export default function WhatWeDoIntroSection() {
           <p>
             <strong>
               <span style={{ color: '#e6e6e7' }}>
-                Our service offerings are very diverse, but with an agile approach we are always
-                able to craft the right team of skills and personalities to meet the individual
-                needs of any client, brief or project.
+                Our service offerings span exhibitions, conferences, live events, sponsorships and
+                industrial media—and with an agile approach we assemble the right specialists to
+                meet the objectives of every exhibitor, sponsor, or programme brief.
               </span>{' '}
             </strong>
           </p>
           <p>
             <span style={{ color: '#e6e6e7' }}>
-              We take a consultative approach with our clients, developing strategies and creative
-              concepts resulting in the right connections that meet clear objectives. Measurable
-              results guaranteed.
+              We take a consultative approach with our partners, developing exhibition strategies,
+              technical programmes and media campaigns that create the right industry connections
+              with measurable results guaranteed.
             </span>
           </p>
           <p>
             <span style={{ color: '#e6e6e7' }}>
-              Our experienced project management team produces exceptional events, experiences and
-              exhibitions around the globe. We love what we do, and pride ourselves on our honesty
-              and the authenticity of our work, and we’re a fun bunch too!
+              Our experienced operations and editorial teams deliver trade exhibitions, conferences,
+              live festivals and B2B publishing platforms across India and international markets. We
+              take pride in our industry knowledge, transparency and the authenticity of every
+              partnership.
             </span>
           </p>
         </>

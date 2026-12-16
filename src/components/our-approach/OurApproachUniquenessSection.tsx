@@ -25,25 +25,27 @@ export default function OurApproachUniquenessSection() {
           <>
             <p>
               We are<span style={{ color: '#f2c418' }}>{' '}honest, transparent, curious</span>{' '}
-              – always asking how conferences, events and exhibits can be delivered at the next
-              level. Paired with our creative insight, strategic experience and faultless agility
-              and execution, the result is event excellence every time, built around you.
+              – always asking how exhibitions, conferences, live events and industrial media can be
+              delivered at the next level. Paired with our industry insight, strategic experience
+              and operational agility, the result is measurable commercial impact every time, built
+              around your objectives.
             </p>
             <p>
-              These are the three things that we feel make us unique, along with our promise to all
-              of our clients.
+              These are the core principles that define Maxx Business Media, alongside our
+              commitment to every exhibitor, sponsor, and partner.
             </p>
             <p>
-              We are not just about doing what we have been asked to do. Our clients value us for
-              our honesty and passion for doing what is right.
+              We go beyond routine event logistics. Industry partners value us for our integrity,
+              deep manufacturing and media understanding, and commitment to doing what creates real
+              business value.
             </p>
             <p>
-              They like that we question and challenge. That is how we get the right results, and
-              we guarantee that they are measurable.
+              We ask the right questions and challenge assumptions—because that is how we connect
+              the right buyers and decision-makers and deliver outcomes that can be measured.
             </p>
             <p>
               <span style={{ color: '#f2c418' }}>
-                It’s all backed up by our promise to our clients, measurable results guaranteed.
+                It’s all backed by our commitment to our partners: measurable results guaranteed.
               </span>
             </p>
           </>

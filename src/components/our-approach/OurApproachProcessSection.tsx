@@ -14,10 +14,11 @@ export default function OurApproachProcessSection() {
         </h2>
         <p className="text-center">
           This is our proven process. It’s how we work and applies to everything we do. This is what
-          you would experience from working with us. We pride ourselves on our professionalism, it’s
-          what reassures our clients and allows them to focus on their jobs, without worrying
-          whether their agency is going deliver to expectation. Our aim is to always deliver above
-          expectations, and any surprises are ones that will delight!
+          you would experience from working with us. We pride ourselves on our professionalism—it’s
+          what reassures our exhibitors, sponsors, and partners and allows them to focus on their
+          objectives, without worrying whether their event or media partner will deliver to
+          expectation. Our aim is to always deliver above expectations, with clarity and precision
+          at every stage.
         </p>
       </SingleColumnBlock>
       <ProcessStepsBlock backgroundColor="#262154" steps={OUR_APPROACH_PROCESS_STEPS} />

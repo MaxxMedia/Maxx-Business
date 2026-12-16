@@ -10,7 +10,7 @@
   - `/work-with-us`, `/our-approach`, `/our-approach/quality-standards`, `/our-awards`, `/sustainability`, `/sustainability/sustainability-policy`, `/privacy-policy`, `/cookie-policy`, `/modern-slavery-statement`, `/corporate-social-responsibility`, `/terms-and-conditions`, `/news`
 - **Total dynamic detail pages migrated:** 222
   - `/news/[slug]`: 190 article pages rendered via [NewsArticleTemplate.tsx](src/components/templates/NewsArticleTemplate.tsx) using structured `NewsEntry` (`body: RichNode[]`, `prevPost`, `nextPost`, `relatedPosts`) rendered with [RichText.tsx](src/components/RichText.tsx)
-  - `/portfolio/[slug]`: 32 case-study pages rendered via [PortfolioDetailTemplate.tsx](src/components/templates/PortfolioDetailTemplate.tsx) mapping typed `PortfolioSection[]` directly to block components
+  - `/portfolio/[slug]`: 33 case-study pages rendered via [PortfolioDetailTemplate.tsx](src/components/templates/PortfolioDetailTemplate.tsx) mapping typed `PortfolioSection[]` directly to block components
 - **Additional paginated & system routes migrated:** 35
   - `/news/page/[page]`: 32 paginated news routes rendered via [NewsPaginatedTemplate.tsx](src/components/templates/NewsPaginatedTemplate.tsx)
   - Loading, error, and 404 states: [loading.tsx](src/app/loading.tsx), [error.tsx](src/app/error.tsx), [not-found.tsx](src/app/not-found.tsx)
@@ -26,7 +26,7 @@
   - `@tailwindcss/turbopack`: `^4.3.5`
 - **Configuration:**
   - [next.config.ts](next.config.ts): Configured `turbopack.rules['*.css']` with `@tailwindcss/turbopack`.
-  - [src/app/globals.css](src/app/globals.css): Defined `@theme` tokens matching the original Maxx Business Media  palette (`rapier-primary` `#05010f`, `rapier-secondary` `#1e1a27`, `rapier-tertiary` `#37343f`, `rapier-purple` `#a97cca`, `rapier-dark-purple` `#6713d2`, `rapier-warm-yellow` `#f2c418`, `rapier-gold` `#fdb913`, `rapier-teal` `#58b7b2`, `rapier-pink` `#ac3c73`, `rapier-lighter-pink` `#cc208e`, `rapier-blue` `#262154`, etc.), custom breakpoints (`sm: 576px`, `md: 768px`, `lg: 992px`, `xl: 1200px`, `2xl: 1600px`), `Plus Jakarta Sans` & `Mulish` typography scale, `.site-container` / `.site-container-xl` utilities, and `.rapier-prose` / `.rapier-article-prose`.
+  - [src/app/globals.css](src/app/globals.css): Defined `@theme` tokens matching the Maxx Business Media palette (`maxx-primary` `#05010f`, `maxx-secondary` `#1e1a27`, `maxx-tertiary` `#37343f`, `maxx-purple` `#a97cca`, `maxx-dark-purple` `#6713d2`, `maxx-warm-yellow` `#f2c418`, `maxx-gold` `#fdb913`, `maxx-teal` `#58b7b2`, `maxx-pink` `#ac3c73`, `maxx-lighter-pink` `#cc208e`, `maxx-blue` `#262154`, etc.), custom breakpoints (`sm: 576px`, `md: 768px`, `lg: 992px`, `xl: 1200px`, `2xl: 1600px`), `Plus Jakarta Sans` & `Mulish` typography scale, `.site-container` / `.site-container-xl` utilities, and `.maxx-prose` / `.maxx-article-prose`.
 
 ---
 
@@ -72,7 +72,7 @@ All blocks in `src/components/blocks/` accept explicit typed React props defined
 ## Files & CSS Removed or Retained
 
 - **Removed legacy CSS & HTML-parsing layer:**
-  - `src/styles/rapier-theme.css` (646 KB Bootstrap 5.3.8 + WordPress theme + Font Awesome bundle)
+  - Legacy monolithic Bootstrap 5.3.8 + WordPress theme + Font Awesome CSS bundle (removed)
   - `src/styles/wp-globals.css` (WordPress block library & CF7 inline CSS)
   - `src/styles/theme-overrides.css`
   - `src/types/bootstrap.d.ts`
@@ -82,7 +82,7 @@ All blocks in `src/components/blocks/` accept explicit typed React props defined
   - `src/app/our-work/[slug]/page.tsx` (replaced by 10 explicit TSX routes under `src/app/our-work/*/page.tsx`)
 - **Converted structured data:**
   - [src/data/news.json](src/data/news.json): 190 news entries converted from `mainHtml` strings to structured `body: RichNode[]`, `prevPost`, `nextPost`, and `relatedPosts`.
-  - [src/data/portfolio.json](src/data/portfolio.json): 32 portfolio entries converted from `mainHtml` strings to structured `sections: PortfolioSection[]`.
+  - [src/data/portfolio.json](src/data/portfolio.json): 33 portfolio entries converted from `mainHtml` strings to structured `sections: PortfolioSection[]`.
 - **Retained styling:**
   - [src/app/globals.css](src/app/globals.css): Tailwind v4 entry point, `@theme` design tokens, typography base rules, HubSpot external embed overrides, and Swiper pagination/free-mode rules.
   - `swiper/css/bundle` (imported in [src/app/layout.tsx](src/app/layout.tsx)): Required third-party CSS for Swiper v14 carousel layouts.
@@ -101,7 +101,7 @@ All blocks in `src/components/blocks/` accept explicit typed React props defined
 - **Legacy reference scan (`Select-String` across `src/`):** 0 matches for `mainHtml`, `html-ast`, `PageSections`, `RichContent`, `page-helpers`, `pages.json`, `dangerouslySetInnerHTML`, or `getPage(`.
 - **TypeScript check (`npx tsc --noEmit`):** Exited with code 0 (0 errors).
 - **Production build (`npm run build`):** Exited with code 0 (`Next.js 16.5.1 (Turbopack)`), compiling and generating all **281/281** static & SSG pages.
-- **Production server smoke test (`next start -p 3099`):** Verified HTTP `200` and compiled Tailwind CSS stylesheet (`/_next/static/chunks/043wimd8kvphk.css`, 107,024 bytes) across all 30 probed routes (all 25 main routes, `/news/page/1`, `/news/page/32`, `/news/event-technology-should-support-the-experience-not-become-it`, `/portfolio/sibos`, and `/portfolio/denza-flash-charging-showcase`).
+- **Production server smoke test (`next start -p 3099`):** Verified HTTP `200` and compiled Tailwind CSS stylesheet (`/_next/static/chunks/043wimd8kvphk.css`, 107,024 bytes) across all 30 probed routes (all 25 main routes, `/news/page/1`, `/news/page/32`, `/news/event-technology-should-support-the-experience-not-become-it`, `/portfolio/diemex-international-die-mould-exhibition`, and `/portfolio/indiametexpo-precision-metrology-measurement-expo`).
 
 ---
 

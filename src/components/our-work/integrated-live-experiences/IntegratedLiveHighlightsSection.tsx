@@ -20,25 +20,25 @@ export default function IntegratedLiveHighlightsSection() {
       </h3>
       <ul>
         <li>
-          <p>Exhibition planning, strategy and professional trade show management</p>
+          <p>ToolingTrends.com digital portal for dies, moulds, cutting tools and precision tooling</p>
         </li>
         <li>
-          <p>Conference, summit and industry forum organisation</p>
+          <p>MetrologyUpdate.com coverage of CMMs, dimensional metrology and optical inspection</p>
         </li>
         <li>
-          <p>Exhibitor acquisition, stall booking and exhibitor management</p>
+          <p>Print and digital Maxx Industrial Magazines featuring technical articles and profiles</p>
         </li>
         <li>
-          <p>Sponsorship development, brand partnerships and activation</p>
+          <p>Official DIEMEX and IndiaMetExpo exhibition show dailies and floor directories</p>
         </li>
         <li>
-          <p>Visitor promotion, audience development and digital marketing</p>
+          <p>Product spotlights, sponsored editorial features and technology launch coverage</p>
         </li>
         <li>
-          <p>Industry networking, B2B meetings and business matchmaking</p>
+          <p>Targeted B2B email newsletters, digital banners and year-round lead campaigns</p>
         </li>
         <li>
-          <p>Consumer exhibitions, fitness festivals, food festivals and dog shows</p>
+          <p>Integrated media and exhibition packages connecting print, digital and live buyers</p>
         </li>
       </ul>
     </TwoColumnContentMedia>

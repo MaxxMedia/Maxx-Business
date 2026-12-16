@@ -10,23 +10,16 @@ import {
   HomeWhyMaxxSection,
   HomeWorkSection,
 } from '@/components/home';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: 'Maxx Business Media | Creating Powerful Business Connections',
   description:
     'Maxx Business Media delivers B2B trade exhibitions, industry conferences, live events, and industrial publishing across DIEMEX, IndiaMetExpo, Fitness Fest, ToolingTrends.com, and MetrologyUpdate.com.',
-  openGraph: {
-    title: 'Maxx Business Media | Creating Powerful Business Connections',
-    description:
-      'Maxx Business Media delivers B2B trade exhibitions, industry conferences, live events, and industrial publishing across DIEMEX, IndiaMetExpo, Fitness Fest, ToolingTrends.com, and MetrologyUpdate.com.',
-    url: '/',
-  },
-  twitter: {
-    title: 'Maxx Business Media | Creating Powerful Business Connections',
-    description:
-      'B2B trade exhibitions, conferences, and industrial publishing across DIEMEX, IndiaMetExpo, Fitness Fest, ToolingTrends.com, and MetrologyUpdate.com.',
-  },
-};
+  path: '/',
+  twitterDescription:
+    'B2B trade exhibitions, conferences, and industrial publishing across DIEMEX, IndiaMetExpo, Fitness Fest, ToolingTrends.com, and MetrologyUpdate.com.',
+});
 
 export default function HomePage() {
   return (

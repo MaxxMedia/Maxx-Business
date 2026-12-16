@@ -5,26 +5,16 @@ import {
   PharmaceuticalHeroSection,
   PharmaceuticalServicesSection,
 } from '@/components/our-work/pharmaceutical';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: 'Medical & Pharma Tooling & Metrology Exhibitions | Maxx Business Media',
   description:
     'Medical device manufacturing, pharmaceutical packaging moulds, cleanroom injection tooling, and optical inspection showcases at DIEMEX and IndiaMetExpo.',
-  openGraph: {
-    title: 'Medical & Pharma Tooling & Metrology Exhibitions | Maxx Business Media',
-    description:
-      'Medical device tooling, pharma packaging moulds, and precision optical inspection at DIEMEX and IndiaMetExpo.',
-    url: '/our-work/pharmaceutical',
-    images: [{ url: '/images/headder/Industral.jpg', alt: 'Medical and Pharma Tooling Exhibitions' }],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Medical & Pharma Tooling & Metrology Exhibitions | Maxx Business Media',
-    description:
-      'Medical device manufacturing, cleanroom moulds, and precision inspection showcases at DIEMEX and IndiaMetExpo.',
-    images: ['/images/headder/Industral.jpg'],
-  },
-};
+  path: '/our-work/pharmaceutical',
+  image: '/images/headder/Industral.jpg',
+  imageAlt: 'Medical and Pharma Tooling Exhibitions',
+});
 
 export default function OurWorkPharmaceuticalPage() {
   return (

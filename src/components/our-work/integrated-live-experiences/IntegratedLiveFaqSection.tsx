@@ -2,51 +2,56 @@ import FaqAccordionBlock, { type FaqItem } from '@/components/blocks/FaqAccordio
 
 const INTEGRATED_LIVE_FAQ_ITEMS: FaqItem[] = [
   {
-    question: 'What is an integrated live experience?',
+    question: 'What is Maxx Business Media’s Industrial Media & Publishing division?',
     answer: (
       <p>
-        An integrated live experience combines strategy, creative, production, technology and event
-        delivery into a single connected programme. By bringing these disciplines together,
-        organisations can create seamless attendee journeys that deliver stronger engagement and
-        measurable business outcomes.
+        Our Industrial Media &amp; Publishing division connects manufacturing, engineering, tooling,
+        and metrology communities year-round through specialised digital portals, print and digital
+        magazines, and exhibition show dailies. By integrating ToolingTrends.com,
+        MetrologyUpdate.com, and Maxx Industrial Magazines with DIEMEX and IndiaMetExpo, we deliver
+        authoritative B2B editorial and targeted industry reach.
       </p>
     ),
   },
   {
-    question: 'What services are included in integrated live experience delivery?',
+    question: 'Which sectors do ToolingTrends.com and MetrologyUpdate.com cover?',
     answer: (
       <p>
-        Our integrated live experience services include event strategy, creative design, production,
-        registration, event technology, delegate communications, exhibition management, logistics,
-        sustainability reporting and post-event analysis.
+        ToolingTrends.com covers dies and moulds, cutting tools, tool holders, jigs and fixtures,
+        precision tooling, and advanced manufacturing technologies. MetrologyUpdate.com focuses on
+        coordinate measuring machines, dimensional metrology, precision measurement, optical
+        inspection, calibration, and industrial quality assurance systems.
       </p>
     ),
   },
   {
-    question: 'Can Maxx Business Media manage large-scale international live experiences?',
+    question: 'What publishing and promotional formats does Maxx Business Media offer?',
     answer: (
       <p>
-        Yes. We deliver complex multi-day, multi-venue and international programmes, supported by a
-        global supplier network and experienced project teams.
+        We offer technical articles, company profiles, product spotlights, digital banner
+        advertising, targeted B2B email newsletters, sponsored editorial features, print and digital
+        editions of Maxx Industrial Magazines, and official show dailies published across DIEMEX and
+        IndiaMetExpo.
       </p>
     ),
   },
   {
-    question: 'How does Maxx Business Media measure the success of a live experience?',
+    question: 'How does Maxx Business Media measure media and campaign performance?',
     answer: (
       <p>
-        We measure attendee engagement, participation, lead generation, sustainability performance,
-        audience satisfaction and business outcomes, providing detailed post-event reporting and
-        recommendations.
+        We track audience reach, article and product spotlight engagement, newsletter clicks,
+        advertiser lead enquiries, and exhibition-linked campaign visibility, providing clear
+        reporting and insights to help B2B brands evaluate commercial impact.
       </p>
     ),
   },
   {
-    question: 'Can Industrial Media & Publishing include digital and hybrid elements?',
+    question: 'How do Industrial Media & Publishing connect with DIEMEX and IndiaMetExpo?',
     answer: (
       <p>
-        Yes. We combine physical events with digital platforms, event apps, live streaming, audience
-        engagement tools and data analytics to extend reach and support engagement.
+        Our publications and digital portals operate hand-in-hand with DIEMEX and IndiaMetExpo,
+        building pre-show awareness, capturing live on-floor product launches and interviews in show
+        dailies, and sustaining post-show buyer engagement throughout the year.
       </p>
     ),
   },
@@ -54,41 +59,39 @@ const INTEGRATED_LIVE_FAQ_ITEMS: FaqItem[] = [
     question: 'Why choose Maxx Business Media for Industrial Media & Publishing?',
     answer: (
       <p>
-        Clients choose Maxx Business Media because we bring strategy, creativity, technology and
-        delivery together under one team, ensuring consistency, efficiency and measurable results.
+        B2B manufacturers and technology providers choose Maxx Business Media because we unite
+        specialised industrial editorial, verified manufacturing audiences, digital promotion, and
+        live trade exhibition ecosystems under one dedicated team.
       </p>
     ),
   },
   {
-    question:
-      'How does Maxx Business Media manage an integrated live experience from brief to delivery?',
+    question: 'Can companies feature product launches and technical case studies?',
     answer: (
       <p>
-        We bring strategy, creative, production, technology and logistics together within one
-        coordinated project team. This creates clear accountability, consistent decision-making and
-        a connected attendee journey from initial planning through to post-event evaluation.
+        Yes. Exhibitors, sponsors, and industrial brands can showcase new machine tools, tooling
+        innovations, metrology equipment, and application case studies across ToolingTrends.com,
+        MetrologyUpdate.com, Maxx Industrial Magazines, and our targeted newsletters.
       </p>
     ),
   },
   {
-    question: 'How do Industrial Media & Publishing improve audience engagement?',
+    question: 'How do Maxx Business Media’s platforms support B2B lead generation?',
     answer: (
       <p>
-        Industrial Media &amp; Publishing create connected journeys across every touchpoint, helping
-        audiences engage more deeply with content, brands and experiences before, during and after
-        the event.
+        By placing your brand in front of procurement heads, toolroom engineers, quality managers,
+        OEM buyers, and plant decision-makers across search-indexed portals, newsletters, and print
+        magazines, our media channels drive qualified visibility and direct business enquiries.
       </p>
     ),
   },
   {
-    question: 'How does Maxx Business Media’s audience-first approach shape Industrial Media & Publishing?',
+    question: 'How does Maxx Business Media’s industry-focused approach shape our publishing?',
     answer: (
       <p>
-        Our audience- and industry-focused approach starts with what manufacturing professionals,
-        buyers, and partners need to explore, evaluate, and act on, then connects editorial content,
-        digital portals, and live trade show programmes around that journey. This ensures every
-        touchpoint works together with purpose, creating B2B media and exhibition experiences that
-        deliver measurable commercial value.
+        Our audience-first editorial approach starts with what manufacturing engineers, buyers, and
+        partners need to evaluate and adopt, connecting technical reporting, digital portals, and
+        live trade show programmes into one cohesive B2B ecosystem.
       </p>
     ),
   },

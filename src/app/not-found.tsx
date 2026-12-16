@@ -1,5 +1,30 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
+import { DEFAULT_OG_IMAGE, SITE_NAME } from '@/lib/seo';
 import { PORTFOLIO } from '@/lib/site-data';
+
+export const metadata: Metadata = {
+  title: 'Page Not Found | Maxx Business Media',
+  description: 'The requested page could not be found on Maxx Business Media.',
+  robots: {
+    index: false,
+    follow: false,
+  },
+  openGraph: {
+    type: 'website',
+    siteName: SITE_NAME,
+    locale: 'en_IN',
+    title: 'Page Not Found | Maxx Business Media',
+    description: 'The requested page could not be found on Maxx Business Media.',
+    images: [DEFAULT_OG_IMAGE],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Page Not Found | Maxx Business Media',
+    description: 'The requested page could not be found on Maxx Business Media.',
+    images: [DEFAULT_OG_IMAGE.url],
+  },
+};
 
 export default function NotFound() {
   const featured = PORTFOLIO.slice(0, 3);

@@ -8,23 +8,16 @@ import {
   OurApproachUniquenessSection,
   OurApproachValuesSection,
 } from '@/components/our-approach';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'Our Approach | Maxx Business Media - What Makes Us Unique?',
+export const metadata: Metadata = buildPageMetadata({
+  title: 'Our Approach | Six-Stage Event & Media Delivery | Maxx Business Media',
   description:
     'Explore how Maxx Business Media delivers measurable exhibition, conference, and media results across DIEMEX, IndiaMetExpo, and Fitness Fest through a proven six-stage process.',
-  openGraph: {
-    title: 'Our Approach | Maxx Business Media - What Makes Us Unique?',
-    description:
-      'Explore how Maxx Business Media delivers measurable exhibition, conference, and media results through our six-stage process and core delivery values.',
-    url: '/our-approach',
-  },
-  twitter: {
-    title: 'Our Approach | Maxx Business Media',
-    description:
-      'Discover how Maxx Business Media delivers measurable results across exhibitions, conferences, and B2B media.',
-  },
-};
+  path: '/our-approach',
+  image: '/images/headder/Ourapproach.jpg',
+  imageAlt: 'Our Approach at Maxx Business Media',
+});
 
 export default function OurApproachPage() {
   return (

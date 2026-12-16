@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import NewsArticleTemplate from '@/components/templates/NewsArticleTemplate';
 import { fetchNewsPostBySlug } from '@/lib/api';
 import NewsBackendNotice from '@/app/news/_components/NewsBackendNotice';
+import { buildPageMetadata } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
 
@@ -13,42 +14,34 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const res = await fetchNewsPostBySlug(slug);
+
   if (res.backendUnavailable || !res.data) {
-    return {
-      title: 'News | Maxx Business Media',
+    const isMissing = !res.data && !res.backendUnavailable;
+    return buildPageMetadata({
+      title: 'Article | News & Insights - Maxx Business Media',
       description:
         'Read industry insights and event updates from Maxx Business Media, DIEMEX, IndiaMetExpo, and Fitness Fest.',
-      openGraph: {
-        title: 'News | Maxx Business Media',
-        description:
-          'Read industry insights and event updates from Maxx Business Media, DIEMEX, IndiaMetExpo, and Fitness Fest.',
-        url: `/news/${slug}`,
-      },
-      twitter: {
-        title: 'News | Maxx Business Media',
-        description:
-          'Read industry insights and event updates from Maxx Business Media.',
-      },
-    };
+      path: `/news/${slug}`,
+      image: '/images/headder/news.jpg',
+      imageAlt: 'Maxx Business Media news and insights',
+      ...(isMissing ? { robots: { index: false, follow: false } } : {}),
+    });
   }
+
   const title = res.data.metaTitle || `${res.data.title} | Maxx Business Media`;
-  const description = res.data.description || res.data.excerpt || undefined;
-  return {
+  const description =
+    res.data.description?.trim() ||
+    res.data.excerpt?.trim() ||
+    `Read "${res.data.title}" — industry insights and event updates from Maxx Business Media across DIEMEX, IndiaMetExpo, and Fitness Fest.`;
+
+  return buildPageMetadata({
     title,
     description,
-    openGraph: {
-      type: 'article',
-      title,
-      description,
-      url: `/news/${slug}`,
-      ...(res.data.image ? { images: [{ url: res.data.image, alt: res.data.title }] } : {}),
-    },
-    twitter: {
-      title,
-      description,
-      ...(res.data.image ? { images: [res.data.image] } : {}),
-    },
-  };
+    path: `/news/${slug}`,
+    type: 'article',
+    image: res.data.image || '/images/headder/news.jpg',
+    imageAlt: res.data.title,
+  });
 }
 
 export default async function NewsArticlePage({

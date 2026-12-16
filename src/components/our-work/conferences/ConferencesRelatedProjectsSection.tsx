@@ -28,7 +28,7 @@ export default function ConferencesRelatedProjectsSection() {
       id="block-696a1708e55fc"
       backgroundColor="#1e1a27"
       introTitle="Related case studies"
-      introDescription="It’s our simple passion and purpose and along with our niche, connecting people and brands, it keeps us focused on what we are all about."
+      introDescription="Explore how Maxx Business Media connects industry leaders, technical speakers, and decision-makers across DIEMEX, IndiaMetExpo, Fitness Fest, and specialised B2B forums."
       cards={RELATED_CONFERENCE_PROJECTS}
     />
   );

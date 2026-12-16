@@ -19,25 +19,25 @@ export default function ExhibitionsHighlightsSection() {
       </h3>
       <ul>
         <li>
-          <p>Exhibition planning, strategy and professional trade show management</p>
+          <p>B2B trade exhibition planning, floor-plan strategy and venue management</p>
         </li>
         <li>
-          <p>Conference, summit and industry forum organisation</p>
+          <p>DIEMEX and IndiaMetExpo exhibitor acquisition, stall booking and pavilion curation</p>
         </li>
         <li>
-          <p>Exhibitor acquisition, stall booking and exhibitor management</p>
+          <p>Targeted trade visitor promotion, buyer delegation outreach and digital marketing</p>
         </li>
         <li>
-          <p>Sponsorship development, brand partnerships and activation</p>
+          <p>Co-located technical conferences, seminars and live machinery demonstrations</p>
         </li>
         <li>
-          <p>Visitor promotion, audience development and digital marketing</p>
+          <p>Sponsorship development, venue branding and on-floor brand activations</p>
         </li>
         <li>
-          <p>Industry networking, B2B meetings and business matchmaking</p>
+          <p>Structured B2B buyer-seller matchmaking and industry association partnerships</p>
         </li>
         <li>
-          <p>Consumer exhibitions, fitness festivals, food festivals and dog shows</p>
+          <p>End-to-end exhibitor coordination, show operations and year-round media integration</p>
         </li>
       </ul>
     </TwoColumnContentMedia>

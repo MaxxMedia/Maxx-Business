@@ -4,6 +4,7 @@ import HeroBanner from '@/components/blocks/HeroBanner';
 import NewsPaginatedTemplate from '@/components/templates/NewsPaginatedTemplate';
 import { fetchNewsPosts } from '@/lib/api';
 import NewsBackendNotice from '@/app/news/_components/NewsBackendNotice';
+import { buildPageMetadata } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
 
@@ -15,22 +16,17 @@ export async function generateMetadata({
   params: Promise<{ page: string }>;
 }): Promise<Metadata> {
   const { page } = await params;
-  return {
+  const pageNum = Number.parseInt(page, 10);
+  const isValidPage = Number.isFinite(pageNum) && pageNum >= 1 && String(pageNum) === page;
+
+  return buildPageMetadata({
     title: `News & Insights – Page ${page} | Maxx Business Media`,
-    description:
-      'Browse industrial exhibition updates, manufacturing insights, and event highlights from Maxx Business Media, DIEMEX, IndiaMetExpo, and Fitness Fest.',
-    openGraph: {
-      title: `News & Insights – Page ${page} | Maxx Business Media`,
-      description:
-        'Browse industrial exhibition updates, manufacturing insights, and event highlights from Maxx Business Media, DIEMEX, IndiaMetExpo, and Fitness Fest.',
-      url: `/news/page/${page}`,
-    },
-    twitter: {
-      title: `News & Insights – Page ${page} | Maxx Business Media`,
-      description:
-        'Industrial exhibition updates, manufacturing insights, and event highlights from Maxx Business Media.',
-    },
-  };
+    description: `Browse page ${page} of industrial exhibition updates, manufacturing insights, and event highlights from Maxx Business Media, DIEMEX, IndiaMetExpo, and Fitness Fest.`,
+    path: `/news/page/${page}`,
+    image: '/images/headder/news.jpg',
+    imageAlt: `Maxx Business Media news and insights page ${page}`,
+    ...(!isValidPage ? { robots: { index: false, follow: false } } : {}),
+  });
 }
 
 export default async function NewsPaginatedPage({

@@ -37,7 +37,7 @@ export default function EventsHighlightsSection() {
           <p>Industry networking, B2B meetings and business matchmaking</p>
         </li>
         <li>
-          <p>Consumer exhibitions, fitness festivals, food festivals and dog shows</p>
+          <p>Fitness Fest Expo, functional training arenas, brand activations and corporate galas</p>
         </li>
       </ul>
     </TwoColumnContentMedia>

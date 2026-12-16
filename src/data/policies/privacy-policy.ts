@@ -42,7 +42,7 @@ export const PRIVACY_POLICY_DATA: PolicyPageData = {
         ' and',
         spanColor('#ffffff', NBSP),
         link('/cookie-policy', [spanColor('#ffffff', 'Cookie Policy')]),
-        `), may be amended from time to time by updates on this page, sets out the basis on which any personal data we collect from you, or that you provide to us, will be processed by us, as${NBSP}data controller${NBSP}and a${NBSP}data processor. Please read the following carefully to understand our views and practices regarding your personal data and how we will treat it.`
+        `), may be amended from time to time by updates on this page, sets out the basis on which any personal data we collect from you, or that you provide to us, will be processed by us, as${NBSP}a${NBSP}Data Fiduciary${NBSP}and${NBSP}Data Processor. Please read the following carefully to understand our views and practices regarding your personal data and how we will treat it.`
       ),
       heading(2, spanColor('#ffffff', 'What this Privacy Statement covers')),
       p(
@@ -65,7 +65,7 @@ export const PRIVACY_POLICY_DATA: PolicyPageData = {
         ['Email us'],
         ['Work with us as a customer, supplier or employee'],
         [
-          'Exhibit at an event where we are appointed to organise and / or manage operations and “official contractor” services',
+          'Exhibit at an event where we are appointed to organise and / or manage operations and event management and exhibitor coordination services',
         ],
         [
           'Sign-up to participate / attend an event where we are appointed to manage the registration process',
@@ -99,7 +99,7 @@ export const PRIVACY_POLICY_DATA: PolicyPageData = {
       ),
       p(
         spanColor('#e6e6e7', '(e) IP Addresses and Cookies.'),
-        ' We may collect information about your computer, including where available your IP address, operating system and browser type, for system administration. This is statistical data about our users’ browsing actions and patterns, and does not identify any individual. For the same reason, we may obtain information about your general internet usage by using a cookie file which is stored on the hard drive of your computer.',
+        ' We may collect information about your computer, including where available your IP address, operating system and browser type, for system administration. This is statistical data about our users’ browsing actions and patterns, and does not identify any individual. For the same reason, we may obtain information about your general internet usage by using a cookie file which is stored on your device.',
         br(),
         ' You can view our full ',
         spanColor('#ffffff', link('/cookie-policy', ['cookie policy']), '.'),
@@ -134,7 +134,7 @@ export const PRIVACY_POLICY_DATA: PolicyPageData = {
         ' if you have a question about how we use your personal data or the basis on which it is processed.'
       ),
       p(
-        'Please note that at the time you contact us, it may be the case that we no longer process, hold or store your personal information/data as data processor, in which case we would advise you of this and the need to contact the data controller.'
+        'Please note that at the time you contact us, it may be the case that we no longer process, hold or store your personal information/data as Data Processor, in which case we would advise you of this and the need to contact the Data Fiduciary.'
       ),
       heading(2, spanColor('#ffffff', 'Disclosure of this information')),
       p('We may disclose your personal information to third parties:'),
@@ -205,7 +205,7 @@ export const PRIVACY_POLICY_DATA: PolicyPageData = {
       p('Details of retention periods for different aspects of your personal data are available upon request from us.'),
       heading(2, spanColor('#ffffff', 'Confidentiality and Security')),
       p(
-        `We use physical, electronic, and procedural safeguards to protect personal information – Our IT arrangements aspire to “Data Protection by Design” and should be able to detect a significant data breach. Where such a breach could result in discrimination, damage to reputation, financial loss, loss of confidentiality or any other significant economic or social disadvantage we will notify the relevant person, client or authority as required by applicable Indian law and the contractual arrangements governing the processing. Where a breach is likely to result in a high risk to the rights and freedoms of individual data subjects, we will also notify those concerned directly and at the earliest practical opportunity. We will investigate security incidents and take reasonable corrective action to reduce the risk of recurrence.`
+        `We use physical, electronic, and procedural safeguards to protect personal information – Our IT arrangements aspire to “Data Protection by Design” and should be able to detect a significant data breach. Where such a breach could result in discrimination, damage to reputation, financial loss, loss of confidentiality or any other significant economic or social disadvantage we will notify the relevant person, client or authority as required by applicable Indian law and the contractual arrangements governing the processing. Where a breach is likely to result in a high risk to the rights and freedoms of individual Data Principals, we will also notify those concerned directly and at the earliest practical opportunity. We will investigate security incidents and take reasonable corrective action to reduce the risk of recurrence.`
       ),
       p(
         'By using our services or providing personal information to us, you are consenting to Maxx Business Media Pvt. Ltd. communicating with you electronically regarding security, privacy, and administrative issues related to your use of our services. We may post a notice on our website if a security breach occurs. In these circumstances, we may also send an email to you at the email address you have provided to us.'

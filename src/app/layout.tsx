@@ -2,10 +2,9 @@ import type { Metadata, Viewport } from 'next';
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
 import SiteRuntime from '@/components/SiteRuntime';
+import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from '@/lib/seo';
 import 'swiper/css/bundle';
 import './globals.css';
-
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.maxxmedia.in';
 
 export const viewport: Viewport = {
   themeColor: '#05010f',
@@ -36,27 +35,20 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'website',
-    siteName: 'Maxx Business Media',
+    siteName: SITE_NAME,
     locale: 'en_IN',
     url: '/',
     title: 'Maxx Business Media | Creating Powerful Business Connections',
     description:
       'Maxx Business Media connects industries and decision-makers through B2B exhibitions, conferences, live experiences, and industrial media including DIEMEX, IndiaMetExpo, and Fitness Fest.',
-    images: [
-      {
-        url: '/og-image.png',
-        width: 1200,
-        height: 630,
-        alt: 'Maxx Business Media',
-      },
-    ],
+    images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Maxx Business Media | Creating Powerful Business Connections',
     description:
       'Maxx Business Media connects industries and brands through B2B exhibitions, conferences, live events, and industrial media.',
-    images: ['/og-image.png'],
+    images: [DEFAULT_OG_IMAGE.url],
   },
   other: {
     'msapplication-TileColor': '#05010f',

@@ -2,7 +2,8 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import CareerDetailView from '@/components/careers/CareerDetailView';
 import CareersBackendNotice from '@/components/careers/CareersBackendNotice';
-import { fetchJobPostingBySlug } from '@/lib/api';
+import { fetchJobPostingBySlug, safeDecodeSlug } from '@/lib/api';
+import { buildPageMetadata } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
 
@@ -12,42 +13,34 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
+  const decodedSlug = safeDecodeSlug(slug);
   const res = await fetchJobPostingBySlug(slug);
+
   if (res.backendUnavailable || !res.data) {
-    return {
-      title: 'Careers | Maxx Business Media',
+    const isMissing = !res.data && !res.backendUnavailable;
+    return buildPageMetadata({
+      title: `Role: ${decodedSlug} | Careers - Maxx Business Media`,
       description:
         'Explore career opportunities with Maxx Business Media across exhibitions, conferences, sponsorships, and industrial publishing.',
-      openGraph: {
-        title: 'Careers | Maxx Business Media',
-        description:
-          'Explore career opportunities with Maxx Business Media across exhibitions, conferences, sponsorships, and industrial publishing.',
-        url: `/careers/${slug}`,
-      },
-      twitter: {
-        title: 'Careers | Maxx Business Media',
-        description:
-          'Explore career opportunities with Maxx Business Media across exhibitions, conferences, sponsorships, and industrial publishing.',
-      },
-    };
+      path: `/careers/${slug}`,
+      image: '/images/team/teamwork.jpeg',
+      imageAlt: 'Careers at Maxx Business Media',
+      ...(isMissing ? { robots: { index: false, follow: false } } : {}),
+    });
   }
+
   const title = `${res.data.title} | Careers - Maxx Business Media`;
   const description =
-    res.data.summary ||
-    `Apply for ${res.data.title} at Maxx Business Media in ${res.data.location}.`;
-  return {
+    res.data.summary?.trim() ||
+    `Apply for ${res.data.title} at Maxx Business Media in ${res.data.location || 'India'}.`;
+
+  return buildPageMetadata({
     title,
     description,
-    openGraph: {
-      title,
-      description,
-      url: `/careers/${slug}`,
-    },
-    twitter: {
-      title,
-      description,
-    },
-  };
+    path: `/careers/${slug}`,
+    image: '/images/team/teamwork.jpeg',
+    imageAlt: `${res.data.title} at Maxx Business Media`,
+  });
 }
 
 export default async function CareerDetailPage({

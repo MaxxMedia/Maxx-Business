@@ -6,26 +6,16 @@ import {
   DefenceHeroSection,
   DefenceServicesSection,
 } from '@/components/our-work/defence-and-aerospace';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: 'Aerospace & Defence Precision Manufacturing Exhibitions | Maxx Business Media',
   description:
     'Precision aerospace and defence manufacturing, high-tolerance tooling, 3D metrology, and executive B2B forums across DIEMEX and IndiaMetExpo.',
-  openGraph: {
-    title: 'Aerospace & Defence Precision Manufacturing Exhibitions | Maxx Business Media',
-    description:
-      'Precision aerospace and defence manufacturing, high-tolerance tooling, and metrology showcases across DIEMEX and IndiaMetExpo.',
-    url: '/our-work/defence-and-aerospace',
-    images: [{ url: '/images/headder/Conference.jpg', alt: 'Aerospace and Defence Precision Manufacturing' }],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Aerospace & Defence Precision Manufacturing Exhibitions | Maxx Business Media',
-    description:
-      'High-tolerance tooling, precision metrology, and B2B manufacturing forums at DIEMEX and IndiaMetExpo.',
-    images: ['/images/headder/Conference.jpg'],
-  },
-};
+  path: '/our-work/defence-and-aerospace',
+  image: '/images/headder/Conference.jpg',
+  imageAlt: 'Aerospace and Defence Precision Manufacturing',
+});
 
 export default function OurWorkDefenceAndAerospacePage() {
   return (

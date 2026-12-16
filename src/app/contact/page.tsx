@@ -1,23 +1,16 @@
 import type { Metadata } from 'next';
 import HeroBanner from '@/components/blocks/HeroBanner';
 import ContactPageView from '@/components/contact/ContactPageView';
+import { buildPageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'Contact Us | Maxx Business Media',
+export const metadata: Metadata = buildPageMetadata({
+  title: 'Contact Us | Bengaluru Office & Enquiries | Maxx Business Media',
   description:
     'Get in touch with Maxx Business Media in Bengaluru to discuss DIEMEX, IndiaMetExpo, Fitness Fest, sponsorships, conferences, and B2B media partnerships.',
-  openGraph: {
-    title: 'Contact Us | Maxx Business Media',
-    description:
-      'Get in touch with Maxx Business Media in Bengaluru to discuss DIEMEX, IndiaMetExpo, Fitness Fest, sponsorships, conferences, and B2B media partnerships.',
-    url: '/contact',
-  },
-  twitter: {
-    title: 'Contact Us | Maxx Business Media',
-    description:
-      'Connect with Maxx Business Media to discuss exhibitions, conferences, sponsorships, and industrial media partnerships.',
-  },
-};
+  path: '/contact',
+  image: '/images/team/teamwork.jpeg',
+  imageAlt: 'Maxx Business Media team',
+});
 
 export default function ContactPage() {
   return (
