@@ -26,17 +26,72 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/portfolio/cisco-world-of-solutions-2024",
-        destination: "/portfolio/cisco-live-world-of-solutions",
+        destination: "/portfolio/metrologyupdate-digital-platform",
         permanent: true,
       },
       {
         source: "/portfolio/pri-in-person-2024",
-        destination: "/portfolio/pri-in-person",
+        destination: "/portfolio/maxx-industrial-print-magazines",
         permanent: true,
       },
       {
         source: "/portfolio/swift-at-sibos-2023",
-        destination: "/portfolio/swift-stand-at-sibos",
+        destination: "/portfolio/diemex-flagship-pavilion",
+        permanent: true,
+      },
+      {
+        source: "/portfolio/sibos",
+        destination: "/portfolio/diemex-industrial-media-hub",
+        permanent: true,
+      },
+      {
+        source: "/portfolio/swift-stand-at-sibos",
+        destination: "/portfolio/diemex-flagship-pavilion",
+        permanent: true,
+      },
+      {
+        source: "/portfolio/sibos-frankfurt",
+        destination: "/portfolio/toolingtrends-digital-platform",
+        permanent: true,
+      },
+      {
+        source: "/portfolio/cisco-live-world-of-solutions",
+        destination: "/portfolio/metrologyupdate-digital-platform",
+        permanent: true,
+      },
+      {
+        source: "/portfolio/motability-scheme-live",
+        destination: "/portfolio/fitness-fest-expo",
+        permanent: true,
+      },
+      {
+        source: "/portfolio/pri-in-person",
+        destination: "/portfolio/maxx-industrial-print-magazines",
+        permanent: true,
+      },
+      {
+        source: "/portfolio/rcog-world-congress-2025",
+        destination: "/portfolio/indiametexpo-media-campaigns",
+        permanent: true,
+      },
+      {
+        source: "/portfolio/denza-rpo-80th-anniversary-gala",
+        destination: "/portfolio/diemex-title-sponsorship",
+        permanent: true,
+      },
+      {
+        source: "/portfolio/sibos-sponsorship",
+        destination: "/portfolio/diemex-outdoor-venue-branding",
+        permanent: true,
+      },
+      {
+        source: "/portfolio/cisco-world-of-solutions-sponsorship",
+        destination: "/portfolio/indiametexpo-conference-sponsorship",
+        permanent: true,
+      },
+      {
+        source: "/portfolio/later-life-lending-summit-sponsorship",
+        destination: "/portfolio/fitness-fest-brand-partnership",
         permanent: true,
       },
       {

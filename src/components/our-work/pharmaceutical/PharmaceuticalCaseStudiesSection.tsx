@@ -14,10 +14,10 @@ const PHARMACEUTICAL_CASE_STUDIES = [
     cardAlt: 'ALK Eaaci Rapier Group',
   },
   {
-    slug: 'rcog-world-congress-2025',
-    title: 'RCOG World Congress 2025',
-    cardImage: '/wp-content/uploads/2025/08/RCOG-World-Congress-2025-1-1-1024x576.jpg',
-    cardAlt: 'RCOG World Congress',
+    slug: 'indiametexpo-media-campaigns',
+    title: 'IndiaMetExpo Integrated B2B Media & Audience Campaigns',
+    cardImage: '/images/casestudy/Indusrtial Media/Casestudy7.jpg',
+    cardAlt: 'IndiaMetExpo Integrated B2B Media Campaigns',
   },
   {
     slug: 'alk-at-eaaci-2025',

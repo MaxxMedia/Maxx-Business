@@ -34,10 +34,10 @@ const EXHIBITION_CASE_STUDIES = [
     cardAlt: 'Wise exhibition stand st Sibos Miami',
   },
   {
-    slug: 'swift-stand-at-sibos',
-    title: 'Swift Stand at Sibos',
+    slug: 'diemex-flagship-pavilion',
+    title: 'DIEMEX Flagship Industrial Pavilion & Live Zone',
     cardImage: '/images/casestudy/Exhibition/Casestudy6.jpg',
-    cardAlt: 'Swift stand at Sibos',
+    cardAlt: 'DIEMEX Flagship Industrial Pavilion',
   },
   {
     slug: 'societe-generale',

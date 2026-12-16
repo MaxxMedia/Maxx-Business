@@ -29,10 +29,10 @@ const EVENTS_CASE_STUDIES = [
     cardAlt: 'Someone using a laptop to register for event tickets for Motability Scheme Live',
   },
   {
-    slug: 'motability-scheme-live',
-    title: 'Motability Scheme Live',
+    slug: 'fitness-fest-expo',
+    title: 'Fitness Fest Expo – Community & Brand Festival',
     cardImage: '/images/casestudy/Events/Casestudy5.jpg',
-    cardAlt: 'Motability Scheme Live event',
+    cardAlt: 'Fitness Fest Expo Community and Brand Festival',
   },
   {
     slug: 'sibos-food-hall-closing-event',

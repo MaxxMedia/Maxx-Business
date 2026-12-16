@@ -10,10 +10,10 @@ const TECHNOLOGY_FILTERS = [
 
 const TECHNOLOGY_CASE_STUDIES = [
   {
-    slug: 'cisco-live-world-of-solutions',
-    title: 'Cisco Live World of Solutions',
-    cardImage: '/wp-content/uploads/2026/03/Cisco-Live-World-of-Solutions-7-1024x789.jpg',
-    cardAlt: 'Exhibition stands at Cisco World of Solutions',
+    slug: 'metrologyupdate-digital-platform',
+    title: 'MetrologyUpdate.com – Precision Measurement & Quality Media',
+    cardImage: '/images/casestudy/Indusrtial Media/Casestudy4.jpg',
+    cardAlt: 'MetrologyUpdate.com Precision Measurement Media',
   },
   {
     slug: 'jabra-at-integrated-systems-europe-ise',
@@ -28,10 +28,10 @@ const TECHNOLOGY_CASE_STUDIES = [
     cardAlt: 'Cisco Event Theatres',
   },
   {
-    slug: 'cisco-world-of-solutions-sponsorship',
-    title: 'Cisco World of Solutions – Sponsorship',
-    cardImage: '/wp-content/uploads/2026/03/Cisco_Sponsorship6-1024x789.jpg',
-    cardAlt: 'Cisco sponsorship',
+    slug: 'indiametexpo-conference-sponsorship',
+    title: 'IndiaMetExpo Conference & Stage Sponsorship',
+    cardImage: '/images/casestudy/sponsorship/Casestudy3.jpg',
+    cardAlt: 'IndiaMetExpo Conference and Stage Sponsorship',
   },
 ];
 

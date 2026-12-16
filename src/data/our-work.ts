@@ -52,10 +52,10 @@ export const OUR_WORK_GRID: WorkGridBlockProps = {
   filters: WORK_CATEGORY_FILTERS,
   initialItems: [
     {
-      slug: 'sibos',
-      title: 'Sibos',
-      cardImage: '/wp-content/uploads/2026/11/Sibos26_7-1024x789.jpg',
-      cardAlt: '',
+      slug: 'diemex-industrial-media-hub',
+      title: 'DIEMEX & ToolingTrends – Industrial Media Hub',
+      cardImage: '/images/casestudy/Indusrtial Media/Casestudy1.jpg',
+      cardAlt: 'DIEMEX and ToolingTrends Industrial Media Hub',
     },
     {
       slug: 'denza-flash-charging-showcase',
@@ -95,16 +95,16 @@ export const OUR_WORK_GRID: WorkGridBlockProps = {
       cardAlt: 'Wise exhibition stand st Sibos Miami',
     },
     {
-      slug: 'denza-rpo-80th-anniversary-gala',
-      title: 'Denza Sponsorship',
-      cardImage: '/wp-content/uploads/2026/03/Denza3-1024x789.jpg',
-      cardAlt: 'Denza launch event',
+      slug: 'diemex-title-sponsorship',
+      title: 'DIEMEX Title & Presenting Exhibition Sponsorship',
+      cardImage: '/images/casestudy/sponsorship/Casestudy1.jpg',
+      cardAlt: 'DIEMEX Title and Presenting Sponsorship',
     },
     {
-      slug: 'swift-stand-at-sibos',
-      title: 'Swift Stand at Sibos',
-      cardImage: '/wp-content/uploads/2026/03/SS03-1024x789.jpg',
-      cardAlt: 'Swift stand at Sibos',
+      slug: 'diemex-flagship-pavilion',
+      title: 'DIEMEX Flagship Industrial Pavilion & Live Zone',
+      cardImage: '/images/casestudy/Exhibition/Casestudy6.jpg',
+      cardAlt: 'DIEMEX Flagship Industrial Pavilion',
     },
     {
       slug: 'pri-in-person-conference',

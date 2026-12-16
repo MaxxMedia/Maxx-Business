@@ -4,28 +4,28 @@ const SPONSORSHIP_FILTERS = [{ label: 'Sponsorship & Activations', value: 'spons
 
 const SPONSORSHIP_CASE_STUDIES = [
   {
-    slug: 'denza-rpo-80th-anniversary-gala',
-    title: 'Diemex Exhibition Sponsorship',
+    slug: 'diemex-title-sponsorship',
+    title: 'DIEMEX Title & Presenting Exhibition Sponsorship',
     cardImage: '/images/casestudy/sponsorship/Casestudy1.jpg',
-    cardAlt: 'Denza launch event',
+    cardAlt: 'DIEMEX Title and Presenting Sponsorship',
   },
   {
-    slug: 'sibos-sponsorship',
-    title: 'Diemex Exhibition Sponsorship',
+    slug: 'diemex-outdoor-venue-branding',
+    title: 'DIEMEX Outdoor, Registration & Venue Brand Activation',
     cardImage: '/images/casestudy/sponsorship/Casestudy2.jpg',
-    cardAlt: 'Sibos outdoor sponsorship',
+    cardAlt: 'DIEMEX Venue and Registration Brand Activation',
   },
   {
-    slug: 'cisco-world-of-solutions-sponsorship',
-    title: 'Indiametal Exhibition Sponsorship',
+    slug: 'indiametexpo-conference-sponsorship',
+    title: 'IndiaMetExpo Conference & Stage Sponsorship',
     cardImage: '/images/casestudy/sponsorship/Casestudy3.jpg',
-    cardAlt: 'Cisco sponsorship',
+    cardAlt: 'IndiaMetExpo Conference and Stage Sponsorship',
   },
   {
-    slug: 'later-life-lending-summit-sponsorship',
-    title: 'Indiametal Exhibition Sponsorship',
+    slug: 'fitness-fest-brand-partnership',
+    title: 'Fitness Fest & Industrial Media Brand Partnerships',
     cardImage: '/images/casestudy/sponsorship/Casestudy4.jpg',
-    cardAlt: 'Later Life Lending Summit',
+    cardAlt: 'Fitness Fest and Media Brand Partnerships',
   },
 ];
 

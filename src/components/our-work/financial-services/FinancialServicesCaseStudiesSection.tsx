@@ -3,10 +3,10 @@ import { WORK_CATEGORY_FILTERS } from '@/data/shared';
 
 const FINANCIAL_CASE_STUDIES = [
   {
-    slug: 'sibos',
-    title: 'Sibos',
-    cardImage: '/wp-content/uploads/2026/11/Sibos26_7-1024x789.jpg',
-    cardAlt: '',
+    slug: 'diemex-industrial-media-hub',
+    title: 'DIEMEX & ToolingTrends – Industrial Media Hub',
+    cardImage: '/images/casestudy/Indusrtial Media/Casestudy1.jpg',
+    cardAlt: 'DIEMEX and ToolingTrends Industrial Media Hub',
   },
   {
     slug: 'wise',
@@ -15,10 +15,10 @@ const FINANCIAL_CASE_STUDIES = [
     cardAlt: 'Wise exhibition stand st Sibos Miami',
   },
   {
-    slug: 'swift-stand-at-sibos',
-    title: 'Swift Stand at Sibos',
-    cardImage: '/wp-content/uploads/2026/03/SS03-1024x789.jpg',
-    cardAlt: 'Swift stand at Sibos',
+    slug: 'diemex-flagship-pavilion',
+    title: 'DIEMEX Flagship Industrial Pavilion & Live Zone',
+    cardImage: '/images/casestudy/Exhibition/Casestudy6.jpg',
+    cardAlt: 'DIEMEX Flagship Industrial Pavilion',
   },
   {
     slug: 'pri-in-person-conference',
@@ -27,10 +27,10 @@ const FINANCIAL_CASE_STUDIES = [
     cardAlt: 'PRI-in-Person Conference',
   },
   {
-    slug: 'sibos-frankfurt',
-    title: 'Sibos',
-    cardImage: '/wp-content/uploads/2026/03/EXStage-1024x789.jpg',
-    cardAlt: 'Sibos exhibitor stage',
+    slug: 'toolingtrends-digital-platform',
+    title: 'ToolingTrends.com – Global Die & Mould Media Platform',
+    cardImage: '/images/casestudy/Indusrtial Media/Casestudy3.jpg',
+    cardAlt: 'ToolingTrends.com Industrial Media Platform',
   },
   {
     slug: 'societe-generale',
@@ -45,16 +45,16 @@ const FINANCIAL_CASE_STUDIES = [
     cardAlt: 'Sibos closing event',
   },
   {
-    slug: 'sibos-sponsorship',
-    title: 'Sibos Sponsorship',
-    cardImage: '/wp-content/uploads/2026/03/Sponsorship_4-1024x789.jpg',
-    cardAlt: 'Sibos outdoor sponsorship',
+    slug: 'diemex-outdoor-venue-branding',
+    title: 'DIEMEX Outdoor, Registration & Venue Brand Activation',
+    cardImage: '/images/casestudy/sponsorship/Casestudy2.jpg',
+    cardAlt: 'DIEMEX Venue and Registration Brand Activation',
   },
   {
-    slug: 'pri-in-person',
-    title: 'PRI in Person',
-    cardImage: '/wp-content/uploads/2026/03/PRI-in-Person-1-1024x789.jpg',
-    cardAlt: 'PRI in Person',
+    slug: 'maxx-industrial-print-magazines',
+    title: 'Maxx Industrial Magazines – Print & Digital B2B Publishing',
+    cardImage: '/images/casestudy/Indusrtial Media/Casestudy6.jpg',
+    cardAlt: 'Maxx Industrial Magazines Print and Digital Publishing',
   },
   {
     slug: 'banco-keve-bci',
