@@ -2,143 +2,52 @@ import FaqAccordionBlock, { type FaqItem } from '@/components/blocks/FaqAccordio
 
 const PHARMACEUTICAL_FAQ_ITEMS: FaqItem[] = [
   {
-    question: 'What pharmaceutical conferences and events does Maxx Business Media  organise?',
+    question: 'How do DIEMEX and IndiaMetExpo serve medical and pharmaceutical manufacturers?',
     answer: (
       <p>
-        Maxx Business Media organises pharmaceutical conferences, healthcare congresses, advisory
-        boards, investigator meetings, product launches, medical education programmes, internal
-        meetings and stakeholder engagement events for organisations operating across the life
-        sciences sector.
+        DIEMEX showcases precision multi-cavity injection moulds, medical plastics tooling,
+        hot-runner technologies and automated assembly systems, while IndiaMetExpo highlights
+        optical inspection, machine vision, calibration and quality assurance solutions vital for
+        medical and pharma compliance.
       </p>
     ),
   },
   {
-    question:
-      'Can Maxx Business Media  manage pharmaceutical events in compliance with industry regulations?',
+    question: 'What inspection and metrology technologies are featured for healthcare manufacturing?',
     answer: (
       <p>
-        Yes. We understand the importance of governance, transparency and compliance within the
-        pharmaceutical sector. Our teams work closely with clients to agree the requirements for
-        each programme and incorporate them into event planning, delegate management,
-        communications, supplier coordination and on-site delivery.
+        Exhibitors demonstrate non-contact vision measuring systems, optical CMMs, laser profile
+        scanners, surface roughness testers, automated sorting cameras and traceable calibration
+        standards used on medical device and pharma packaging production lines.
       </p>
     ),
   },
   {
-    question: 'Do you organise healthcare professional (HCP) meetings and congresses?',
+    question: 'Can medical tooling and automation brands run live technical demos at the shows?',
     answer: (
       <p>
-        Yes. We support the planning and delivery of conferences, congresses and educational
-        meetings that bring together healthcare professionals, researchers, clinicians and industry
-        stakeholders to share knowledge and best practice.
+        Yes. Exhibitors can operate live robotic cells, vision inspection stations and precision
+        moulding samples directly on the exhibition floor alongside speaking slots in our technical
+        seminars.
       </p>
     ),
   },
   {
-    question: 'Can Maxx Business Media  deliver international pharmaceutical conferences?',
+    question: 'How does Maxx Business Media reach QA and R&D decision-makers in this sector?',
     answer: (
       <p>
-        Yes. We manage pharmaceutical and healthcare events across multiple countries, coordinating
-        venues, registration, suppliers, production teams and delegate experiences to support
-        clear, coordinated delivery.
+        We combine targeted visitor campaigns, industry association outreach and dedicated editorial
+        features on MetrologyUpdate.com and ToolingTrends.com to attract quality assurance managers,
+        packaging engineers and medtech manufacturing heads.
       </p>
     ),
   },
   {
-    question: 'How do you manage delegate registration for pharmaceutical conferences?',
+    question: 'How can our company exhibit or sponsor a precision tooling or inspection zone?',
     answer: (
       <p>
-        We provide secure registration platforms, attendee communications, accommodation management,
-        reporting and delegate support services that help streamline the participant journey from
-        invitation through to attendance.
-      </p>
-    ),
-  },
-  {
-    question: 'What event technology solutions are available for pharmaceutical events?',
-    answer: (
-      <p>
-        Our event technology solutions include registration systems, event apps, audience engagement
-        tools, abstract management support, live polling, hybrid meeting platforms and reporting
-        dashboards designed to improve engagement and event performance.
-      </p>
-    ),
-  },
-  {
-    question: 'Can you support pharmaceutical product launch events?',
-    answer: (
-      <p>
-        Yes. We help life sciences organisations deliver product launch meetings, internal
-        communications events, stakeholder briefings and customer engagement programmes that
-        communicate key messages clearly and support business objectives.
-      </p>
-    ),
-  },
-  {
-    question: 'How do you ensure pharmaceutical conferences are engaging?',
-    answer: (
-      <p>
-        We combine strategic content design, audience engagement technology, creative production and
-        carefully planned attendee journeys to ensure delegates remain informed, involved and
-        connected throughout the event.
-      </p>
-    ),
-  },
-  {
-    question: 'How do you measure the success of a pharmaceutical conference?',
-    answer: (
-      <p>
-        Success is measured using attendance data, audience engagement, educational outcomes,
-        stakeholder feedback, event participation, content performance and achievement of strategic
-        objectives.
-      </p>
-    ),
-  },
-  {
-    question: 'Why choose Maxx Business Media  as a pharmaceutical conference organiser?',
-    answer: (
-      <p>
-        Maxx Business Media combines conference expertise, audience engagement, event technology and
-        robust project management to deliver high-quality pharmaceutical and healthcare events that
-        support learning, collaboration and meaningful stakeholder engagement.
-      </p>
-    ),
-  },
-  {
-    question: 'What should pharmaceutical companies look for in a conference organiser?',
-    answer: (
-      <p>
-        Pharmaceutical organisations should look for proven event expertise, strong governance,
-        experience managing complex stakeholder groups, effective event technology, international
-        delivery capability and a clear focus on measurable outcomes. Maxx Business Media brings all
-        of these capabilities together within a single integrated delivery team.
-      </p>
-    ),
-  },
-  {
-    question: 'How do pharmaceutical events improve stakeholder engagement?',
-    answer: (
-      <p>
-        Pharmaceutical conferences and meetings provide opportunities to share research,
-        communicate developments, support education, encourage collaboration and strengthen
-        relationships between healthcare professionals, researchers, industry experts and wider
-        stakeholder communities.
-        <strong>
-          <br />{' '}
-        </strong>
-      </p>
-    ),
-  },
-  {
-    question:
-      'How does Maxx Business Media ’s Human First approach support pharmaceutical and healthcare events?',
-    answer: (
-      <p>
-        Our Human First approach puts the needs of delegates, healthcare professionals and wider
-        stakeholder groups at the centre of every decision. We combine clear communication,
-        thoughtful attendee journeys, accessible experiences and appropriate technology to help
-        people engage with complex information while maintaining the governance and professionalism
-        these events require.
+        Reach out via our Contact page to request the upcoming DIEMEX 2027 and IndiaMetExpo 2027
+        floor plans, exhibitor packages and integrated B2B media sponsorship options.
       </p>
     ),
   },

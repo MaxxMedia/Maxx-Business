@@ -38,7 +38,7 @@ export default function CoreValuesBlock({ id, backgroundColor, items }: CoreValu
               <h3 className="m-0 mb-4 text-[1rem] font-semibold leading-[1.4] text-[#4fd1c7] md:text-[1.3125rem]">
                 {item.title}
               </h3>
-              <div className="rapier-prose text-rapier-whitish">
+              <div className="maxx-prose text-maxx-whitish">
                 <RichText nodes={item.description} />
               </div>
             </div>

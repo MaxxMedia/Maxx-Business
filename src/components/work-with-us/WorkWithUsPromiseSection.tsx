@@ -46,10 +46,7 @@ export default function WorkWithUsPromiseSection() {
           <p>
             For full details, please see our{' '}
             <span style={{ color: '#cdcccf' }}>
-              <a href="/wp-content/uploads/2026/02/Rapiergroup_Recruitment_Policy_May_2018.pdf">
-                Recruitment Privacy Policy
-              </a>
-              .
+              <a href="/privacy-policy">Privacy Policy</a>.
             </span>
           </p>
         </>

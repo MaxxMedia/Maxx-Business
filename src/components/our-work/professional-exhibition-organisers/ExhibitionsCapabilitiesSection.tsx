@@ -7,7 +7,7 @@ const EXHIBITION_PANELS: StackedCardPanel[] = [
     imageAlt: 'Professional exhibition organisation',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/Networking/Conference Development.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/Networking/Conference%20Development.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>
@@ -24,7 +24,7 @@ const EXHIBITION_PANELS: StackedCardPanel[] = [
     imageAlt: 'Exhibitors showcasing products and technologies',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/Networking/Exhibitor Acquisition.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/Networking/Exhibitor%20Acquisition.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>
@@ -46,7 +46,7 @@ const EXHIBITION_PANELS: StackedCardPanel[] = [
     imageAlt: 'Industry conference and business networking',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/Networking/concept development.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/Networking/concept%20development.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>
@@ -67,7 +67,7 @@ const EXHIBITION_PANELS: StackedCardPanel[] = [
     imageAlt: 'Exhibition sponsorship and brand engagement',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/Networking/Sponsorship Development.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/Networking/Sponsorship%20Development.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>

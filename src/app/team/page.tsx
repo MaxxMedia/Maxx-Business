@@ -8,7 +8,18 @@ export const dynamic = 'force-dynamic';
 export const metadata: Metadata = {
   title: 'Our Team | Maxx Business Media',
   description:
-    'Meet the leadership, event strategists, creative directors, and delivery specialists behind Maxx Business Media.',
+    'Meet the leadership, exhibition directors, conference producers, and industrial media specialists behind Maxx Business Media, DIEMEX, IndiaMetExpo, and Fitness Fest.',
+  openGraph: {
+    title: 'Our Team | Maxx Business Media',
+    description:
+      'Meet the leadership, exhibition directors, conference producers, and industrial media specialists behind Maxx Business Media, DIEMEX, IndiaMetExpo, and Fitness Fest.',
+    url: '/team',
+  },
+  twitter: {
+    title: 'Our Team | Maxx Business Media',
+    description:
+      'Meet the leadership and specialists behind Maxx Business Media exhibitions, conferences, and industrial publishing.',
+  },
 };
 
 export default async function TeamPage() {

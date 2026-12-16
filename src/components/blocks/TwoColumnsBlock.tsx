@@ -24,7 +24,7 @@ export function CommitmentBlock({
     >
       <div className="site-container">
         {subheading && (
-          <h4 className="heading-4 mb-6 font-semibold tracking-[0.02em] text-rapier-warm-yellow">
+          <h4 className="heading-4 mb-6 font-semibold tracking-[0.02em] text-maxx-warm-yellow">
             {subheading}
           </h4>
         )}
@@ -32,7 +32,7 @@ export function CommitmentBlock({
           <div className="relative z-[2] flex">
             <div>
               <h1 className="mb-6 font-bold leading-[1.2] text-white lg:mb-8">{heading}</h1>
-              <div className="rapier-prose">
+              <div className="maxx-prose">
                 <RichText nodes={body} />
               </div>
             </div>
@@ -43,17 +43,17 @@ export function CommitmentBlock({
               className={`relative z-[1] w-full rounded-2xl p-5 md:rounded-[1.2rem] md:p-6 lg:rounded-[1.275rem] lg:p-8 ${
                 cardGlowing
                   ? 'border-2 border-transparent bg-[linear-gradient(#000,#000),linear-gradient(to_bottom_right,rgba(232,77,155,0.9),rgba(124,58,237,0.6))] bg-origin-border [background-clip:padding-box,border-box]'
-                  : 'bg-rapier-secondary'
+                  : 'bg-maxx-secondary'
               }`}
             >
-              <h3 className="heading-3 mb-4 font-semibold text-rapier-teal md:mb-5">
+              <h3 className="heading-3 mb-4 font-semibold text-maxx-teal md:mb-5">
                 {cardTitle}
               </h3>
               <ul className="m-0 list-none p-0">
                 {commitments.map((item, idx) => (
                   <li
                     key={idx}
-                    className="mb-4 flex items-center gap-3 text-rapier-whitish last:mb-0 md:mb-5 md:gap-4"
+                    className="mb-4 flex items-center gap-3 text-maxx-whitish last:mb-0 md:mb-5 md:gap-4"
                   >
                     <div className={`shrink-0 ${iconWide ? 'w-[80px] sm:w-[120px]' : 'w-[80px]'}`}>
                       <img
@@ -64,7 +64,7 @@ export function CommitmentBlock({
                         className="block h-auto w-full object-contain"
                       />
                     </div>
-                    <div className="min-w-0 flex-1 rapier-prose [&_p:last-child]:mb-0">
+                    <div className="min-w-0 flex-1 maxx-prose [&_p:last-child]:mb-0">
                       <RichText nodes={item.content} />
                     </div>
                   </li>
@@ -114,7 +114,7 @@ export function FullwidthSplitBlock({
                 <RichText nodes={heading} />
               </div>
             )}
-            <div className="rapier-prose leading-[1.6] text-white [&_a]:font-semibold [&_a]:text-rapier-warm-yellow [&_a:hover]:underline [&_p:last-child]:mb-0">
+            <div className="maxx-prose leading-[1.6] text-white [&_a]:font-semibold [&_a]:text-maxx-warm-yellow [&_a:hover]:underline [&_p:last-child]:mb-0">
               <RichText nodes={body} />
             </div>
           </div>
@@ -144,7 +144,7 @@ export default function TwoColumnsBlock({
       id={id}
       className={`relative overflow-hidden ${pt5 ? 'pt-20 pb-5' : 'py-5'} ${
         pb3 ? 'pb-12' : ''
-      } ${whiteBorder ? 'border-t border-b-2 border-rapier-muted-border' : ''} ${
+      } ${whiteBorder ? 'border-t border-b-2 border-maxx-muted-border' : ''} ${
         alignFull ? 'mx-[calc(50%-50vw)] w-screen max-w-[100vw]' : ''
       }`}
       style={backgroundColor ? { backgroundColor } : undefined}
@@ -155,12 +155,12 @@ export default function TwoColumnsBlock({
         )}
         <div className="grid grid-cols-1 gap-x-6 md:grid-cols-2">
           <div className="relative z-[1] mb-[30px] md:mb-0">
-            <div className={`rapier-prose ${leftNoMarginBottom ? '[&_p]:mb-0' : ''}`}>
+            <div className={`maxx-prose ${leftNoMarginBottom ? '[&_p]:mb-0' : ''}`}>
               {leftContent ? <RichText nodes={leftContent} /> : leftChildren}
             </div>
           </div>
           <div className="relative z-[1] mb-[30px] md:mb-0">
-            <div className={`rapier-prose ${rightNoMarginBottom ? '[&_p]:mb-0' : ''}`}>
+            <div className={`maxx-prose ${rightNoMarginBottom ? '[&_p]:mb-0' : ''}`}>
               {rightContent ? <RichText nodes={rightContent} /> : rightChildren}
             </div>
           </div>

@@ -26,7 +26,7 @@ export default function IconTextGrid({ id, backgroundColor, items }: IconTextGri
                 />
               </div>
               <div className="flex-1">
-                <h5 className="mb-4 text-[1.5rem] font-bold leading-[1.2] text-rapier-purple lg:text-[1.75rem]">
+                <h5 className="mb-4 text-[1.5rem] font-bold leading-[1.2] text-maxx-purple lg:text-[1.75rem]">
                   {item.title}
                 </h5>
                 <p className="mb-0 text-[1.125rem] leading-[1.5] text-white opacity-90">

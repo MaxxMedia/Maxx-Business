@@ -2,97 +2,62 @@ import FaqAccordionBlock, { type FaqItem } from '@/components/blocks/FaqAccordio
 
 const AUTOMOTIVE_FAQ_ITEMS: FaqItem[] = [
   {
-    question: 'What automotive events does Maxx Business Media  deliver?',
+    question: 'How does Maxx Business Media support the automotive manufacturing sector?',
     answer: (
       <p>
-        We deliver product launches, media events, press drives, dealer conferences, exhibitions,
-        ride and drive programmes, training events and sponsorship activations.
+        We organise B2B exhibitions, technical conferences and buyer-supplier forums including
+        DIEMEX and IndiaMetExpo, connecting automotive OEMs, Tier-1 component suppliers, die &amp;
+        mould makers, stamping specialists and metrology providers.
       </p>
     ),
   },
   {
-    question: 'Can Maxx Business Media  manage vehicle launch events?',
+    question: 'What automotive technologies are showcased at DIEMEX and IndiaMetExpo?',
     answer: (
       <p>
-        Yes. We deliver automotive product launches, media experiences and customer engagement
-        programmes across the UK and internationally.
+        Exhibitors showcase plastic injection moulds, high-pressure die-casting dies, sheet metal
+        stamping and press tools, EV battery enclosure tooling, CNC machining, hot runner systems,
+        coordinate measuring machines (CMM), 3D scanning and automated quality inspection systems.
       </p>
     ),
   },
   {
-    question: 'Do you provide test drive and ride and drive event management?',
+    question: 'Where are your automotive tooling and metrology exhibitions held?',
     answer: (
       <p>
-        Yes. We manage route planning, vehicle logistics, registration, safety procedures, guest
-        management and event operations for ride and drive programmes.
+        DIEMEX 2027 (March 24–26, 2027) and IndiaMetExpo 2027 (May 13–15, 2027) take place at the
+        Auto Cluster Exhibition Centre in Chinchwad, Pune—one of India’s premier automotive and
+        precision engineering corridors—alongside past and partner editions in Bengaluru and Chennai.
       </p>
     ),
   },
   {
-    question: 'How do you manage safety and risk at automotive events?',
+    question: 'Can automotive suppliers host product launches and live demos at your shows?',
     answer: (
       <p>
-        We incorporate detailed planning, route assessment, vehicle logistics, guest
-        communications, operational procedures and on-site coordination into automotive event
-        delivery. Requirements are agreed with each client and adapted to the vehicles, venue,
-        audience and event format.
+        Yes. Exhibitors and sponsors can schedule live machine demonstrations, technical theatre
+        sessions, press briefings and hosted buyer meetings supported by ToolingTrends.com and
+        MetrologyUpdate.com editorial coverage.
       </p>
     ),
   },
   {
-    question: 'How does Maxx Business Media  support automotive brands?',
+    question: 'How do you attract qualified automotive buyers and OEM decision-makers?',
     answer: (
       <p>
-        We help automotive brands engage media, dealers, customers and stakeholders through
-        strategic events, exhibitions, experiential campaigns and integrated digital solutions.
+        We combine targeted outreach across verified manufacturing databases, automotive association
+        partnerships, digital campaigns and B2B buyer-seller matchmaking programmes to connect
+        exhibitors directly with plant heads, tooling buyers and R&amp;D engineers.
       </p>
     ),
   },
   {
-    question: 'Can Maxx Business Media  manage media, dealer and customer registration for automotive events?',
+    question: 'Does Maxx Business Media offer sponsorship packages for automotive brands?',
     answer: (
       <p>
-        Yes. We can create tailored registration and communication journeys for different audience
-        groups, supporting invitations, attendance management, schedules, guest information and
-        on-site check-in for media, dealers, customers and internal stakeholders.
-      </p>
-    ),
-  },
-  {
-    question: 'Can Maxx Business Media  deliver automotive exhibitions and trade show activations?',
-    answer: (
-      <p>
-        Yes. We design and manage exhibition stands, hospitality environments, sponsorship
-        activations and visitor engagement programmes at leading automotive events.
-      </p>
-    ),
-  },
-  {
-    question: 'Do you have experience working with automotive manufacturers?',
-    answer: (
-      <p>
-        Yes. Our experience includes supporting automotive brands with launches, dealer engagement,
-        exhibitions, conference programmes and experiential events.
-      </p>
-    ),
-  },
-  {
-    question: 'Why choose Maxx Business Media  as an automotive event agency?',
-    answer: (
-      <p>
-        We combine automotive sector experience with creative expertise, event technology and
-        specialist delivery to create experiences that drive awareness, engagement and advocacy.
-      </p>
-    ),
-  },
-  {
-    question: 'How does Maxx Business Media ’s Human First approach improve automotive events?',
-    answer: (
-      <p>
-        Our Human First approach designs the experience around the needs of drivers, customers,
-        retailers, media and other audience groups. From registration and communications to vehicle
-        interactions, route planning and on-site support, we make each touchpoint clear,
-        accessible and relevant while helping people connect with the vehicle and the brand.
+        Yes. We offer Title, Presenting, Conference, Zone and Outdoor Branding sponsorships across
+        DIEMEX, IndiaMetExpo and Fitness Fest, tailored to brand awareness, lead generation and
+        product launch objectives.
       </p>
     ),
   },

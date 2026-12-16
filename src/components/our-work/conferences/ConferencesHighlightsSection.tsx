@@ -9,7 +9,7 @@ export default function ConferencesHighlightsSection() {
       media={{
         type: 'image',
         src: '/images/highlights/Conference.jpg',
-        alt: 'Renault Dealer Conference',
+        alt: 'DIEMEX and IndiaMetExpo Technical Conference stage',
         srcSet: '/images/highlights/Conference.jpg 1024w',
         sizes: 'auto, (min-width: 992px) 50vw, 100vw',
       }}

@@ -7,9 +7,20 @@ import { fetchJobDepartments, fetchJobPostings } from '@/lib/api';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'Careers | Maxx Business Media  - Join Our Team',
+  title: 'Careers | Maxx Business Media - Join Our Team',
   description:
-    'Explore current career opportunities at Maxx Business Media  across project delivery, 3D & spatial design, event technology, and live experiences.',
+    'Explore career opportunities at Maxx Business Media across B2B exhibitions, conference production, sponsorship sales, and industrial media in India.',
+  openGraph: {
+    title: 'Careers | Maxx Business Media - Join Our Team',
+    description:
+      'Explore career opportunities at Maxx Business Media across B2B exhibitions, conference production, sponsorship sales, and industrial media in India.',
+    url: '/careers',
+  },
+  twitter: {
+    title: 'Careers | Maxx Business Media - Join Our Team',
+    description:
+      'Explore current career opportunities at Maxx Business Media across exhibitions, conferences, sponsorships, and B2B media.',
+  },
 };
 
 export default async function CareersPage() {
@@ -25,7 +36,7 @@ export default async function CareersPage() {
         aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
         image={{
           src: '/images/team/teamwork.jpeg',
-          alt: 'Maxx Business Media  team members',
+          alt: 'Maxx Business Media team members',
           width: '2048',
           height: '745',
           srcSet: '/images/team/teamwork.jpeg 2048w',
@@ -33,7 +44,7 @@ export default async function CareersPage() {
         }}
         overlayOpacity={0.6}
         wideCol
-        heading={{ level: 1, text: 'Careers at Maxx Business Media ' }}
+        heading={{ level: 1, text: 'Careers at Maxx Business Media' }}
         description="Build your career with a team that connects industries, creates opportunities and drives business forward."
       />
 

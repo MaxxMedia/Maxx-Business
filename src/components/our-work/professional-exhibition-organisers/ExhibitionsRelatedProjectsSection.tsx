@@ -2,22 +2,22 @@ import ProjectGridBlock from '@/components/blocks/ProjectGridBlock';
 
 const RELATED_EXHIBITION_PROJECTS = [
   {
-    slug: '',
-    title: 'Diemex – Exhibition',
+    slug: 'diemex-international-die-mould-exhibition',
+    title: 'DIEMEX – International Die & Mould Exhibition',
     image: '/images/casestudy/Exhibition/Casestudy1.jpg',
-    alt: 'Diemex – Exhibition',
+    alt: 'DIEMEX International Die and Mould Exhibition stage presentation',
   },
   {
-    slug: '',
-    title: 'Indiamet – Exhibition',
+    slug: 'indiametexpo-precision-metrology-measurement-expo',
+    title: 'IndiaMetExpo – Precision Metrology & Measurement Expo',
     image: '/images/casestudy/Exhibition/Casestudy2.jpg',
-    alt: '',
+    alt: 'IndiaMetExpo precision metrology, coordinate measurement and calibration showcase',
   },
   {
-    slug: '',
-    title: 'Indiamet – Exhibition',
+    slug: 'diemex-smart-manufacturing-automation-showcase',
+    title: 'DIEMEX Smart Manufacturing & Automation Showcase',
     image: '/images/casestudy/Exhibition/Casestudy3.jpg',
-    alt: 'Indiamet – Exhibition',
+    alt: 'DIEMEX Smart Manufacturing and CNC Automation Showcase',
   },
 ];
 

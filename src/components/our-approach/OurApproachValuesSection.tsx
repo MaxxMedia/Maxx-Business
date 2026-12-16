@@ -18,7 +18,7 @@ export default function OurApproachValuesSection() {
         leftChildren={
           <>
             <p>
-              At Maxx Business Media , we believe that great delivery starts with understanding —
+              At Maxx Business Media, we believe that great delivery starts with understanding —
               not assumptions. While selecting the right talent matters, it’s our collective
               approach, behaviours and mindset that shape strong relationships and successful
               outcomes.

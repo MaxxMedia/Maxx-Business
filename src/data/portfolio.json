@@ -647,7 +647,7 @@
             "links": [
               {
                 "href": "/our-work/financial-services",
-                "text": "Financial Services"
+                "text": "Industrial Business Forums"
               }
             ]
           },
@@ -673,31 +673,31 @@
             "slug": "toolingtrends-digital-platform",
             "title": "ToolingTrends.com – Global Die & Mould Media Platform",
             "image": "/images/casestudy/Indusrtial Media/Casestudy3.jpg",
-            "alt": "ToolingTrends.com – Global Die & Mould Media Platform"
+            "alt": "ToolingTrends.com Industrial Media Platform"
           },
           {
             "slug": "metrologyupdate-digital-platform",
-            "title": "MetrologyUpdate.com – Precision Measurement Media",
+            "title": "MetrologyUpdate.com – Precision Measurement & Quality Media",
             "image": "/images/casestudy/Indusrtial Media/Casestudy4.jpg",
-            "alt": "MetrologyUpdate.com – Precision Measurement Media"
+            "alt": "MetrologyUpdate.com Precision Measurement Media"
           },
           {
             "slug": "diemex-flagship-pavilion",
-            "title": "DIEMEX Flagship Industrial Pavilion & Live Zone",
+            "title": "DIEMEX Flagship Industrial Pavilion",
             "image": "/images/casestudy/Indusrtial Media/Casestudy2.jpg",
-            "alt": "DIEMEX Flagship Industrial Pavilion & Live Zone"
+            "alt": "IndiaMetExpo and DIEMEX flagship industrial exhibition floor"
           }
         ]
       }
     ]
   },
   {
-    "slug": "denza-flash-charging-showcase",
-    "title": "DIEMEX Tooling & Die Engineering Live Showcase",
-    "metaTitle": "DIEMEX Tooling & Die Engineering Showcase - Maxx Business Media",
+    "slug": "fitness-fest-strength-endurance-showcase",
+    "title": "Fitness Fest Live – Strength, Endurance & Brand Showcase",
+    "metaTitle": "Fitness Fest Live Strength & Endurance Showcase - Maxx Business Media",
     "description": "Explore how Maxx Business Media produced live workout arenas, athlete showcases and sponsor brand activations at Fitness Fest.",
     "cardImage": "/images/casestudy/Events/Casestudy2.jpg",
-    "cardAlt": "DIEMEX exhibitor booth demonstrating precision press and die tooling",
+    "cardAlt": "Fitness Fest Live strength, endurance and sponsor brand activation showcase",
     "categories": [
       "events"
     ],
@@ -721,7 +721,7 @@
         "overlayOpacity": 0.7,
         "heading": {
           "level": 1,
-          "text": "DIEMEX Tooling & Die Engineering Live Showcase",
+          "text": "Fitness Fest Live – Strength, Endurance & Brand Showcase",
           "className": "heading-2"
         }
       },
@@ -862,31 +862,31 @@
             "slug": "fitness-fest-expo",
             "title": "Fitness Fest Expo – Community & Brand Festival",
             "image": "/images/casestudy/Events/Casestudy5.jpg",
-            "alt": "Fitness Fest Expo – Community & Brand Festival"
+            "alt": "Athletes competing in the Fitness Fest functional fitness arena"
           },
           {
-            "slug": "audi-pro-track-and-graduation",
-            "title": "Fitness Fest Challenge & Brand Activation",
+            "slug": "fitness-fest-challenge-competitions-activation",
+            "title": "Fitness Fest Challenge – Live Competitions & Brand Activation",
             "image": "/images/casestudy/Events/Casestudy8.jpg",
-            "alt": "Fitness Fest Challenge & Brand Activation"
+            "alt": "Fitness Fest live competitions and interactive sponsor challenges"
           },
           {
-            "slug": "renault-pro-conference",
-            "title": "Fitness Fest Conference & Wellness Forum",
+            "slug": "fitness-fest-conference-wellness-forum",
+            "title": "Fitness Fest Conference – Wellness, Strength & Industry Forum",
             "image": "/images/casestudy/Conference/Casestudy1.jpg",
-            "alt": "Fitness Fest Conference & Wellness Forum"
+            "alt": "Fitness Fest Conference stage and audience"
           }
         ]
       }
     ]
   },
   {
-    "slug": "alk-at-eaaci-2026",
-    "title": "DIEMEX Automotive Stamping & Transfer Tooling Pavilion",
-    "metaTitle": "DIEMEX Automotive Stamping Pavilion - Maxx Business Media",
+    "slug": "diemex-smart-manufacturing-automation-showcase",
+    "title": "DIEMEX Smart Manufacturing & Automation Showcase",
+    "metaTitle": "DIEMEX Smart Manufacturing & Automation Showcase - Maxx Business Media",
     "description": "See how Maxx Business Media curates live CNC machining, robotics and Industry 4.0 tooling zones at DIEMEX.",
     "cardImage": "/images/casestudy/Exhibition/Casestudy3.jpg",
-    "cardAlt": "DIEMEX automotive body stamping and transfer tooling exhibit",
+    "cardAlt": "DIEMEX Smart Manufacturing and CNC Automation Showcase",
     "categories": [
       "exhibitions"
     ],
@@ -910,7 +910,7 @@
         "overlayOpacity": 0.7,
         "heading": {
           "level": 1,
-          "text": "DIEMEX Automotive Stamping & Transfer Tooling Pavilion",
+          "text": "DIEMEX Smart Manufacturing & Automation Showcase",
           "className": "heading-2"
         }
       },
@@ -1021,7 +1021,7 @@
             "links": [
               {
                 "href": "/our-work/pharmaceutical",
-                "text": "Pharmaceutical & Healthcare"
+                "text": "Medical & Pharma Tooling"
               }
             ]
           },
@@ -1048,34 +1048,34 @@
         "hasLoadMore": true,
         "cards": [
           {
-            "slug": "bae-systems-at-dsei",
+            "slug": "diemex-international-die-mould-exhibition",
             "title": "DIEMEX – International Die & Mould Exhibition",
             "image": "/images/casestudy/Exhibition/Casestudy1.jpg",
-            "alt": "DIEMEX – International Die & Mould Exhibition"
+            "alt": "DIEMEX International Die and Mould Exhibition stage presentation"
           },
           {
-            "slug": "renault-at-commercial-vehicle-show",
-            "title": "DIEMEX Automotive Tooling Pavilion",
+            "slug": "diemex-automotive-tooling-casting-pavilion",
+            "title": "DIEMEX Automotive Tooling & Casting Pavilion",
             "image": "/images/casestudy/Exhibition/Casestudy4.jpg",
-            "alt": "DIEMEX Automotive Tooling Pavilion"
+            "alt": "DIEMEX automotive die-casting, stamping and EV component tooling pavilion"
           },
           {
-            "slug": "jabra-at-integrated-systems-europe-ise",
-            "title": "ToolingTrends & MetrologyUpdate Tech Zone",
+            "slug": "toolingtrends-metrologyupdate-smart-tech-showcase",
+            "title": "ToolingTrends & MetrologyUpdate Smart Tech Showcase",
             "image": "/images/casestudy/Exhibition/Casestudy8.jpg",
-            "alt": "ToolingTrends & MetrologyUpdate Tech Zone"
+            "alt": "ToolingTrends and MetrologyUpdate smart technology showcase at DIEMEX and IndiaMetExpo"
           }
         ]
       }
     ]
   },
   {
-    "slug": "motability-scheme-live-digital-event-ecosystem",
-    "title": "DIEMEX Press Tools & Stamping Exhibitor Showcase",
-    "metaTitle": "DIEMEX Press Tools & Stamping Showcase - Maxx Business Media",
+    "slug": "maxx-digital-event-ecosystem-visitor-platform",
+    "title": "Maxx Business Media – Digital Event Ecosystem & Visitor Platform",
+    "metaTitle": "Digital Event Ecosystem & Visitor Platform - Maxx Business Media",
     "description": "How Maxx Business Media built a unified digital registration, exhibitor portal, and audience engagement ecosystem for DIEMEX, IndiaMetExpo, and Fitness Fest.",
     "cardImage": "/images/casestudy/Events/Casestudy4.jpg",
-    "cardAlt": "DIEMEX automotive stamping and press tools exhibition booth",
+    "cardAlt": "Maxx Business Media unified digital registration and visitor platform",
     "categories": [
       "events"
     ],
@@ -1099,7 +1099,7 @@
         "overlayOpacity": 0.7,
         "heading": {
           "level": 1,
-          "text": "DIEMEX Press Tools & Stamping Exhibitor Showcase",
+          "text": "Maxx Business Media – Digital Event Ecosystem & Visitor Platform",
           "className": "heading-2"
         }
       },
@@ -1237,29 +1237,29 @@
         "hasLoadMore": true,
         "cards": [
           {
-            "slug": "renault-pro-conference",
-            "title": "Fitness Fest Conference & Wellness Forum",
+            "slug": "fitness-fest-conference-wellness-forum",
+            "title": "Fitness Fest Conference – Wellness, Strength & Industry Forum",
             "image": "/images/casestudy/Conference/Casestudy1.jpg",
-            "alt": "Fitness Fest Conference & Wellness Forum"
+            "alt": "Fitness Fest Conference stage and audience"
           },
           {
-            "slug": "pri-in-person-conference",
-            "title": "DIEMEX Technical Conference & Tooling Forum",
+            "slug": "diemex-technical-conference-precision-tooling",
+            "title": "DIEMEX Technical Conference – Precision Tooling & Die Engineering",
             "image": "/images/casestudy/Conference/Casestudy2.jpg",
-            "alt": "DIEMEX Technical Conference & Tooling Forum"
+            "alt": "DIEMEX Technical Conference"
           },
           {
             "slug": "fitness-fest-expo",
             "title": "Fitness Fest Expo – Community & Brand Festival",
             "image": "/images/casestudy/Events/Casestudy5.jpg",
-            "alt": "Fitness Fest Expo – Community & Brand Festival"
+            "alt": "Athletes competing in the Fitness Fest functional fitness arena"
           }
         ]
       }
     ]
   },
   {
-    "slug": "renault-pro-conference",
+    "slug": "fitness-fest-conference-wellness-forum",
     "title": "Fitness Fest Conference – Wellness, Strength & Industry Forum",
     "metaTitle": "Fitness Fest Conference - Maxx Business Media",
     "description": "Discover how Maxx Business Media organised the Fitness Fest Conference, uniting coaches, fitness brands, nutrition leaders and active lifestyle communities.",
@@ -1429,31 +1429,31 @@
             "slug": "fitness-fest-expo",
             "title": "Fitness Fest Expo – Community & Brand Festival",
             "image": "/images/casestudy/Events/Casestudy5.jpg",
-            "alt": "Fitness Fest Expo – Community & Brand Festival"
+            "alt": "Athletes competing in the Fitness Fest functional fitness arena"
           },
           {
-            "slug": "denza-flash-charging-showcase",
-            "title": "Fitness Fest Live – Strength & Brand Showcase",
+            "slug": "fitness-fest-strength-endurance-showcase",
+            "title": "Fitness Fest Live – Strength, Endurance & Brand Showcase",
             "image": "/images/casestudy/Events/Casestudy2.jpg",
-            "alt": "Fitness Fest Live – Strength & Brand Showcase"
+            "alt": "Fitness Fest Live strength, endurance and sponsor brand activation showcase"
           },
           {
-            "slug": "pri-in-person-conference",
-            "title": "DIEMEX Technical Conference & Tooling Forum",
+            "slug": "diemex-technical-conference-precision-tooling",
+            "title": "DIEMEX Technical Conference – Precision Tooling & Die Engineering",
             "image": "/images/casestudy/Conference/Casestudy2.jpg",
-            "alt": "DIEMEX Technical Conference & Tooling Forum"
+            "alt": "DIEMEX Technical Conference"
           }
         ]
       }
     ]
   },
   {
-    "slug": "renault-at-commercial-vehicle-show",
-    "title": "IndiaMetExpo – Precision Metrology & Measurement Expo",
-    "metaTitle": "IndiaMetExpo Precision Metrology Expo - Maxx Business Media",
+    "slug": "diemex-automotive-tooling-casting-pavilion",
+    "title": "DIEMEX Automotive Tooling & Casting Pavilion",
+    "metaTitle": "DIEMEX Automotive Tooling & Casting Pavilion - Maxx Business Media",
     "description": "How Maxx Business Media builds focused automotive die-casting, stamping and EV component tooling showcases at DIEMEX.",
     "cardImage": "/images/casestudy/Exhibition/Casestudy4.jpg",
-    "cardAlt": "IndiaMetExpo exhibition hall overhead branding and visitor floor",
+    "cardAlt": "DIEMEX automotive die-casting, stamping and EV component tooling pavilion",
     "categories": [
       "exhibitions"
     ],
@@ -1477,7 +1477,7 @@
         "overlayOpacity": 0.7,
         "heading": {
           "level": 1,
-          "text": "IndiaMetExpo – Precision Metrology & Measurement Expo",
+          "text": "DIEMEX Automotive Tooling & Casting Pavilion",
           "className": "heading-2"
         }
       },
@@ -1615,34 +1615,34 @@
         "hasLoadMore": true,
         "cards": [
           {
-            "slug": "bae-systems-at-dsei",
+            "slug": "diemex-international-die-mould-exhibition",
             "title": "DIEMEX – International Die & Mould Exhibition",
             "image": "/images/casestudy/Exhibition/Casestudy1.jpg",
-            "alt": "DIEMEX – International Die & Mould Exhibition"
+            "alt": "DIEMEX International Die and Mould Exhibition stage presentation"
           },
           {
-            "slug": "alk-at-eaaci-2026",
-            "title": "DIEMEX Smart Manufacturing Showcase",
+            "slug": "diemex-smart-manufacturing-automation-showcase",
+            "title": "DIEMEX Smart Manufacturing & Automation Showcase",
             "image": "/images/casestudy/Exhibition/Casestudy3.jpg",
-            "alt": "DIEMEX Smart Manufacturing Showcase"
+            "alt": "DIEMEX Smart Manufacturing and CNC Automation Showcase"
           },
           {
-            "slug": "renault-group-uk-dealer-conference",
-            "title": "DIEMEX Industry Summit & Buyer Meet",
+            "slug": "diemex-industry-summit-oems-toolmakers-buyer-meet",
+            "title": "DIEMEX Industry Summit – OEMs, Toolmakers & Buyer Meet",
             "image": "/images/casestudy/Conference/Casestudy3.jpg",
-            "alt": "DIEMEX Industry Summit & Buyer Meet"
+            "alt": "DIEMEX Industry Summit"
           }
         ]
       }
     ]
   },
   {
-    "slug": "wise",
+    "slug": "diemex-custom-mould-engineering-pavilion",
     "title": "DIEMEX Custom Mould & Precision Engineering Pavilion",
-    "metaTitle": "DIEMEX Custom Mould Pavilion - Maxx Business Media",
+    "metaTitle": "DIEMEX Custom Mould & Precision Engineering Pavilion - Maxx Business Media",
     "description": "See how Maxx Business Media delivers custom exhibitor zones, hospitality lounges and turnkey trade show delivery across B2B exhibitions.",
     "cardImage": "/images/casestudy/Exhibition/Casestudy5.jpg",
-    "cardAlt": "DIEMEX pavilion showcasing precision dies and industrial moulds",
+    "cardAlt": "DIEMEX pavilion showcasing precision dies and custom industrial moulds",
     "categories": [
       "exhibitions"
     ],
@@ -1656,7 +1656,7 @@
         "aspectRatioClass": "xl:aspect-[200/49] 2xl:aspect-[40/9]",
         "image": {
           "src": "/images/headder/Exhibition.jpg",
-          "alt": "Maxx Business Media International B2B Exhibitor Experience",
+          "alt": "DIEMEX Custom Mould & Precision Engineering Pavilion",
           "width": "1600",
           "height": "1232",
           "srcSet": "/images/headder/Exhibition.jpg 1600w",
@@ -1672,7 +1672,7 @@
       },
       {
         "kind": "masonry-image-grid",
-        "introTitle": "Maxx Business Media International B2B Exhibitor Experience",
+        "introTitle": "DIEMEX Custom Mould & Precision Engineering Pavilion",
         "introTagline": "Designing high-performing booths and B2B hospitality.",
         "introBody": [
           {
@@ -1777,7 +1777,7 @@
             "links": [
               {
                 "href": "/our-work/financial-services",
-                "text": "Financial Services"
+                "text": "Industrial Business Forums"
               }
             ]
           },
@@ -1805,21 +1805,21 @@
         "cards": [
           {
             "slug": "diemex-flagship-pavilion",
-            "title": "DIEMEX Flagship Industrial Pavilion & Live Zone",
+            "title": "DIEMEX Flagship Industrial Pavilion",
             "image": "/images/casestudy/Exhibition/Casestudy6.jpg",
-            "alt": "DIEMEX Flagship Industrial Pavilion & Live Zone"
+            "alt": "IndiaMetExpo and DIEMEX flagship industrial exhibition floor"
           },
           {
-            "slug": "banco-keve-bci",
-            "title": "DIEMEX Global Machinery & Trade Pavilion",
+            "slug": "diemex-global-machinery-trade-partnerships-pavilion",
+            "title": "DIEMEX Global Machinery & Trade Partnerships Pavilion",
             "image": "/images/casestudy/Exhibition/Casestudy9.jpg",
-            "alt": "DIEMEX Global Machinery & Trade Pavilion"
+            "alt": "DIEMEX global machinery and international trade partnerships pavilion"
           },
           {
-            "slug": "mid-year-executive-seminar",
-            "title": "Maxx Business Media Executive Industry Seminar",
+            "slug": "indiametexpo-diemex-executive-industry-seminar",
+            "title": "IndiaMetExpo & DIEMEX Executive Industry Seminar",
             "image": "/images/casestudy/Events/Casestudy1.jpg",
-            "alt": "Maxx Business Media Executive Industry Seminar"
+            "alt": "Industry leaders attending an executive seminar at IndiaMetExpo and DIEMEX"
           }
         ]
       }
@@ -1986,19 +1986,19 @@
             "slug": "diemex-outdoor-venue-branding",
             "title": "DIEMEX Outdoor, Registration & Venue Brand Activation",
             "image": "/images/casestudy/sponsorship/Casestudy2.jpg",
-            "alt": "DIEMEX Outdoor, Registration & Venue Brand Activation"
+            "alt": "DIEMEX Venue and Registration Brand Activation"
           },
           {
             "slug": "indiametexpo-conference-sponsorship",
             "title": "IndiaMetExpo Conference & Stage Sponsorship",
             "image": "/images/casestudy/sponsorship/Casestudy3.jpg",
-            "alt": "IndiaMetExpo Conference & Stage Sponsorship"
+            "alt": "IndiaMetExpo Conference and Stage Sponsorship"
           },
           {
             "slug": "diemex-flagship-pavilion",
-            "title": "DIEMEX Flagship Industrial Pavilion & Live Zone",
+            "title": "DIEMEX Flagship Industrial Pavilion",
             "image": "/images/casestudy/Exhibition/Casestudy6.jpg",
-            "alt": "DIEMEX Flagship Industrial Pavilion & Live Zone"
+            "alt": "IndiaMetExpo and DIEMEX flagship industrial exhibition floor"
           }
         ]
       }
@@ -2006,8 +2006,8 @@
   },
   {
     "slug": "diemex-flagship-pavilion",
-    "title": "IndiaMetExpo & DIEMEX Flagship Industrial Pavilion",
-    "metaTitle": "IndiaMetExpo & DIEMEX Flagship Pavilion - Maxx Business Media",
+    "title": "DIEMEX Flagship Industrial Pavilion",
+    "metaTitle": "DIEMEX Flagship Industrial Pavilion - Maxx Business Media",
     "description": "Discover how Maxx Business Media designed and delivered DIEMEX’s flagship pavilion, balancing live machine demos, B2B meetings and technical seminars.",
     "cardImage": "/images/casestudy/Exhibition/Casestudy6.jpg",
     "cardAlt": "IndiaMetExpo and DIEMEX flagship industrial exhibition floor",
@@ -2680,7 +2680,7 @@
             "links": [
               {
                 "href": "/our-work/financial-services",
-                "text": "Financial Services"
+                "text": "Industrial Business Forums"
               }
             ]
           },
@@ -2707,29 +2707,29 @@
         "introDescription": "It’s our simple passion and purpose, and along with our niche, connecting people and brands, it keeps us focused on what we are all about.",
         "cards": [
           {
-            "slug": "bae-systems-at-dsei",
+            "slug": "diemex-international-die-mould-exhibition",
             "title": "DIEMEX – International Die & Mould Exhibition",
             "image": "/images/casestudy/Exhibition/Casestudy1.jpg",
-            "alt": "DIEMEX – International Die & Mould Exhibition"
+            "alt": "DIEMEX International Die and Mould Exhibition stage presentation"
           },
           {
-            "slug": "bae-systems-farnborough",
-            "title": "IndiaMetExpo – Precision Metrology Expo",
+            "slug": "indiametexpo-precision-metrology-measurement-expo",
+            "title": "IndiaMetExpo – Precision Metrology & Measurement Expo",
             "image": "/images/casestudy/Exhibition/Casestudy2.jpg",
-            "alt": "IndiaMetExpo – Precision Metrology Expo"
+            "alt": "IndiaMetExpo precision coordinate metrology and calibration showcase"
           },
           {
-            "slug": "pri-in-person-conference",
-            "title": "DIEMEX Technical Conference & Tooling Forum",
+            "slug": "diemex-technical-conference-precision-tooling",
+            "title": "DIEMEX Technical Conference – Precision Tooling & Die Engineering",
             "image": "/images/casestudy/Conference/Casestudy2.jpg",
-            "alt": "DIEMEX Technical Conference & Tooling Forum"
+            "alt": "DIEMEX Technical Conference"
           }
         ]
       }
     ]
   },
   {
-    "slug": "pri-in-person-conference",
+    "slug": "diemex-technical-conference-precision-tooling",
     "title": "DIEMEX Technical Conference – Precision Tooling & Die Engineering",
     "metaTitle": "DIEMEX Technical Conference - Maxx Business Media",
     "description": "See how Maxx Business Media delivered the DIEMEX Technical Conference, bringing die makers, OEM engineers and tooling innovators together for technical knowledge exchange.",
@@ -2869,7 +2869,7 @@
             "links": [
               {
                 "href": "/our-work/financial-services",
-                "text": "Financial Services"
+                "text": "Industrial Business Forums"
               }
             ]
           },
@@ -2896,34 +2896,34 @@
         "hasLoadMore": true,
         "cards": [
           {
-            "slug": "bae-systems-at-dsei",
+            "slug": "diemex-international-die-mould-exhibition",
             "title": "DIEMEX – International Die & Mould Exhibition",
             "image": "/images/casestudy/Exhibition/Casestudy1.jpg",
-            "alt": "DIEMEX – International Die & Mould Exhibition"
+            "alt": "DIEMEX International Die and Mould Exhibition stage presentation"
           },
           {
-            "slug": "renault-group-uk-dealer-conference",
-            "title": "DIEMEX Industry Summit & Buyer Meet",
+            "slug": "diemex-industry-summit-oems-toolmakers-buyer-meet",
+            "title": "DIEMEX Industry Summit – OEMs, Toolmakers & Buyer Meet",
             "image": "/images/casestudy/Conference/Casestudy3.jpg",
-            "alt": "DIEMEX Industry Summit & Buyer Meet"
+            "alt": "DIEMEX Industry Summit"
           },
           {
-            "slug": "cisco-world-of-solutions-live-theatres",
-            "title": "IndiaMetExpo Technical Seminars",
+            "slug": "indiametexpo-technical-seminars-metrology-theatre",
+            "title": "IndiaMetExpo Technical Seminars – Metrology & Quality Theatre",
             "image": "/images/casestudy/Conference/Casestudy4.jpg",
-            "alt": "IndiaMetExpo Technical Seminars"
+            "alt": "IndiaMetExpo Technical Seminars Theatre"
           }
         ]
       }
     ]
   },
   {
-    "slug": "alk-at-eaaci-2025",
-    "title": "DIEMEX CNC Machining & Precision Tooling Zone",
-    "metaTitle": "DIEMEX CNC Machining & Tooling Zone - Maxx Business Media",
+    "slug": "indiametexpo-optical-inspection-testing-showcase",
+    "title": "IndiaMetExpo Optical Inspection & Testing Showcase",
+    "metaTitle": "IndiaMetExpo Optical Inspection & Testing Showcase - Maxx Business Media",
     "description": "Discover how Maxx Business Media highlights non-contact metrology, machine vision and material testing technologies at IndiaMetExpo.",
     "cardImage": "/images/casestudy/Exhibition/Casestudy10.jpg",
-    "cardAlt": "DIEMEX CNC machining and precision tooling exhibit",
+    "cardAlt": "IndiaMetExpo non-contact optical inspection and testing showcase",
     "categories": [
       "exhibitions"
     ],
@@ -2947,7 +2947,7 @@
         "overlayOpacity": 0.7,
         "heading": {
           "level": 1,
-          "text": "DIEMEX CNC Machining & Precision Tooling Zone",
+          "text": "IndiaMetExpo Optical Inspection & Testing Showcase",
           "className": "heading-2"
         }
       },
@@ -3049,7 +3049,7 @@
             "links": [
               {
                 "href": "/our-work/pharmaceutical",
-                "text": "Pharmaceutical & Healthcare"
+                "text": "Medical & Pharma Tooling"
               }
             ]
           },
@@ -3076,34 +3076,34 @@
         "hasLoadMore": true,
         "cards": [
           {
-            "slug": "bae-systems-farnborough",
-            "title": "IndiaMetExpo – Precision Metrology Expo",
+            "slug": "indiametexpo-precision-metrology-measurement-expo",
+            "title": "IndiaMetExpo – Precision Metrology & Measurement Expo",
             "image": "/images/casestudy/Exhibition/Casestudy2.jpg",
-            "alt": "IndiaMetExpo – Precision Metrology Expo"
+            "alt": "IndiaMetExpo precision coordinate metrology and calibration showcase"
           },
           {
-            "slug": "societe-generale",
-            "title": "IndiaMetExpo Quality Inspection Zone",
+            "slug": "indiametexpo-quality-inspection-cmm-zone",
+            "title": "IndiaMetExpo Quality Inspection & CMM Zone",
             "image": "/images/casestudy/Exhibition/Casestudy7.jpg",
-            "alt": "IndiaMetExpo Quality Inspection Zone"
+            "alt": "IndiaMetExpo coordinate measuring machine inspection zone"
           },
           {
-            "slug": "austral-uk-press-launch",
-            "title": "IndiaMetExpo Product Launch & Live Demo",
+            "slug": "indiametexpo-product-launch-technical-live-demo",
+            "title": "IndiaMetExpo Product Launch & Technical Live Demo",
             "image": "/images/casestudy/Events/Casestudy7.jpg",
-            "alt": "IndiaMetExpo Product Launch & Live Demo"
+            "alt": "IndiaMetExpo product unveiling, media briefing and live technical demo"
           }
         ]
       }
     ]
   },
   {
-    "slug": "audi-pro-track-and-graduation",
-    "title": "Fitness Fest Expo – Equipment, Workouts & Brand Activation",
-    "metaTitle": "Fitness Fest Expo & Brand Activation - Maxx Business Media",
+    "slug": "fitness-fest-challenge-competitions-activation",
+    "title": "Fitness Fest Challenge – Live Competitions & Brand Activation",
+    "metaTitle": "Fitness Fest Challenge & Brand Activation - Maxx Business Media",
     "description": "Discover how Maxx Business Media delivers live fitness competitions, obstacle zones and interactive sponsor challenges at Fitness Fest.",
     "cardImage": "/images/casestudy/Events/Casestudy7.jpg",
-    "cardAlt": "Fitness Fest exhibition hall live workout and brand activation zone",
+    "cardAlt": "Fitness Fest live competitions and interactive sponsor challenges",
     "categories": [
       "events"
     ],
@@ -3127,7 +3127,7 @@
         "overlayOpacity": 0.7,
         "heading": {
           "level": 1,
-          "text": "Fitness Fest Expo – Equipment, Workouts & Brand Activation",
+          "text": "Fitness Fest Challenge – Live Competitions & Brand Activation",
           "className": "heading-2"
         }
       },
@@ -3259,31 +3259,31 @@
             "slug": "fitness-fest-expo",
             "title": "Fitness Fest Expo – Community & Brand Festival",
             "image": "/images/casestudy/Events/Casestudy5.jpg",
-            "alt": "Fitness Fest Expo – Community & Brand Festival"
+            "alt": "Athletes competing in the Fitness Fest functional fitness arena"
           },
           {
-            "slug": "denza-flash-charging-showcase",
-            "title": "Fitness Fest Live – Strength & Brand Showcase",
+            "slug": "fitness-fest-strength-endurance-showcase",
+            "title": "Fitness Fest Live – Strength, Endurance & Brand Showcase",
             "image": "/images/casestudy/Events/Casestudy2.jpg",
-            "alt": "Fitness Fest Live – Strength & Brand Showcase"
+            "alt": "Fitness Fest Live strength, endurance and sponsor brand activation showcase"
           },
           {
-            "slug": "sibos-food-hall-closing-event",
-            "title": "Maxx Business Media Awards & Gala Evening",
+            "slug": "maxx-awards-gala-industry-networking",
+            "title": "Maxx Business Media Awards, Gala & Industry Networking",
             "image": "/images/casestudy/Events/Casestudy6.jpg",
-            "alt": "Maxx Business Media Awards & Gala Evening"
+            "alt": "Maxx Business Media awards ceremony and industry networking gala"
           }
         ]
       }
     ]
   },
   {
-    "slug": "bae-systems-agm",
-    "title": "IndiaMetExpo 3D Laser Scanning & Calibration Demo",
-    "metaTitle": "IndiaMetExpo 3D Laser Scanning Demo - Maxx Business Media",
+    "slug": "diemex-vip-exhibitor-networking-evening",
+    "title": "DIEMEX VIP & Exhibitor Networking Evening",
+    "metaTitle": "DIEMEX VIP & Exhibitor Networking Evening - Maxx Business Media",
     "description": "How Maxx Business Media curates high-value evening networking programmes uniting DIEMEX exhibitors, OEM leaders and association guests.",
     "cardImage": "/images/casestudy/Events/Casestudy3.jpg",
-    "cardAlt": "Engineers performing 3D laser metrology scanning on a precision part",
+    "cardAlt": "DIEMEX VIP and exhibitor evening networking programme",
     "categories": [
       "events"
     ],
@@ -3307,7 +3307,7 @@
         "overlayOpacity": 0.7,
         "heading": {
           "level": 1,
-          "text": "IndiaMetExpo 3D Laser Scanning & Calibration Demo",
+          "text": "DIEMEX VIP & Exhibitor Networking Evening",
           "className": "heading-2"
         }
       },
@@ -3436,29 +3436,29 @@
         "hasLoadMore": true,
         "cards": [
           {
-            "slug": "mid-year-executive-seminar",
-            "title": "Maxx Business Media Executive Industry Seminar",
+            "slug": "indiametexpo-diemex-executive-industry-seminar",
+            "title": "IndiaMetExpo & DIEMEX Executive Industry Seminar",
             "image": "/images/casestudy/Events/Casestudy1.jpg",
-            "alt": "Maxx Business Media Executive Industry Seminar"
+            "alt": "Industry leaders attending an executive seminar at IndiaMetExpo and DIEMEX"
           },
           {
-            "slug": "sibos-food-hall-closing-event",
-            "title": "Maxx Business Media Awards & Gala Evening",
+            "slug": "maxx-awards-gala-industry-networking",
+            "title": "Maxx Business Media Awards, Gala & Industry Networking",
             "image": "/images/casestudy/Events/Casestudy6.jpg",
-            "alt": "Maxx Business Media Awards & Gala Evening"
+            "alt": "Maxx Business Media awards ceremony and industry networking gala"
           },
           {
-            "slug": "bae-systems-at-dsei",
+            "slug": "diemex-international-die-mould-exhibition",
             "title": "DIEMEX – International Die & Mould Exhibition",
             "image": "/images/casestudy/Exhibition/Casestudy1.jpg",
-            "alt": "DIEMEX – International Die & Mould Exhibition"
+            "alt": "DIEMEX International Die and Mould Exhibition stage presentation"
           }
         ]
       }
     ]
   },
   {
-    "slug": "bae-systems-at-dsei",
+    "slug": "diemex-international-die-mould-exhibition",
     "title": "DIEMEX – International Die & Mould Exhibition",
     "metaTitle": "DIEMEX International Die & Mould Exhibition - Maxx Business Media",
     "description": "Maxx Business Media organises DIEMEX, connecting die and mould manufacturers, machine tool builders and technology providers with industrial buyers.",
@@ -3607,34 +3607,34 @@
         "hasLoadMore": true,
         "cards": [
           {
-            "slug": "bae-systems-farnborough",
-            "title": "IndiaMetExpo – Precision Metrology Expo",
+            "slug": "indiametexpo-precision-metrology-measurement-expo",
+            "title": "IndiaMetExpo – Precision Metrology & Measurement Expo",
             "image": "/images/casestudy/Exhibition/Casestudy2.jpg",
-            "alt": "IndiaMetExpo – Precision Metrology Expo"
+            "alt": "IndiaMetExpo precision coordinate metrology and calibration showcase"
           },
           {
             "slug": "diemex-flagship-pavilion",
-            "title": "DIEMEX Flagship Industrial Pavilion & Live Zone",
+            "title": "DIEMEX Flagship Industrial Pavilion",
             "image": "/images/casestudy/Exhibition/Casestudy6.jpg",
-            "alt": "DIEMEX Flagship Industrial Pavilion & Live Zone"
+            "alt": "IndiaMetExpo and DIEMEX flagship industrial exhibition floor"
           },
           {
-            "slug": "alk-at-eaaci-2026",
-            "title": "DIEMEX Smart Manufacturing Showcase",
+            "slug": "diemex-smart-manufacturing-automation-showcase",
+            "title": "DIEMEX Smart Manufacturing & Automation Showcase",
             "image": "/images/casestudy/Exhibition/Casestudy3.jpg",
-            "alt": "DIEMEX Smart Manufacturing Showcase"
+            "alt": "DIEMEX Smart Manufacturing and CNC Automation Showcase"
           }
         ]
       }
     ]
   },
   {
-    "slug": "bae-systems-farnborough",
-    "title": "DIEMEX Precision Die & Automotive Tooling Showcase",
-    "metaTitle": "DIEMEX Precision Die & Tooling Showcase - Maxx Business Media",
+    "slug": "indiametexpo-precision-metrology-measurement-expo",
+    "title": "IndiaMetExpo – Precision Metrology & Measurement Expo",
+    "metaTitle": "IndiaMetExpo Precision Metrology & Measurement Expo - Maxx Business Media",
     "description": "Discover how Maxx Business Media delivers IndiaMetExpo, uniting coordinate metrology, optical inspection, calibration and industrial testing leaders.",
     "cardImage": "/images/casestudy/Exhibition/Casestudy2.jpg",
-    "cardAlt": "Engineers inspecting precision automotive dies at DIEMEX",
+    "cardAlt": "IndiaMetExpo precision coordinate metrology and calibration showcase",
     "categories": [
       "exhibitions"
     ],
@@ -3658,7 +3658,7 @@
         "overlayOpacity": 0.7,
         "heading": {
           "level": 1,
-          "text": "DIEMEX Precision Die & Automotive Tooling Showcase",
+          "text": "IndiaMetExpo – Precision Metrology & Measurement Expo",
           "className": "heading-2"
         }
       },
@@ -3796,34 +3796,34 @@
         "hasLoadMore": true,
         "cards": [
           {
-            "slug": "societe-generale",
-            "title": "IndiaMetExpo Quality Inspection Zone",
+            "slug": "indiametexpo-quality-inspection-cmm-zone",
+            "title": "IndiaMetExpo Quality Inspection & CMM Zone",
             "image": "/images/casestudy/Exhibition/Casestudy7.jpg",
-            "alt": "IndiaMetExpo Quality Inspection Zone"
+            "alt": "IndiaMetExpo coordinate measuring machine inspection zone"
           },
           {
-            "slug": "alk-at-eaaci-2025",
-            "title": "IndiaMetExpo Gauging & Testing Showcase",
+            "slug": "indiametexpo-optical-inspection-testing-showcase",
+            "title": "IndiaMetExpo Optical Inspection & Testing Showcase",
             "image": "/images/casestudy/Exhibition/Casestudy10.jpg",
-            "alt": "IndiaMetExpo Gauging & Testing Showcase"
+            "alt": "IndiaMetExpo non-contact optical inspection and testing showcase"
           },
           {
-            "slug": "cisco-world-of-solutions-live-theatres",
-            "title": "IndiaMetExpo Technical Seminars",
+            "slug": "indiametexpo-technical-seminars-metrology-theatre",
+            "title": "IndiaMetExpo Technical Seminars – Metrology & Quality Theatre",
             "image": "/images/casestudy/Conference/Casestudy4.jpg",
-            "alt": "IndiaMetExpo Technical Seminars"
+            "alt": "IndiaMetExpo Technical Seminars Theatre"
           }
         ]
       }
     ]
   },
   {
-    "slug": "banco-keve-bci",
-    "title": "DIEMEX Smart Manufacturing & Automation Pavilion",
-    "metaTitle": "DIEMEX Smart Manufacturing Pavilion - Maxx Business Media",
+    "slug": "diemex-global-machinery-trade-partnerships-pavilion",
+    "title": "DIEMEX Global Machinery & Trade Partnerships Pavilion",
+    "metaTitle": "DIEMEX Global Machinery & Trade Partnerships Pavilion - Maxx Business Media",
     "description": "See how Maxx Business Media enables international associations, OEM delegations and tooling partners to exhibit seamlessly at DIEMEX.",
     "cardImage": "/images/casestudy/Exhibition/Casestudy9.jpg",
-    "cardAlt": "DIEMEX smart manufacturing and robotics automation showcase",
+    "cardAlt": "DIEMEX global machinery and international trade partnerships pavilion",
     "categories": [
       "exhibitions"
     ],
@@ -3847,7 +3847,7 @@
         "overlayOpacity": 0.7,
         "heading": {
           "level": 1,
-          "text": "DIEMEX Smart Manufacturing & Automation Pavilion",
+          "text": "DIEMEX Global Machinery & Trade Partnerships Pavilion",
           "className": "heading-2"
         }
       },
@@ -3949,7 +3949,7 @@
             "links": [
               {
                 "href": "/our-work/financial-services",
-                "text": "Financial Services"
+                "text": "Industrial Business Forums"
               }
             ]
           },
@@ -3976,22 +3976,22 @@
         "hasLoadMore": true,
         "cards": [
           {
-            "slug": "wise",
-            "title": "Maxx Business Media B2B Exhibitor Experience",
+            "slug": "diemex-custom-mould-engineering-pavilion",
+            "title": "DIEMEX Custom Mould & Precision Engineering Pavilion",
             "image": "/images/casestudy/Exhibition/Casestudy5.jpg",
-            "alt": "Maxx Business Media B2B Exhibitor Experience"
+            "alt": "DIEMEX pavilion showcasing precision dies and custom industrial moulds"
           },
           {
             "slug": "diemex-flagship-pavilion",
-            "title": "DIEMEX Flagship Industrial Pavilion & Live Zone",
+            "title": "DIEMEX Flagship Industrial Pavilion",
             "image": "/images/casestudy/Exhibition/Casestudy6.jpg",
-            "alt": "DIEMEX Flagship Industrial Pavilion & Live Zone"
+            "alt": "IndiaMetExpo and DIEMEX flagship industrial exhibition floor"
           },
           {
-            "slug": "bae-systems-agm",
+            "slug": "diemex-vip-exhibitor-networking-evening",
             "title": "DIEMEX VIP & Exhibitor Networking Evening",
             "image": "/images/casestudy/Events/Casestudy3.jpg",
-            "alt": "DIEMEX VIP & Exhibitor Networking Evening"
+            "alt": "DIEMEX VIP and exhibitor evening networking programme"
           }
         ]
       }
@@ -4659,20 +4659,20 @@
         "introDescription": "It’s our simple passion and purpose and along with our niche, connecting people and brands, it keeps us focused on what we are all about.",
         "cards": [
           {
-            "slug": "bae-systems-farnborough",
+            "slug": "indiametexpo-precision-metrology-measurement-expo",
             "title": "IndiaMetExpo – Precision Metrology & Measurement Expo",
             "image": "/images/casestudy/Exhibition/Casestudy2.jpg",
-            "alt": "IndiaMetExpo – Precision Metrology & Measurement Expo"
+            "alt": "IndiaMetExpo precision coordinate metrology and calibration showcase"
           },
           {
             "slug": "toolingtrends-digital-platform",
             "title": "ToolingTrends.com – Global Die & Mould Media Platform",
             "image": "/images/casestudy/Indusrtial Media/Casestudy3.jpg",
-            "alt": "ToolingTrends.com – Global Die & Mould Media Platform"
+            "alt": "ToolingTrends.com Industrial Media Platform"
           },
           {
-            "slug": "cisco-world-of-solutions-live-theatres",
-            "title": "IndiaMetExpo Technical Seminars Theatre",
+            "slug": "indiametexpo-technical-seminars-metrology-theatre",
+            "title": "IndiaMetExpo Technical Seminars – Metrology & Quality Theatre",
             "image": "/images/casestudy/Conference/Casestudy4.jpg",
             "alt": "IndiaMetExpo Technical Seminars Theatre"
           }
@@ -4681,7 +4681,7 @@
     ]
   },
   {
-    "slug": "cisco-world-of-solutions-live-theatres",
+    "slug": "indiametexpo-technical-seminars-metrology-theatre",
     "title": "IndiaMetExpo Technical Seminars – Metrology & Quality Theatre",
     "metaTitle": "IndiaMetExpo Technical Seminars - Maxx Business Media",
     "description": "Discover how Maxx Business Media delivered IndiaMetExpo’s live metrology theatre and calibration seminar programme in partnership with MetrologyUpdate.com.",
@@ -4848,22 +4848,22 @@
         "hasLoadMore": true,
         "cards": [
           {
-            "slug": "bae-systems-farnborough",
+            "slug": "indiametexpo-precision-metrology-measurement-expo",
             "title": "IndiaMetExpo – Precision Metrology & Measurement Expo",
             "image": "/images/casestudy/Exhibition/Casestudy2.jpg",
-            "alt": "IndiaMetExpo – Precision Metrology & Measurement Expo"
+            "alt": "IndiaMetExpo precision coordinate metrology and calibration showcase"
           },
           {
-            "slug": "societe-generale",
-            "title": "IndiaMetExpo Quality Inspection & Calibration Zone",
+            "slug": "indiametexpo-quality-inspection-cmm-zone",
+            "title": "IndiaMetExpo Quality Inspection & CMM Zone",
             "image": "/images/casestudy/Exhibition/Casestudy7.jpg",
-            "alt": "IndiaMetExpo Quality Inspection & Calibration Zone"
+            "alt": "IndiaMetExpo coordinate measuring machine inspection zone"
           },
           {
-            "slug": "austral-uk-press-launch",
-            "title": "IndiaMetExpo Product Launch & Technical Demo",
+            "slug": "indiametexpo-product-launch-technical-live-demo",
+            "title": "IndiaMetExpo Product Launch & Technical Live Demo",
             "image": "/images/casestudy/Events/Casestudy7.jpg",
-            "alt": "IndiaMetExpo Product Launch & Technical Demo"
+            "alt": "IndiaMetExpo product unveiling, media briefing and live technical demo"
           }
         ]
       }
@@ -5027,34 +5027,34 @@
         ],
         "cards": [
           {
-            "slug": "cisco-world-of-solutions-live-theatres",
-            "title": "IndiaMetExpo Technical Seminars Theatre",
+            "slug": "indiametexpo-technical-seminars-metrology-theatre",
+            "title": "IndiaMetExpo Technical Seminars – Metrology & Quality Theatre",
             "image": "/images/casestudy/Conference/Casestudy4.jpg",
             "alt": "IndiaMetExpo Technical Seminars Theatre"
           },
           {
             "slug": "metrologyupdate-digital-platform",
-            "title": "MetrologyUpdate.com – Precision Measurement Media",
+            "title": "MetrologyUpdate.com – Precision Measurement & Quality Media",
             "image": "/images/casestudy/Indusrtial Media/Casestudy4.jpg",
-            "alt": "MetrologyUpdate.com – Precision Measurement Media"
+            "alt": "MetrologyUpdate.com Precision Measurement Media"
           },
           {
             "slug": "diemex-title-sponsorship",
             "title": "DIEMEX Title & Presenting Exhibition Sponsorship",
             "image": "/images/casestudy/sponsorship/Casestudy1.jpg",
-            "alt": "DIEMEX Title & Presenting Exhibition Sponsorship"
+            "alt": "DIEMEX Title and Presenting Sponsorship"
           }
         ]
       }
     ]
   },
   {
-    "slug": "jabra-at-integrated-systems-europe-ise",
-    "title": "IndiaMetExpo Precision Gauging & Metrology Showcase",
-    "metaTitle": "IndiaMetExpo Precision Gauging Showcase - Maxx Business Media",
+    "slug": "toolingtrends-metrologyupdate-smart-tech-showcase",
+    "title": "ToolingTrends & MetrologyUpdate Smart Tech Showcase",
+    "metaTitle": "ToolingTrends & MetrologyUpdate Smart Tech Showcase - Maxx Business Media",
     "description": "Integrating Maxx Business Media’s digital industrial platforms with live exhibition floor demonstrations across DIEMEX and IndiaMetExpo.",
     "cardImage": "/images/casestudy/Exhibition/Casestudy8.jpg",
-    "cardAlt": "IndiaMetExpo precision probing and quality inspection demonstration",
+    "cardAlt": "ToolingTrends and MetrologyUpdate smart technology showcase at DIEMEX and IndiaMetExpo",
     "categories": [
       "exhibitions"
     ],
@@ -5078,7 +5078,7 @@
         "overlayOpacity": 0.7,
         "heading": {
           "level": 1,
-          "text": "IndiaMetExpo Precision Gauging & Metrology Showcase",
+          "text": "ToolingTrends & MetrologyUpdate Smart Tech Showcase",
           "className": "heading-2"
         }
       },
@@ -5207,19 +5207,19 @@
         "hasLoadMore": true,
         "cards": [
           {
-            "slug": "alk-at-eaaci-2026",
-            "title": "DIEMEX Smart Manufacturing Showcase",
+            "slug": "diemex-smart-manufacturing-automation-showcase",
+            "title": "DIEMEX Smart Manufacturing & Automation Showcase",
             "image": "/images/casestudy/Exhibition/Casestudy3.jpg",
-            "alt": "DIEMEX Smart Manufacturing Showcase"
+            "alt": "DIEMEX Smart Manufacturing and CNC Automation Showcase"
           },
           {
-            "slug": "bae-systems-farnborough",
-            "title": "IndiaMetExpo – Precision Metrology Expo",
+            "slug": "indiametexpo-precision-metrology-measurement-expo",
+            "title": "IndiaMetExpo – Precision Metrology & Measurement Expo",
             "image": "/images/casestudy/Exhibition/Casestudy2.jpg",
-            "alt": "IndiaMetExpo – Precision Metrology Expo"
+            "alt": "IndiaMetExpo precision coordinate metrology and calibration showcase"
           },
           {
-            "slug": "later-life-lending-summit",
+            "slug": "maxx-manufacturing-leadership-summit",
             "title": "Maxx Business Media Manufacturing Leadership Summit",
             "image": "/images/casestudy/Conference/Casestudy5.jpg",
             "alt": "Maxx Business Media Manufacturing Leadership Summit"
@@ -5229,7 +5229,7 @@
     ]
   },
   {
-    "slug": "later-life-lending-summit",
+    "slug": "maxx-manufacturing-leadership-summit",
     "title": "Maxx Business Media Manufacturing Leadership Summit",
     "metaTitle": "Manufacturing Leadership Summit - Maxx Business Media",
     "description": "How Maxx Business Media convened industrial leaders, association heads and technology pioneers for a focused B2B manufacturing and media summit.",
@@ -5369,7 +5369,7 @@
             "links": [
               {
                 "href": "/our-work/financial-services",
-                "text": "Financial Services"
+                "text": "Industrial Business Forums"
               }
             ]
           },
@@ -5396,22 +5396,22 @@
         "hasLoadMore": true,
         "cards": [
           {
-            "slug": "mid-year-executive-seminar",
-            "title": "Maxx Business Media Executive Industry Seminar",
+            "slug": "indiametexpo-diemex-executive-industry-seminar",
+            "title": "IndiaMetExpo & DIEMEX Executive Industry Seminar",
             "image": "/images/casestudy/Events/Casestudy1.jpg",
-            "alt": "Maxx Business Media Executive Industry Seminar"
+            "alt": "Industry leaders attending an executive seminar at IndiaMetExpo and DIEMEX"
           },
           {
-            "slug": "renault-group-uk-dealer-conference",
-            "title": "DIEMEX Industry Summit & Buyer Meet",
+            "slug": "diemex-industry-summit-oems-toolmakers-buyer-meet",
+            "title": "DIEMEX Industry Summit – OEMs, Toolmakers & Buyer Meet",
             "image": "/images/casestudy/Conference/Casestudy3.jpg",
-            "alt": "DIEMEX Industry Summit & Buyer Meet"
+            "alt": "DIEMEX Industry Summit"
           },
           {
-            "slug": "pri-in-person-conference",
-            "title": "DIEMEX Technical Conference & Tooling Forum",
+            "slug": "diemex-technical-conference-precision-tooling",
+            "title": "DIEMEX Technical Conference – Precision Tooling & Die Engineering",
             "image": "/images/casestudy/Conference/Casestudy2.jpg",
-            "alt": "DIEMEX Technical Conference & Tooling Forum"
+            "alt": "DIEMEX Technical Conference"
           }
         ]
       }
@@ -5549,7 +5549,7 @@
             "links": [
               {
                 "href": "/our-work/financial-services",
-                "text": "Financial Services"
+                "text": "Industrial Business Forums"
               }
             ]
           },
@@ -5578,26 +5578,26 @@
             "slug": "diemex-robotics-automation-media",
             "title": "DIEMEX Robotics & Smart Manufacturing Media",
             "image": "/images/casestudy/Indusrtial Media/Casestudy5.jpg",
-            "alt": "DIEMEX Robotics & Smart Manufacturing Media"
+            "alt": "DIEMEX Robotics and Smart Manufacturing Industrial Media"
           },
           {
             "slug": "diemex-outdoor-venue-branding",
             "title": "DIEMEX Outdoor, Registration & Venue Brand Activation",
             "image": "/images/casestudy/sponsorship/Casestudy2.jpg",
-            "alt": "DIEMEX Outdoor, Registration & Venue Brand Activation"
+            "alt": "DIEMEX Venue and Registration Brand Activation"
           },
           {
             "slug": "indiametexpo-conference-sponsorship",
             "title": "IndiaMetExpo Conference & Stage Sponsorship",
             "image": "/images/casestudy/sponsorship/Casestudy3.jpg",
-            "alt": "IndiaMetExpo Conference & Stage Sponsorship"
+            "alt": "IndiaMetExpo Conference and Stage Sponsorship"
           }
         ]
       }
     ]
   },
   {
-    "slug": "mid-year-executive-seminar",
+    "slug": "indiametexpo-diemex-executive-industry-seminar",
     "title": "IndiaMetExpo & DIEMEX Executive Industry Seminar",
     "metaTitle": "IndiaMetExpo & DIEMEX Executive Seminar - Maxx Business Media",
     "description": "How Maxx Business Media organises invite-only executive seminars and corporate leadership gatherings for manufacturing and B2B partners.",
@@ -5746,22 +5746,22 @@
         "hasLoadMore": true,
         "cards": [
           {
-            "slug": "bae-systems-agm",
+            "slug": "diemex-vip-exhibitor-networking-evening",
             "title": "DIEMEX VIP & Exhibitor Networking Evening",
             "image": "/images/casestudy/Events/Casestudy3.jpg",
-            "alt": "DIEMEX VIP & Exhibitor Networking Evening"
+            "alt": "DIEMEX VIP and exhibitor evening networking programme"
           },
           {
-            "slug": "sibos-food-hall-closing-event",
-            "title": "Maxx Business Media Awards & Gala Evening",
+            "slug": "maxx-awards-gala-industry-networking",
+            "title": "Maxx Business Media Awards, Gala & Industry Networking",
             "image": "/images/casestudy/Events/Casestudy6.jpg",
-            "alt": "Maxx Business Media Awards & Gala Evening"
+            "alt": "Maxx Business Media awards ceremony and industry networking gala"
           },
           {
-            "slug": "later-life-lending-summit",
-            "title": "Maxx Business Media Manufacturing Summit",
+            "slug": "maxx-manufacturing-leadership-summit",
+            "title": "Maxx Business Media Manufacturing Leadership Summit",
             "image": "/images/casestudy/Conference/Casestudy5.jpg",
-            "alt": "Maxx Business Media Manufacturing Summit"
+            "alt": "Maxx Business Media Manufacturing Leadership Summit"
           }
         ]
       }
@@ -5769,8 +5769,8 @@
   },
   {
     "slug": "fitness-fest-expo",
-    "title": "Fitness Fest Live – Strength & Functional Fitness Arena",
-    "metaTitle": "Fitness Fest Live Arena - Maxx Business Media",
+    "title": "Fitness Fest Expo – Community & Brand Festival",
+    "metaTitle": "Fitness Fest Expo Community & Brand Festival - Maxx Business Media",
     "description": "Discover how Maxx Business Media delivers Fitness Fest Expo—a vibrant community festival combining fitness showcases, food, wellness and brand experiences.",
     "cardImage": "/images/casestudy/Events/Casestudy1.jpg",
     "cardAlt": "Athletes competing in the Fitness Fest functional fitness arena",
@@ -6460,22 +6460,22 @@
         "introDescription": "It’s our simple passion and purpose, and along with our niche, connecting people and brands, it keeps us focused on what we are all about.",
         "cards": [
           {
-            "slug": "denza-flash-charging-showcase",
-            "title": "Fitness Fest Live – Strength & Brand Showcase",
+            "slug": "fitness-fest-strength-endurance-showcase",
+            "title": "Fitness Fest Live – Strength, Endurance & Brand Showcase",
             "image": "/images/casestudy/Events/Casestudy2.jpg",
-            "alt": "Fitness Fest Live – Strength & Brand Showcase"
+            "alt": "Fitness Fest Live strength, endurance and sponsor brand activation showcase"
           },
           {
-            "slug": "audi-pro-track-and-graduation",
-            "title": "Fitness Fest Challenge & Brand Activation",
+            "slug": "fitness-fest-challenge-competitions-activation",
+            "title": "Fitness Fest Challenge – Live Competitions & Brand Activation",
             "image": "/images/casestudy/Events/Casestudy8.jpg",
-            "alt": "Fitness Fest Challenge & Brand Activation"
+            "alt": "Fitness Fest live competitions and interactive sponsor challenges"
           },
           {
-            "slug": "renault-pro-conference",
-            "title": "Fitness Fest Conference & Wellness Forum",
+            "slug": "fitness-fest-conference-wellness-forum",
+            "title": "Fitness Fest Conference – Wellness, Strength & Industry Forum",
             "image": "/images/casestudy/Conference/Casestudy1.jpg",
-            "alt": "Fitness Fest Conference & Wellness Forum"
+            "alt": "Fitness Fest Conference stage and audience"
           }
         ]
       }
@@ -7120,7 +7120,7 @@
             "links": [
               {
                 "href": "/our-work/financial-services",
-                "text": "Financial Services"
+                "text": "Industrial Business Forums"
               }
             ]
           },
@@ -7146,11 +7146,11 @@
             "slug": "diemex-industrial-media-hub",
             "title": "DIEMEX & ToolingTrends – Industrial Media Hub",
             "image": "/images/casestudy/Indusrtial Media/Casestudy1.jpg",
-            "alt": "DIEMEX & ToolingTrends – Industrial Media Hub"
+            "alt": "DIEMEX and ToolingTrends Industrial Media Hub"
           },
           {
             "slug": "indiametexpo-media-campaigns",
-            "title": "IndiaMetExpo Integrated B2B Media Campaigns",
+            "title": "IndiaMetExpo Integrated B2B Media & Audience Campaigns",
             "image": "/images/casestudy/Indusrtial Media/Casestudy7.jpg",
             "alt": "IndiaMetExpo Integrated B2B Media Campaigns"
           },
@@ -7158,7 +7158,7 @@
             "slug": "toolingtrends-digital-platform",
             "title": "ToolingTrends.com – Global Die & Mould Media Platform",
             "image": "/images/casestudy/Indusrtial Media/Casestudy3.jpg",
-            "alt": "ToolingTrends.com – Global Die & Mould Media Platform"
+            "alt": "ToolingTrends.com Industrial Media Platform"
           }
         ]
       }
@@ -7803,7 +7803,7 @@
             "links": [
               {
                 "href": "/our-work/pharmaceutical",
-                "text": "Pharmaceutical & Healthcare"
+                "text": "Medical & Pharma Tooling"
               }
             ]
           },
@@ -7827,28 +7827,28 @@
         "cards": [
           {
             "slug": "metrologyupdate-digital-platform",
-            "title": "MetrologyUpdate.com – Precision Measurement Media",
+            "title": "MetrologyUpdate.com – Precision Measurement & Quality Media",
             "image": "/images/casestudy/Indusrtial Media/Casestudy4.jpg",
-            "alt": "MetrologyUpdate.com – Precision Measurement Media"
+            "alt": "MetrologyUpdate.com Precision Measurement Media"
           },
           {
             "slug": "maxx-industrial-print-magazines",
-            "title": "Maxx Industrial Magazines – Print & Digital Publishing",
+            "title": "Maxx Industrial Magazines – Print & Digital B2B Publishing",
             "image": "/images/casestudy/Indusrtial Media/Casestudy6.jpg",
-            "alt": "Maxx Industrial Magazines – Print & Digital Publishing"
+            "alt": "Maxx Industrial Magazines Print and Digital Publishing"
           },
           {
-            "slug": "bae-systems-farnborough",
+            "slug": "indiametexpo-precision-metrology-measurement-expo",
             "title": "IndiaMetExpo – Precision Metrology & Measurement Expo",
             "image": "/images/casestudy/Exhibition/Casestudy2.jpg",
-            "alt": "IndiaMetExpo – Precision Metrology & Measurement Expo"
+            "alt": "IndiaMetExpo precision coordinate metrology and calibration showcase"
           }
         ]
       }
     ]
   },
   {
-    "slug": "renault-group-uk-dealer-conference",
+    "slug": "diemex-industry-summit-oems-toolmakers-buyer-meet",
     "title": "DIEMEX Industry Summit – OEMs, Toolmakers & Buyer Meet",
     "metaTitle": "DIEMEX Industry Summit - Maxx Business Media",
     "description": "How Maxx Business Media structured the DIEMEX Leadership Summit and hosted buyer-supplier programme for precision engineering and manufacturing.",
@@ -8015,19 +8015,19 @@
         "hasLoadMore": true,
         "cards": [
           {
-            "slug": "pri-in-person-conference",
-            "title": "DIEMEX Technical Conference & Tooling Forum",
+            "slug": "diemex-technical-conference-precision-tooling",
+            "title": "DIEMEX Technical Conference – Precision Tooling & Die Engineering",
             "image": "/images/casestudy/Conference/Casestudy2.jpg",
-            "alt": "DIEMEX Technical Conference & Tooling Forum"
+            "alt": "DIEMEX Technical Conference"
           },
           {
             "slug": "diemex-flagship-pavilion",
-            "title": "DIEMEX Flagship Industrial Pavilion & Live Zone",
+            "title": "DIEMEX Flagship Industrial Pavilion",
             "image": "/images/casestudy/Exhibition/Casestudy6.jpg",
-            "alt": "DIEMEX Flagship Industrial Pavilion & Live Zone"
+            "alt": "IndiaMetExpo and DIEMEX flagship industrial exhibition floor"
           },
           {
-            "slug": "later-life-lending-summit",
+            "slug": "maxx-manufacturing-leadership-summit",
             "title": "Maxx Business Media Manufacturing Leadership Summit",
             "image": "/images/casestudy/Conference/Casestudy5.jpg",
             "alt": "Maxx Business Media Manufacturing Leadership Summit"
@@ -8037,12 +8037,12 @@
     ]
   },
   {
-    "slug": "austral-uk-press-launch",
-    "title": "DIEMEX Flagship Exhibitor Launch & Networking Stage",
-    "metaTitle": "DIEMEX Flagship Exhibitor Launch Stage - Maxx Business Media",
+    "slug": "indiametexpo-product-launch-technical-live-demo",
+    "title": "IndiaMetExpo Product Launch & Technical Live Demo",
+    "metaTitle": "IndiaMetExpo Product Launch & Technical Live Demo - Maxx Business Media",
     "description": "How Maxx Business Media powers new product unveilings, media briefings and live technical demonstrations at IndiaMetExpo and DIEMEX.",
     "cardImage": "/images/casestudy/Events/Casestudy8.jpg",
-    "cardAlt": "DIEMEX central pavilion stage and exhibitor networking lounge",
+    "cardAlt": "IndiaMetExpo product unveiling, media briefing and live technical demo",
     "categories": [
       "events"
     ],
@@ -8066,7 +8066,7 @@
         "overlayOpacity": 0.7,
         "heading": {
           "level": 1,
-          "text": "DIEMEX Flagship Exhibitor Launch & Networking Stage",
+          "text": "IndiaMetExpo Product Launch & Technical Live Demo",
           "className": "heading-2"
         }
       },
@@ -8195,22 +8195,22 @@
         "hasLoadMore": true,
         "cards": [
           {
-            "slug": "bae-systems-farnborough",
-            "title": "IndiaMetExpo – Precision Metrology Expo",
+            "slug": "indiametexpo-precision-metrology-measurement-expo",
+            "title": "IndiaMetExpo – Precision Metrology & Measurement Expo",
             "image": "/images/casestudy/Exhibition/Casestudy2.jpg",
-            "alt": "IndiaMetExpo – Precision Metrology Expo"
+            "alt": "IndiaMetExpo precision coordinate metrology and calibration showcase"
           },
           {
-            "slug": "alk-at-eaaci-2025",
-            "title": "IndiaMetExpo Optical Inspection Showcase",
+            "slug": "indiametexpo-optical-inspection-testing-showcase",
+            "title": "IndiaMetExpo Optical Inspection & Testing Showcase",
             "image": "/images/casestudy/Exhibition/Casestudy10.jpg",
-            "alt": "IndiaMetExpo Optical Inspection Showcase"
+            "alt": "IndiaMetExpo non-contact optical inspection and testing showcase"
           },
           {
-            "slug": "cisco-world-of-solutions-live-theatres",
-            "title": "IndiaMetExpo Technical Seminars",
+            "slug": "indiametexpo-technical-seminars-metrology-theatre",
+            "title": "IndiaMetExpo Technical Seminars – Metrology & Quality Theatre",
             "image": "/images/casestudy/Conference/Casestudy4.jpg",
-            "alt": "IndiaMetExpo Technical Seminars"
+            "alt": "IndiaMetExpo Technical Seminars Theatre"
           }
         ]
       }
@@ -8855,7 +8855,7 @@
             "links": [
               {
                 "href": "/our-work/financial-services",
-                "text": "Financial Services"
+                "text": "Industrial Business Forums"
               }
             ]
           },
@@ -8881,31 +8881,31 @@
             "slug": "diemex-industrial-media-hub",
             "title": "DIEMEX & ToolingTrends – Industrial Media Hub",
             "image": "/images/casestudy/Indusrtial Media/Casestudy1.jpg",
-            "alt": "DIEMEX & ToolingTrends – Industrial Media Hub"
+            "alt": "DIEMEX and ToolingTrends Industrial Media Hub"
           },
           {
             "slug": "metrologyupdate-digital-platform",
-            "title": "MetrologyUpdate.com – Precision Measurement Media",
+            "title": "MetrologyUpdate.com – Precision Measurement & Quality Media",
             "image": "/images/casestudy/Indusrtial Media/Casestudy4.jpg",
-            "alt": "MetrologyUpdate.com – Precision Measurement Media"
+            "alt": "MetrologyUpdate.com Precision Measurement Media"
           },
           {
-            "slug": "bae-systems-at-dsei",
+            "slug": "diemex-international-die-mould-exhibition",
             "title": "DIEMEX – International Die & Mould Exhibition",
             "image": "/images/casestudy/Exhibition/Casestudy1.jpg",
-            "alt": "DIEMEX – International Die & Mould Exhibition"
+            "alt": "DIEMEX International Die and Mould Exhibition stage presentation"
           }
         ]
       }
     ]
   },
   {
-    "slug": "sibos-food-hall-closing-event",
-    "title": "DIEMEX & IndiaMetExpo Industry Leadership Panel",
-    "metaTitle": "DIEMEX & IndiaMetExpo Leadership Panel - Maxx Business Media",
+    "slug": "maxx-awards-gala-industry-networking",
+    "title": "Maxx Business Media Awards, Gala & Industry Networking",
+    "metaTitle": "Maxx Business Media Awards, Gala & Industry Networking - Maxx Business Media",
     "description": "See how Maxx Business Media stages awards ceremonies, industry recognition galas and community celebration evenings.",
     "cardImage": "/images/casestudy/Events/Casestudy6.jpg",
-    "cardAlt": "Speakers on stage during the DIEMEX and IndiaMetExpo leadership panel",
+    "cardAlt": "Maxx Business Media awards ceremony and industry networking gala",
     "categories": [
       "events"
     ],
@@ -8929,7 +8929,7 @@
         "overlayOpacity": 0.7,
         "heading": {
           "level": 1,
-          "text": "DIEMEX & IndiaMetExpo Industry Leadership Panel",
+          "text": "Maxx Business Media Awards, Gala & Industry Networking",
           "className": "heading-2"
         }
       },
@@ -9031,7 +9031,7 @@
             "links": [
               {
                 "href": "/our-work/financial-services",
-                "text": "Financial Services"
+                "text": "Industrial Business Forums"
               }
             ]
           },
@@ -9058,22 +9058,22 @@
         "hasLoadMore": true,
         "cards": [
           {
-            "slug": "bae-systems-agm",
+            "slug": "diemex-vip-exhibitor-networking-evening",
             "title": "DIEMEX VIP & Exhibitor Networking Evening",
             "image": "/images/casestudy/Events/Casestudy3.jpg",
-            "alt": "DIEMEX VIP & Exhibitor Networking Evening"
+            "alt": "DIEMEX VIP and exhibitor evening networking programme"
           },
           {
-            "slug": "mid-year-executive-seminar",
-            "title": "Maxx Business Media Executive Industry Seminar",
+            "slug": "indiametexpo-diemex-executive-industry-seminar",
+            "title": "IndiaMetExpo & DIEMEX Executive Industry Seminar",
             "image": "/images/casestudy/Events/Casestudy1.jpg",
-            "alt": "Maxx Business Media Executive Industry Seminar"
+            "alt": "Industry leaders attending an executive seminar at IndiaMetExpo and DIEMEX"
           },
           {
             "slug": "fitness-fest-expo",
             "title": "Fitness Fest Expo – Community & Brand Festival",
             "image": "/images/casestudy/Events/Casestudy5.jpg",
-            "alt": "Fitness Fest Expo – Community & Brand Festival"
+            "alt": "Athletes competing in the Fitness Fest functional fitness arena"
           }
         ]
       }
@@ -9211,7 +9211,7 @@
             "links": [
               {
                 "href": "/our-work/financial-services",
-                "text": "Financial Services"
+                "text": "Industrial Business Forums"
               }
             ]
           },
@@ -9240,26 +9240,26 @@
             "slug": "diemex-title-sponsorship",
             "title": "DIEMEX Title & Presenting Exhibition Sponsorship",
             "image": "/images/casestudy/sponsorship/Casestudy1.jpg",
-            "alt": "DIEMEX Title & Presenting Exhibition Sponsorship"
+            "alt": "DIEMEX Title and Presenting Sponsorship"
           },
           {
             "slug": "indiametexpo-brand-partnerships",
             "title": "IndiaMetExpo & Industrial Media Brand Partnerships",
             "image": "/images/casestudy/sponsorship/Casestudy4.jpg",
-            "alt": "IndiaMetExpo & Industrial Media Brand Partnerships"
+            "alt": "IndiaMetExpo Exhibition Booth and Brand Partnerships"
           },
           {
             "slug": "diemex-industrial-media-hub",
             "title": "DIEMEX & ToolingTrends – Industrial Media Hub",
             "image": "/images/casestudy/Indusrtial Media/Casestudy1.jpg",
-            "alt": "DIEMEX & ToolingTrends – Industrial Media Hub"
+            "alt": "DIEMEX and ToolingTrends Industrial Media Hub"
           }
         ]
       }
     ]
   },
   {
-    "slug": "societe-generale",
+    "slug": "indiametexpo-quality-inspection-cmm-zone",
     "title": "IndiaMetExpo Quality Inspection & CMM Zone",
     "metaTitle": "IndiaMetExpo Quality Inspection & CMM Zone - Maxx Business Media",
     "description": "How Maxx Business Media delivered a focused precision inspection, calibration lab and optical metrology showcase at IndiaMetExpo.",
@@ -9294,7 +9294,7 @@
       },
       {
         "kind": "masonry-image-grid",
-        "introTitle": "IndiaMetExpo Quality Inspection & Calibration Zone",
+        "introTitle": "IndiaMetExpo Quality Inspection & CMM Zone",
         "introTagline": "Precision measurement standards for modern manufacturing.",
         "introBody": [
           {
@@ -9390,7 +9390,7 @@
             "links": [
               {
                 "href": "/our-work/financial-services",
-                "text": "Financial Services"
+                "text": "Industrial Business Forums"
               }
             ]
           },
@@ -9417,22 +9417,22 @@
         "hasLoadMore": true,
         "cards": [
           {
-            "slug": "bae-systems-farnborough",
-            "title": "IndiaMetExpo – Precision Metrology Expo",
+            "slug": "indiametexpo-precision-metrology-measurement-expo",
+            "title": "IndiaMetExpo – Precision Metrology & Measurement Expo",
             "image": "/images/casestudy/Exhibition/Casestudy2.jpg",
-            "alt": "IndiaMetExpo – Precision Metrology Expo"
+            "alt": "IndiaMetExpo precision coordinate metrology and calibration showcase"
           },
           {
-            "slug": "alk-at-eaaci-2025",
-            "title": "IndiaMetExpo Optical Inspection Showcase",
+            "slug": "indiametexpo-optical-inspection-testing-showcase",
+            "title": "IndiaMetExpo Optical Inspection & Testing Showcase",
             "image": "/images/casestudy/Exhibition/Casestudy10.jpg",
-            "alt": "IndiaMetExpo Optical Inspection Showcase"
+            "alt": "IndiaMetExpo non-contact optical inspection and testing showcase"
           },
           {
-            "slug": "cisco-world-of-solutions-live-theatres",
-            "title": "IndiaMetExpo Technical Seminars",
+            "slug": "indiametexpo-technical-seminars-metrology-theatre",
+            "title": "IndiaMetExpo Technical Seminars – Metrology & Quality Theatre",
             "image": "/images/casestudy/Conference/Casestudy4.jpg",
-            "alt": "IndiaMetExpo Technical Seminars"
+            "alt": "IndiaMetExpo Technical Seminars Theatre"
           }
         ]
       }
@@ -10077,7 +10077,7 @@
             "links": [
               {
                 "href": "/our-work/financial-services",
-                "text": "Financial Services"
+                "text": "Industrial Business Forums"
               }
             ]
           },
@@ -10103,19 +10103,19 @@
             "slug": "diemex-industrial-media-hub",
             "title": "DIEMEX & ToolingTrends – Industrial Media Hub",
             "image": "/images/casestudy/Indusrtial Media/Casestudy1.jpg",
-            "alt": "DIEMEX & ToolingTrends – Industrial Media Hub"
+            "alt": "DIEMEX and ToolingTrends Industrial Media Hub"
           },
           {
             "slug": "metrologyupdate-digital-platform",
-            "title": "MetrologyUpdate.com – Precision Measurement Media",
+            "title": "MetrologyUpdate.com – Precision Measurement & Quality Media",
             "image": "/images/casestudy/Indusrtial Media/Casestudy4.jpg",
-            "alt": "MetrologyUpdate.com – Precision Measurement Media"
+            "alt": "MetrologyUpdate.com Precision Measurement Media"
           },
           {
-            "slug": "bae-systems-at-dsei",
+            "slug": "diemex-international-die-mould-exhibition",
             "title": "DIEMEX – International Die & Mould Exhibition",
             "image": "/images/casestudy/Exhibition/Casestudy1.jpg",
-            "alt": "DIEMEX – International Die & Mould Exhibition"
+            "alt": "DIEMEX International Die and Mould Exhibition stage presentation"
           }
         ]
       }

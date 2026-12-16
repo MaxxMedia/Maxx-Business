@@ -12,16 +12,26 @@ const TECHNOLOGY_SERVICE_ITEMS: ServiceGridItem[] = [
         </h5>
         <ul>
           <li>
-            <p>Developer and partner conferences, tech forums, summits and roadshows</p>
+            <p>
+              IndiaMetExpo showcases for CMMs, 3D laser scanners, optical metrology and automated
+              inspection
+            </p>
           </li>
           <li>
-            <p>Demo zones, hands‑on labs, sandboxes and certification hubs</p>
+            <p>
+              CAD/CAM software, CNC automation, robotics and Industry 4.0 smart manufacturing zones
+              at DIEMEX
+            </p>
           </li>
           <li>
-            <p>Keynote stagecraft, content design and live/broadcast production</p>
+            <p>
+              Live metrology seminar theatres, technical keynotes and calibration workshops
+            </p>
           </li>
           <li>
-            <p>Event tech stack includes registration, apps, personal schedules, real‑time analytics</p>
+            <p>
+              Always-on B2B digital publishing via MetrologyUpdate.com and ToolingTrends.com
+            </p>
           </li>
         </ul>
       </>
@@ -37,16 +47,16 @@ const TECHNOLOGY_SERVICE_ITEMS: ServiceGridItem[] = [
         </h5>
         <ul>
           <li>
-            <p>Clarity over jargon</p>
+            <p>Technical clarity connecting hardware innovators with shop-floor engineers</p>
           </li>
           <li>
-            <p>Fast decisions, solid governance</p>
+            <p>Live demonstration theatres built for hands-on probing, scanning and software walkthroughs</p>
           </li>
           <li>
-            <p>Sustainable choices measured and reported</p>
+            <p>Integrated digital registration, lead capture and post-show media amplification</p>
           </li>
           <li>
-            <p>Global associate network gives you scale without complexity</p>
+            <p>Year-round B2B newsletters, product spotlights and industry news coverage</p>
           </li>
         </ul>
       </>
@@ -62,13 +72,13 @@ const TECHNOLOGY_SERVICE_ITEMS: ServiceGridItem[] = [
         </h5>
         <ul>
           <li>
-            <p>Higher session satisfaction and dwell time</p>
+            <p>Qualified product evaluations from QA heads, R&amp;D teams and automation buyers</p>
           </li>
           <li>
-            <p>Stronger community engagement and NPS</p>
+            <p>Higher technical seminar engagement and live booth demonstrations</p>
           </li>
           <li>
-            <p>Clear product education metrics that support adoption</p>
+            <p>Sustained digital reach across India’s manufacturing and metrology ecosystem</p>
           </li>
         </ul>
       </>
@@ -76,20 +86,19 @@ const TECHNOLOGY_SERVICE_ITEMS: ServiceGridItem[] = [
   },
 ];
 
-/** Technology sector services grid section for `/our-work/technology`. */
+/** Industrial technology and metrology services grid section for `/our-work/technology`. */
 export default function TechnologyServicesSection() {
   return (
     <ServiceGridBlock
       id="block-69ba84042fa07"
-      heading="Technology conferences and events that turn adoption into advocacy"
+      heading="Industrial Technology, Precision Metrology & Digital Media Platforms"
       headingColor="#ffffff"
       intro={
         <p>
-          For developer conferences, partner ecosystems, product demos and showcase labs, we
-          translate complex technology into experiences people can grasp, enjoy and champion. We
-          plan the content architecture, design intuitive spaces, and integrate digital tools into
-          sessions, demos and data flow as one. We create powerful human experiences that help
-          communities learn, connect and build.
+          Maxx Business Media bridges live industrial technology showcases and specialised digital
+          media. Across IndiaMetExpo, DIEMEX, MetrologyUpdate.com and ToolingTrends.com, we help
+          metrology leaders, robotics integrators, CAD/CAM developers and smart manufacturing
+          pioneers demonstrate precision technology directly to engineering decision-makers.
         </p>
       }
       items={TECHNOLOGY_SERVICE_ITEMS}

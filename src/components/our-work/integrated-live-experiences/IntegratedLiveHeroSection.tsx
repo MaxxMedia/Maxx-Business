@@ -10,11 +10,10 @@ export default function IntegratedLiveHeroSection() {
         aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
         image={{
           src: '/images/headder/Industral.jpg',
-          alt: 'Exhibition stands at Cisco World of Solutions',
+          alt: 'Maxx Business Media Industrial Media and Publishing platforms',
           width: '2072',
           height: '1596',
-          srcSet:
-            '/images/headder/Industral.jpg 2072w, /wp-content/uploads/2026/03/Cisco-Live-World-of-Solutions-7-1024x789.jpg 1024w, /wp-content/uploads/2026/03/Cisco-Live-World-of-Solutions-7-2048x1578.jpg 2048w',
+          srcSet: '/images/headder/Industral.jpg 2072w',
           sizes: '100vw',
         }}
         overlayOpacity={0.7}

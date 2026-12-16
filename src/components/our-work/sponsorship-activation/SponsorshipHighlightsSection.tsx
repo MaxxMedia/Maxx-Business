@@ -9,7 +9,7 @@ export default function SponsorshipHighlightsSection() {
       media={{
         type: 'image',
         src: '/images/highlights/sponsorship.jpg',
-        alt: '',
+        alt: 'DIEMEX and IndiaMetExpo brand partnership and sponsorship visibility',
         srcSet: '/images/highlights/sponsorship.jpg 1024w',
         sizes: 'auto, (min-width: 992px) 50vw, 100vw',
         parallaxSpeed: '.8',

@@ -12,9 +12,23 @@ import {
 } from '@/components/our-work/integrated-live-experiences';
 
 export const metadata: Metadata = {
-  title: 'Industrial Media & Publishing | Maxx Business Media ',
+  title: 'Industrial Media & Publishing | Maxx Business Media',
   description:
-    'Discover how Maxx Business Media  creates integrated experiences that connect brands with audiences through seamless, multi-channel marketing and communications.',
+    'B2B industrial publishing, print and digital magazines, and industry portals including ToolingTrends.com and MetrologyUpdate.com by Maxx Business Media.',
+  openGraph: {
+    title: 'Industrial Media & Publishing | Maxx Business Media',
+    description:
+      'B2B industrial publishing, print and digital magazines, and portals including ToolingTrends.com and MetrologyUpdate.com.',
+    url: '/our-work/integrated-live-experiences',
+    images: [{ url: '/images/headder/Industral.jpg', alt: 'Maxx Business Media Industrial Media and Publishing' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Industrial Media & Publishing | Maxx Business Media',
+    description:
+      'B2B industrial media, print magazines, ToolingTrends.com, and MetrologyUpdate.com by Maxx Business Media.',
+    images: ['/images/headder/Industral.jpg'],
+  },
 };
 
 export default function OurWorkIntegratedLiveExperiencesPage() {

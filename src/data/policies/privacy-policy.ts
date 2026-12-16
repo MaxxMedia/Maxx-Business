@@ -1,22 +1,22 @@
 import type { PolicyPageData } from '@/components/templates/PolicyPageTemplate';
 import {
   br,
+  exhibitionHeroBanner,
   heading,
   link,
   list,
   p,
   policySection,
-  sibosHeroBanner,
   spanColor,
   strong,
 } from './shared';
 
-const CONTACT_EMAIL_HREF = 'mailto:hello@Maxx Business Media .com';
-const CONTACT_EMAIL_TEXT = 'hello@Maxx Business Media .com';
+const CONTACT_EMAIL_HREF = 'mailto:pad@maxxmedia.in';
+const CONTACT_EMAIL_TEXT = 'pad@maxxmedia.in';
 const NBSP = '\u00a0';
 
 export const PRIVACY_POLICY_DATA: PolicyPageData = {
-  hero: sibosHeroBanner('Privacy statement', 2),
+  hero: exhibitionHeroBanner('Privacy Statement', 2),
   sections: [
     policySection('block-6977a2aa836ab', [
       heading(1, spanColor('#ffffff', strong('Who we are'))),
@@ -24,7 +24,7 @@ export const PRIVACY_POLICY_DATA: PolicyPageData = {
         spanColor(
           '#e6e6e7',
           strong(
-            'Maxx Business Media Pvt. Ltd. is an India-based business-to-business (B2B) exhibition, conference and media company. We organise trade exhibitions, industry conferences and business events, and publish industry-focused magazines and digital content. Our business office is at T8/T9, Swastik Manandi Arcade, Seshadripuram, Bengaluru, Karnataka, India. For our registered-office details or corporate identification details, please contact us.'
+            'Maxx Business Media Pvt. Ltd. is an India-based business-to-business (B2B) exhibition, conference and media company. We organise trade exhibitions, industry conferences and business events, and publish industry-focused magazines and digital content. Our corporate office is at T8 & T9, Swastik Manandi Arcade, Subedar Chatram Road, Seshadripuram, Bengaluru 560020, Karnataka, India. For registered-office or corporate identification details, please contact us.'
           )
         )
       ),
@@ -84,7 +84,7 @@ export const PRIVACY_POLICY_DATA: PolicyPageData = {
         spanColor('#e6e6e7', '(c) Billing Information.'),
         ' If you contract us for event services, we will require your billing information in order to process the transaction. Billing information includes your name, address, telephone number, credit, debit or bank details and other information necessary to process the transaction.',
         br(),
-        ` We do not store credit card numbers; this information is discarded after your transaction has${NBSP} been processed.`
+        ` We do not store credit card numbers; this information is discarded after your transaction has been processed.`
       ),
       p(
         spanColor('#e6e6e7', '(d) Use of our website'),
@@ -140,7 +140,7 @@ export const PRIVACY_POLICY_DATA: PolicyPageData = {
       p('We may disclose your personal information to third parties:'),
       list([
         [
-          'If we need to do so to our selected suppliers to enable us to deal with your request Further information is available upon request at ',
+          'If we need to do so to our selected suppliers to enable us to deal with your request. Further information is available upon request at ',
           spanColor('#ffffff', link(CONTACT_EMAIL_HREF, [CONTACT_EMAIL_TEXT])),
         ],
         [
@@ -188,7 +188,7 @@ export const PRIVACY_POLICY_DATA: PolicyPageData = {
       ),
       p(
         spanColor('#e6e6e7', '(c) ', strong('Disclosure.')),
-        ' Maxx Business Media Pvt. Ltd.may disclose personal information under the following circumstances:'
+        ' Maxx Business Media Pvt. Ltd. may disclose personal information under the following circumstances:'
       ),
       list([
         [
@@ -205,10 +205,10 @@ export const PRIVACY_POLICY_DATA: PolicyPageData = {
       p('Details of retention periods for different aspects of your personal data are available upon request from us.'),
       heading(2, spanColor('#ffffff', 'Confidentiality and Security')),
       p(
-        `We use physical, electronic, and procedural safeguards to protect personal information – Our IT arrangements aspire to “Data Protection by Design” and should be able to detect a significant data breach. Where such a breach could result in discrimination, damage to reputation, financial loss, loss of confidentiality or any other significant economic or social disadvantage we will notify the relevant person, client or authority as required by applicable Indian law and the contractual arrangements governing the processing.${NBSP}${NBSP} Where a breach is likely to result in a high risk to the rights and freedoms of individual data subjects, we will also notify those concerned directly and at the earliest practical opportunity. We will investigate security incidents and take reasonable corrective action to reduce the risk of recurrence.`
+        `We use physical, electronic, and procedural safeguards to protect personal information – Our IT arrangements aspire to “Data Protection by Design” and should be able to detect a significant data breach. Where such a breach could result in discrimination, damage to reputation, financial loss, loss of confidentiality or any other significant economic or social disadvantage we will notify the relevant person, client or authority as required by applicable Indian law and the contractual arrangements governing the processing. Where a breach is likely to result in a high risk to the rights and freedoms of individual data subjects, we will also notify those concerned directly and at the earliest practical opportunity. We will investigate security incidents and take reasonable corrective action to reduce the risk of recurrence.`
       ),
       p(
-        'By using our services or providing personal information to us, you are consenting to Maxx Business Media Pvt. Ltd.communicating with you electronically regarding security, privacy, and administrative issues related to your use of our services. We may post a notice on our website if a security breach occurs. In these circumstances, we may also send an email to you at the email address you have provided to us.'
+        'By using our services or providing personal information to us, you are consenting to Maxx Business Media Pvt. Ltd. communicating with you electronically regarding security, privacy, and administrative issues related to your use of our services. We may post a notice on our website if a security breach occurs. In these circumstances, we may also send an email to you at the email address you have provided to us.'
       ),
       p(
         'Data transmissions over the Internet are not 100% secure. Consequently, we cannot guarantee or warrant the security of any information you transmit to us and you do so at your own risk. Once we receive your transmission, we use reasonable efforts to ensure security on our systems.'
@@ -244,7 +244,7 @@ export const PRIVACY_POLICY_DATA: PolicyPageData = {
       p(
         'Maxx Business Media Pvt. Ltd. may revise or update this Privacy Policy from time to time. The updated version will be published on this website with a revised effective date. We encourage you to review this page periodically.'
       ),
-      heading(2, spanColor('#ffffff', 'Contacting Maxx Business Media ')),
+      heading(2, spanColor('#ffffff', 'Contacting Maxx Business Media')),
       p(
         'If you have a privacy question, request or grievance concerning Maxx Business Media Pvt. Ltd. or this Privacy Policy, please contact us at ',
         spanColor('#ffffff', link(CONTACT_EMAIL_HREF, [CONTACT_EMAIL_TEXT]))

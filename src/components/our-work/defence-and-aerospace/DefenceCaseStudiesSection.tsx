@@ -8,28 +8,28 @@ const DEFENCE_FILTERS = [
 
 const DEFENCE_CASE_STUDIES = [
   {
-    slug: 'bae-systems-at-dsei',
-    title: 'BAE Systems at DSEI',
-    cardImage: '/wp-content/uploads/2026/08/BAE-Systems-6-1024x676.jpg',
-    cardAlt: '',
+    slug: 'diemex-international-die-mould-exhibition',
+    title: 'DIEMEX – International Die & Mould Exhibition',
+    cardImage: '/images/casestudy/Exhibition/Casestudy1.jpg',
+    cardAlt: 'DIEMEX International Die and Mould Exhibition stage presentation',
   },
   {
-    slug: 'mid-year-executive-seminar',
-    title: 'Mid-Year Executive Seminar',
-    cardImage: '/wp-content/uploads/2026/08/Executive-summit-2-1024x676.jpg',
-    cardAlt: '',
+    slug: 'indiametexpo-diemex-executive-industry-seminar',
+    title: 'IndiaMetExpo & DIEMEX Executive Industry Seminar',
+    cardImage: '/images/casestudy/Events/Casestudy5.jpg',
+    cardAlt: 'Industry leaders attending an executive seminar at IndiaMetExpo and DIEMEX',
   },
   {
-    slug: 'bae-systems-farnborough',
-    title: 'BAE Systems Farnborough',
-    cardImage: '/wp-content/uploads/2026/08/BAE-Systems-1-1024x676.jpg',
-    cardAlt: '',
+    slug: 'indiametexpo-precision-metrology-measurement-expo',
+    title: 'IndiaMetExpo – Precision Metrology & Measurement Expo',
+    cardImage: '/images/casestudy/Exhibition/Casestudy2.jpg',
+    cardAlt: 'IndiaMetExpo precision metrology, coordinate measurement and calibration showcase',
   },
   {
-    slug: 'bae-systems-agm',
-    title: 'BAE Systems AGM',
-    cardImage: '/wp-content/uploads/2026/08/BAE-AGM-2-1024x676.jpg',
-    cardAlt: '',
+    slug: 'diemex-vip-exhibitor-networking-evening',
+    title: 'DIEMEX VIP & Exhibitor Networking Evening',
+    cardImage: '/images/casestudy/Events/Casestudy3.jpg',
+    cardAlt: 'DIEMEX VIP and exhibitor evening networking programme',
   },
 ];
 
@@ -39,14 +39,12 @@ export default function DefenceCaseStudiesSection() {
     <WorkGridBlock
       id="block-6a7ed8ce0a5cd"
       backgroundColor="#05010f"
-      heading="Aerospace and Defence Event Experience"
+      heading="Aerospace & Defence Supply Chain Showcases"
       description={
         <p>
-          Our aerospace and defence heritage spans more than two decades of delivering exhibitions,
-          hospitality environments, conferences and stakeholder engagement programmes around the
-          world. From international air shows and defence exhibitions to executive hospitality and
-          temporary pavilion construction, we understand the unique demands of security-conscious,
-          high-profile environments and deliver experiences that engage audiences and drive results.
+          Explore how Maxx Business Media brings together high-precision tooling manufacturers,
+          coordinate metrology providers and engineering leaders through DIEMEX, IndiaMetExpo and
+          executive B2B forums.
         </p>
       }
       initialCategory="all"

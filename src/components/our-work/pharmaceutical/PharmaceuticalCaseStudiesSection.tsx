@@ -8,10 +8,10 @@ const PHARMACEUTICAL_FILTERS = [
 
 const PHARMACEUTICAL_CASE_STUDIES = [
   {
-    slug: 'alk-at-eaaci-2026',
-    title: 'ALK at EAACI',
-    cardImage: '/wp-content/uploads/2026/06/ALK-EAACI-Rapiergroup-6-1024x676.jpg',
-    cardAlt: 'ALK Eaaci Rapier Group',
+    slug: 'diemex-smart-manufacturing-automation-showcase',
+    title: 'DIEMEX Smart Manufacturing & Automation Showcase',
+    cardImage: '/images/casestudy/Exhibition/Casestudy3.jpg',
+    cardAlt: 'DIEMEX Smart Manufacturing and CNC Automation Showcase',
   },
   {
     slug: 'indiametexpo-media-campaigns',
@@ -20,26 +20,25 @@ const PHARMACEUTICAL_CASE_STUDIES = [
     cardAlt: 'IndiaMetExpo Integrated B2B Media Campaigns',
   },
   {
-    slug: 'alk-at-eaaci-2025',
-    title: 'ALK at EAACI',
-    cardImage: '/wp-content/uploads/2025/07/ALK-4-1024x789.jpg',
-    cardAlt: 'ALK exhibition stand',
+    slug: 'indiametexpo-optical-inspection-testing-showcase',
+    title: 'IndiaMetExpo Optical Inspection & Testing Showcase',
+    cardImage: '/images/casestudy/Exhibition/Casestudy10.jpg',
+    cardAlt: 'IndiaMetExpo non-contact optical inspection and testing showcase',
   },
 ];
 
-/** Filterable pharmaceutical case studies grid section for `/our-work/pharmaceutical`. */
+/** Filterable medical and pharma tooling case studies grid section for `/our-work/pharmaceutical`. */
 export default function PharmaceuticalCaseStudiesSection() {
   return (
     <WorkGridBlock
       id="block-696e663bd202b"
       backgroundColor="#05010f"
-      heading="Pharmaceutical Event Agency"
+      heading="Medical & Pharma Tooling Showcases"
       description={
         <p>
-          Our work in the pharmaceutical and healthcare sector blends scientific accuracy,
-          compliance, accessibility and clear audience journeys. These case studies show how we
-          support HCPs, patients and partners with carefully crafted congress experiences,
-          exhibitions and medical events that put people first.
+          Explore how Maxx Business Media showcases automated precision moulding, non-contact
+          optical inspection and targeted industrial media campaigns serving medical device and
+          pharmaceutical manufacturing.
         </p>
       }
       initialCategory="all"

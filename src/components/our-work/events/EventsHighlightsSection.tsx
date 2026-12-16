@@ -9,7 +9,7 @@ export default function EventsHighlightsSection() {
       media={{
         type: 'image',
         src: '/images/highlights/Events.jpg',
-        alt: 'Renault Dealer Conference',
+        alt: 'Fitness Fest Expo and Maxx Business Media live events',
         srcSet: '/images/highlights/Events.jpg 1024w',
         sizes: 'auto, (min-width: 992px) 50vw, 100vw',
       }}

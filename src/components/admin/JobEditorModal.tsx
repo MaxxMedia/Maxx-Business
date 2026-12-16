@@ -207,14 +207,14 @@ export default function JobEditorModal({
         if (e.target === e.currentTarget && !saving) onClose();
       }}
     >
-      <div className="my-4 w-full max-w-4xl rounded-2xl border border-white/15 bg-rapier-secondary p-6 text-white shadow-2xl md:p-8">
+      <div className="my-4 w-full max-w-4xl rounded-2xl border border-white/15 bg-maxx-secondary p-6 text-white shadow-2xl md:p-8">
         <div className="mb-6 flex items-center justify-between gap-4 border-b border-white/10 pb-4">
           <div>
             <h2 id="job-editor-title" className="m-0 text-2xl font-bold text-white">
               {isEditing ? 'Edit Job Posting' : 'Create Job Posting'}
             </h2>
             {isEditing && job && (
-              <p className="mt-1 mb-0 text-xs text-rapier-whitish/70">
+              <p className="mt-1 mb-0 text-xs text-maxx-whitish/70">
                 ID: {job.id} &middot; Slug: /careers/{job.slug}
               </p>
             )}
@@ -239,7 +239,7 @@ export default function JobEditorModal({
         <form onSubmit={handleSubmit} className="space-y-5">
           <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
             <div className="md:col-span-2">
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Job Title *
               </label>
               <input
@@ -248,12 +248,12 @@ export default function JobEditorModal({
                 value={title}
                 onChange={(e) => handleTitleChange(e.target.value)}
                 placeholder="e.g., Senior Event Producer"
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Slug (URL path)
               </label>
               <input
@@ -264,12 +264,12 @@ export default function JobEditorModal({
                   setSlug(e.target.value);
                 }}
                 placeholder="auto-generated-from-title"
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Department *
               </label>
               <input
@@ -278,12 +278,12 @@ export default function JobEditorModal({
                 value={department}
                 onChange={(e) => setDepartment(e.target.value)}
                 placeholder="e.g., Project Delivery"
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Location *
               </label>
               <input
@@ -291,19 +291,19 @@ export default function JobEditorModal({
                 required
                 value={location}
                 onChange={(e) => setLocation(e.target.value)}
-                placeholder="e.g., London / Saffron Walden, UK"
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                placeholder="e.g., Bengaluru / Pune, India"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Employment Type *
               </label>
               <select
                 value={employmentType}
                 onChange={(e) => setEmploymentType(e.target.value as EmploymentType)}
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white focus:border-rapier-purple focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white focus:border-maxx-purple focus:outline-none"
               >
                 {EMPLOYMENT_TYPES.map((opt) => (
                   <option key={opt.value} value={opt.value}>
@@ -314,7 +314,7 @@ export default function JobEditorModal({
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Workplace Type
               </label>
               <input
@@ -323,7 +323,7 @@ export default function JobEditorModal({
                 value={workplaceType}
                 onChange={(e) => setWorkplaceType(e.target.value)}
                 placeholder="Hybrid, On-site, or Remote"
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
               />
               <datalist id="workplace-type-options">
                 {WORKPLACE_TYPES.map((wt) => (
@@ -333,20 +333,20 @@ export default function JobEditorModal({
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Salary Range
               </label>
               <input
                 type="text"
                 value={salaryRange}
                 onChange={(e) => setSalaryRange(e.target.value)}
-                placeholder="e.g., £55,000 – £65,000"
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                placeholder="e.g., ₹8,00,000 – ₹12,00,000"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
               />
             </div>
 
             <div className="md:col-span-2">
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Summary *
               </label>
               <textarea
@@ -355,12 +355,12 @@ export default function JobEditorModal({
                 value={summary}
                 onChange={(e) => setSummary(e.target.value)}
                 placeholder="Concise overview shown on the /careers listing card"
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
               />
             </div>
 
             <div className="md:col-span-2">
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Full Description *
               </label>
               <textarea
@@ -369,12 +369,12 @@ export default function JobEditorModal({
                 value={description}
                 onChange={(e) => setDescription(e.target.value)}
                 placeholder="Detailed role responsibilities and context"
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Requirements (one per line)
               </label>
               <textarea
@@ -382,12 +382,12 @@ export default function JobEditorModal({
                 value={requirementsText}
                 onChange={(e) => setRequirementsText(e.target.value)}
                 placeholder={'5+ years in live event production\nStrong budget management skills'}
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Benefits (one per line)
               </label>
               <textarea
@@ -395,12 +395,12 @@ export default function JobEditorModal({
                 value={benefitsText}
                 onChange={(e) => setBenefitsText(e.target.value)}
                 placeholder={'Hybrid working model\n25 days annual leave'}
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Apply URL
               </label>
               <input
@@ -408,32 +408,32 @@ export default function JobEditorModal({
                 value={applyUrl}
                 onChange={(e) => setApplyUrl(e.target.value)}
                 placeholder="https://..."
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Apply Email
               </label>
               <input
                 type="email"
                 value={applyEmail}
                 onChange={(e) => setApplyEmail(e.target.value)}
-                placeholder="careers@Maxx Business Media .com"
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                placeholder="careers@maxxmedia.in"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Closing Date
               </label>
               <input
                 type="date"
                 value={closingDate}
                 onChange={(e) => setClosingDate(e.target.value)}
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white focus:border-rapier-purple focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white focus:border-maxx-purple focus:outline-none"
               />
             </div>
 
@@ -453,7 +453,7 @@ export default function JobEditorModal({
                   type="checkbox"
                   checked={featured}
                   onChange={(e) => setFeatured(e.target.checked)}
-                  className="h-4 w-4 accent-rapier-warm-yellow"
+                  className="h-4 w-4 accent-maxx-warm-yellow"
                 />
                 <span>Featured role</span>
               </label>

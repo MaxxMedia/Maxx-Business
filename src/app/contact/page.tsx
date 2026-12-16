@@ -5,7 +5,18 @@ import ContactPageView from '@/components/contact/ContactPageView';
 export const metadata: Metadata = {
   title: 'Contact Us | Maxx Business Media',
   description:
-    'Get in touch with Maxx Business Media to discuss exhibitions, conferences, sponsorships, and global event collaborations.',
+    'Get in touch with Maxx Business Media in Bengaluru to discuss DIEMEX, IndiaMetExpo, Fitness Fest, sponsorships, conferences, and B2B media partnerships.',
+  openGraph: {
+    title: 'Contact Us | Maxx Business Media',
+    description:
+      'Get in touch with Maxx Business Media in Bengaluru to discuss DIEMEX, IndiaMetExpo, Fitness Fest, sponsorships, conferences, and B2B media partnerships.',
+    url: '/contact',
+  },
+  twitter: {
+    title: 'Contact Us | Maxx Business Media',
+    description:
+      'Connect with Maxx Business Media to discuss exhibitions, conferences, sponsorships, and industrial media partnerships.',
+  },
 };
 
 export default function ContactPage() {

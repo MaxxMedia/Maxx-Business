@@ -7,10 +7,10 @@ export interface TeamPageViewProps {
 }
 
 const SOCIAL_ICON_BADGE_CLASS =
-  'inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] text-white shadow-[0_4px_14px_rgba(103,19,210,0.35)] transition-all duration-200 hover:-translate-y-0.5 hover:border-rapier-warm-yellow hover:text-rapier-warm-yellow';
+  'inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] text-white shadow-[0_4px_14px_rgba(103,19,210,0.35)] transition-all duration-200 hover:-translate-y-0.5 hover:border-maxx-warm-yellow hover:text-maxx-warm-yellow';
 
 const CONTACT_PILL_CLASS =
-  'inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-rapier-primary/80 px-4 py-2 text-xs font-semibold text-white no-underline transition-all duration-200 hover:border-rapier-warm-yellow/70 hover:text-rapier-warm-yellow';
+  'inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-maxx-primary/80 px-4 py-2 text-xs font-semibold text-white no-underline transition-all duration-200 hover:border-maxx-warm-yellow/70 hover:text-maxx-warm-yellow';
 
 const CONTACT_ICON_RING_CLASS =
   'inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] text-white';
@@ -21,33 +21,33 @@ export default function TeamPageView({
   backendUnavailable = false,
 }: TeamPageViewProps) {
   return (
-    <section className="bg-rapier-primary py-16 text-white lg:py-24">
+    <section className="bg-maxx-primary py-16 text-white lg:py-24">
       <div className="site-container">
         <div className="mb-12 max-w-3xl">
-          <p className="mb-2 font-[Mulish,sans-serif] text-[0.875rem] font-semibold uppercase tracking-[0.14em] text-rapier-warm-yellow">
+          <p className="mb-2 font-[Mulish,sans-serif] text-[0.875rem] font-semibold uppercase tracking-[0.14em] text-maxx-warm-yellow">
             Leadership &amp; Specialists
           </p>
           <h2 className="mb-4 text-[clamp(1.85rem,3.4vw,2.9rem)] font-bold tracking-[-0.03em] text-white">
             The people creating powerful business connections
           </h2>
-          <p className="m-0 text-[1.05rem] leading-[1.7] text-rapier-whitish">
+          <p className="m-0 text-[1.05rem] leading-[1.7] text-maxx-whitish">
             Our team brings together industry professionals, event organisers and media specialists, working together to deliver impactful exhibitions, conferences and industrial media initiatives.
           </p>
         </div>
 
         {backendUnavailable ? (
-          <div className="rounded-2xl border border-rapier-warm-yellow/40 bg-rapier-secondary p-8 text-center">
+          <div className="rounded-2xl border border-maxx-warm-yellow/40 bg-maxx-secondary p-8 text-center">
             <h3 className="mb-2 text-xl font-bold text-white">
               Team directory temporarily unavailable
             </h3>
-            <p className="m-0 text-sm text-rapier-whitish">
+            <p className="m-0 text-sm text-maxx-whitish">
               We&apos;re unable to load our team profiles right now. Please check back shortly.
             </p>
           </div>
         ) : members.length === 0 ? (
-          <div className="rounded-2xl border border-white/15 bg-rapier-secondary p-10 text-center">
+          <div className="rounded-2xl border border-white/15 bg-maxx-secondary p-10 text-center">
             <h3 className="mb-2 text-xl font-bold text-white">Team profiles coming soon</h3>
-            <p className="mx-auto mb-6 max-w-lg text-sm text-rapier-whitish">
+            <p className="mx-auto mb-6 max-w-lg text-sm text-maxx-whitish">
               Our leadership and delivery team profiles are being updated. Interested in joining
               Maxx Business Media?
             </p>
@@ -76,7 +76,7 @@ export default function TeamPageView({
                   className="grid grid-cols-1 items-stretch gap-6 lg:grid-cols-[360px_minmax(0,1fr)] lg:gap-8 xl:grid-cols-[400px_minmax(0,1fr)]"
                 >
                   {/* Left: Teammate Portrait Image */}
-                  <div className="relative overflow-hidden rounded-2xl border border-white/15 bg-rapier-secondary shadow-[0_18px_46px_rgba(0,0,0,0.32)]">
+                  <div className="relative overflow-hidden rounded-2xl border border-white/15 bg-maxx-secondary shadow-[0_18px_46px_rgba(0,0,0,0.32)]">
                     <div className="aspect-[4/4.3] h-full w-full lg:aspect-auto lg:min-h-[380px]">
                       <img
                         src={member.imageUrl}
@@ -102,13 +102,13 @@ export default function TeamPageView({
                       <h3 className="mb-1 text-[clamp(1.6rem,2.6vw,2.25rem)] font-bold leading-[1.15] tracking-[-0.02em] text-white">
                         {member.name}
                       </h3>
-                      <p className="mb-5 text-[1.05rem] font-semibold text-rapier-warm-yellow">
+                      <p className="mb-5 text-[1.05rem] font-semibold text-maxx-warm-yellow">
                         {member.role}
                       </p>
 
                       <div className="mb-6 h-px w-16 bg-[linear-gradient(90deg,#cc208e,#6713d2)]" />
 
-                      <div className="space-y-3.5 text-[1rem] leading-[1.7] text-rapier-whitish">
+                      <div className="space-y-3.5 text-[1rem] leading-[1.7] text-maxx-whitish">
                         {paragraphs.map((paragraph, idx) => (
                           <p key={idx} className="m-0 whitespace-pre-line">
                             {paragraph}
@@ -125,7 +125,7 @@ export default function TeamPageView({
                             {member.highlights.map((item, idx) => (
                               <span
                                 key={idx}
-                                className="rounded-full border border-white/15 bg-rapier-primary/70 px-3.5 py-1 text-xs font-medium text-rapier-whitish"
+                                className="rounded-full border border-white/15 bg-maxx-primary/70 px-3.5 py-1 text-xs font-medium text-maxx-whitish"
                               >
                                 {item}
                               </span>

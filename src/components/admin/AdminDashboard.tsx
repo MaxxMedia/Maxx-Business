@@ -143,8 +143,8 @@ export default function AdminDashboard() {
   if (checkingSession) {
     return (
       <div className="site-container py-20">
-        <div className="mx-auto max-w-md rounded-2xl border border-white/10 bg-rapier-secondary p-8 text-center">
-          <p className="m-0 text-sm text-rapier-whitish">
+        <div className="mx-auto max-w-md rounded-2xl border border-white/10 bg-maxx-secondary p-8 text-center">
+          <p className="m-0 text-sm text-maxx-whitish">
             Verifying administrator session...
           </p>
         </div>
@@ -155,7 +155,7 @@ export default function AdminDashboard() {
   if (!user) {
     return (
       <div className="site-container py-12 md:py-20">
-        <div className="mx-auto max-w-md overflow-hidden rounded-2xl border border-white/15 bg-rapier-secondary p-7 shadow-2xl md:p-9">
+        <div className="mx-auto max-w-md overflow-hidden rounded-2xl border border-white/15 bg-maxx-secondary p-7 shadow-2xl md:p-9">
           <div className="mb-6">
             <span className="inline-flex bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] px-3 py-1 font-[Mulish,sans-serif] text-xs font-semibold uppercase tracking-wider text-white">
               MAXX Admin
@@ -163,7 +163,7 @@ export default function AdminDashboard() {
             <h1 className="mt-4 mb-2 text-3xl font-bold tracking-tight text-white">
               Sign in
             </h1>
-            <p className="m-0 text-sm text-rapier-whitish/80">
+            <p className="m-0 text-sm text-maxx-whitish/80">
               Manage Maxx Business Media news articles, careers, and contact registrations.
             </p>
           </div>
@@ -178,7 +178,7 @@ export default function AdminDashboard() {
             <div>
               <label
                 htmlFor="admin-email"
-                className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish"
+                className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish"
               >
                 Email
               </label>
@@ -190,14 +190,14 @@ export default function AdminDashboard() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="admin@maxxmedia.in"
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-3 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-3 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
               />
             </div>
 
             <div>
               <label
                 htmlFor="admin-password"
-                className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish"
+                className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish"
               >
                 Password
               </label>
@@ -209,7 +209,7 @@ export default function AdminDashboard() {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="••••••••••••"
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-3 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-3 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
               />
             </div>
 
@@ -242,12 +242,12 @@ export default function AdminDashboard() {
         />
 
         <div className="min-w-0 space-y-6">
-          <header className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-white/10 bg-rapier-secondary p-5 md:p-6">
+          <header className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-white/10 bg-maxx-secondary p-5 md:p-6">
             <div>
               <h1 className="m-0 text-2xl font-bold tracking-tight text-white md:text-3xl">
                 {headerMeta.title}
               </h1>
-              <p className="mt-1 mb-0 text-xs text-rapier-whitish/80">
+              <p className="mt-1 mb-0 text-xs text-maxx-whitish/80">
                 {headerMeta.subtitle}
               </p>
             </div>

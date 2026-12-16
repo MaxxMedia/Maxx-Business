@@ -67,7 +67,7 @@ export default function FaqAccordionBlock({
               </h5>
 
               {isOpen && (
-                <div className="mt-4 bg-black px-8 py-0 text-[0.875em] text-rapier-whitish [&_p:last-child]:mb-0">
+                <div className="mt-4 bg-black px-8 py-0 text-[0.875em] text-maxx-whitish [&_p:last-child]:mb-0">
                   <RichText nodes={item.answer} />
                 </div>
               )}

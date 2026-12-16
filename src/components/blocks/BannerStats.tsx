@@ -33,7 +33,7 @@ export default function BannerStats({
       <div className="site-container relative z-[2] flex flex-1 items-center justify-center py-[40px] md:py-[60px]">
         <div className="w-full text-center">
           {badge && (
-            <div className="mb-20 inline-flex items-center justify-center rounded-[40px] border-t border-b border-t-rapier-blue border-b-rapier-pink bg-rapier-primary px-8 py-[10px] text-[1.5rem] font-semibold uppercase tracking-[0.15em] shadow-[0_4px_6px_rgba(0,0,0,0.1)]">
+            <div className="mb-20 inline-flex items-center justify-center rounded-[40px] border-t border-b border-t-maxx-blue border-b-maxx-pink bg-maxx-primary px-8 py-[10px] text-[1.5rem] font-semibold uppercase tracking-[0.15em] shadow-[0_4px_6px_rgba(0,0,0,0.1)]">
               {badge}
             </div>
           )}

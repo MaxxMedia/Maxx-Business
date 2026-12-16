@@ -13,9 +13,9 @@ const INTEGRATED_LIVE_CASE_STUDIES = [
   },
   {
     slug: 'diemex-flagship-pavilion',
-    title: 'DIEMEX Flagship Industrial Pavilion & Live Zone',
+    title: 'DIEMEX Flagship Industrial Pavilion',
     cardImage: '/images/casestudy/Indusrtial Media/Casestudy2.jpg',
-    cardAlt: 'DIEMEX Flagship Industrial Pavilion',
+    cardAlt: 'IndiaMetExpo and DIEMEX flagship industrial exhibition floor',
   },
   {
     slug: 'toolingtrends-digital-platform',

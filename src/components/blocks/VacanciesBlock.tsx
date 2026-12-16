@@ -39,10 +39,10 @@ export default function VacanciesBlock({
   );
 
   return (
-    <section id={id} className="relative bg-rapier-blue text-white">
+    <section id={id} className="relative bg-maxx-blue text-white">
       <div className="site-container py-20">
         <div className="mb-8 text-center">
-          <h2 className="m-0 mb-4 font-bold text-rapier-warm-yellow">{title}</h2>
+          <h2 className="m-0 mb-4 font-bold text-maxx-warm-yellow">{title}</h2>
           <div className="mx-auto mb-6 max-w-[42rem] text-white">
             <RichText nodes={description} />
           </div>
@@ -51,7 +51,7 @@ export default function VacanciesBlock({
               type="button"
               aria-expanded={!isHidden}
               onClick={() => setIsHidden((p) => !p)}
-              className="inline-flex cursor-pointer items-center gap-2 rounded-[1.5rem] border border-white bg-rapier-dark-blue px-8 py-[0.6rem] text-white transition-colors duration-200 hover:bg-white/12 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rapier-warm-yellow"
+              className="inline-flex cursor-pointer items-center gap-2 rounded-[1.5rem] border border-white bg-maxx-dark-blue px-8 py-[0.6rem] text-white transition-colors duration-200 hover:bg-white/12 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-maxx-warm-yellow"
             >
               <span>{isHidden ? 'Show all vacancies' : 'Hide vacancies'}</span>
               <span className={`inline-flex transition-transform duration-200 ${isHidden ? 'rotate-180' : ''}`}>
@@ -72,7 +72,7 @@ export default function VacanciesBlock({
               id="vacancies-filter"
               value={selectedType}
               onChange={(e) => setSelectedType(e.target.value)}
-              className="cursor-pointer rounded-lg border border-white/40 bg-rapier-dark-blue py-2 pr-8 pl-3 text-[1rem] text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rapier-warm-yellow"
+              className="cursor-pointer rounded-lg border border-white/40 bg-maxx-dark-blue py-2 pr-8 pl-3 text-[1rem] text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-maxx-warm-yellow"
             >
               {filterOptions.map((opt) => (
                 <option key={opt.value} value={opt.value}>
@@ -88,11 +88,11 @@ export default function VacanciesBlock({
             {visibleCards.map((card, idx) => (
               <article
                 key={idx}
-                className="overflow-hidden rounded-[1.1rem] border border-rapier-quaternary bg-rapier-dark-blue"
+                className="overflow-hidden rounded-[1.1rem] border border-maxx-quaternary bg-maxx-dark-blue"
               >
                 <div className="flex flex-col items-start justify-between gap-4 px-6 py-5 md:flex-row md:items-end md:px-7 md:py-6">
                   <div className="w-full min-w-0 flex-1">
-                    <div className="rapier-prose text-center md:text-left">
+                    <div className="maxx-prose text-center md:text-left">
                       <RichText nodes={card.content} />
                     </div>
                   </div>
@@ -100,7 +100,7 @@ export default function VacanciesBlock({
                     <button
                       type="button"
                       onClick={card.onApply}
-                      className="inline-block cursor-pointer whitespace-nowrap rounded-[1.5rem] border-0 bg-white px-8 py-[0.6rem] text-[1rem] font-semibold text-rapier-blue transition-colors duration-200 hover:bg-rapier-light-white hover:text-[#1e1a42]"
+                      className="inline-block cursor-pointer whitespace-nowrap rounded-[1.5rem] border-0 bg-white px-8 py-[0.6rem] text-[1rem] font-semibold text-maxx-blue transition-colors duration-200 hover:bg-maxx-light-white hover:text-[#1e1a42]"
                     >
                       {card.applyLabel}
                     </button>
@@ -109,7 +109,7 @@ export default function VacanciesBlock({
                       href={card.applyHref}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-block whitespace-nowrap rounded-[1.5rem] bg-white px-8 py-[0.6rem] text-[1rem] font-semibold text-rapier-blue no-underline transition-colors duration-200 hover:bg-rapier-light-white hover:text-[#1e1a42]"
+                      className="inline-block whitespace-nowrap rounded-[1.5rem] bg-white px-8 py-[0.6rem] text-[1rem] font-semibold text-maxx-blue no-underline transition-colors duration-200 hover:bg-maxx-light-white hover:text-[#1e1a42]"
                     >
                       {card.applyLabel}
                     </a>

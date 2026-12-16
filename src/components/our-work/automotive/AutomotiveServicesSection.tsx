@@ -12,16 +12,26 @@ const AUTOMOTIVE_SERVICE_ITEMS: ServiceGridItem[] = [
         </h5>
         <ul>
           <li>
-            <p>Product launches, experiential campaigns, press &amp; media activations, ride &amp; drive programmes</p>
+            <p>
+              Automotive die &amp; mould, press tool, sheet metal stamping and EV component tooling
+              pavilions at DIEMEX
+            </p>
           </li>
           <li>
-            <p>Dealer network conferences, leadership summits, and training</p>
+            <p>
+              OEM buyer-supplier meets, automotive engineering summits and technical conferences
+            </p>
           </li>
           <li>
-            <p>Exhibitions, sponsorship activations, and hospitality environments</p>
+            <p>
+              Precision dimensional metrology and quality inspection showcases at IndiaMetExpo
+            </p>
           </li>
           <li>
-            <p>Integrated digital solutions – registration, apps, live content and test-drive management</p>
+            <p>
+              Integrated industrial media promotion across ToolingTrends.com, MetrologyUpdate.com and
+              print publications
+            </p>
           </li>
         </ul>
       </>
@@ -38,15 +48,21 @@ const AUTOMOTIVE_SERVICE_ITEMS: ServiceGridItem[] = [
         <ul>
           <li>
             <p>
-              Simple, human and results-driven agency with a delivery built on clear strategy,
-              confident creative and operational excellence
+              Focused B2B exhibition and conference delivery connecting automotive OEMs, Tier-1
+              suppliers and toolmakers
             </p>
           </li>
           <li>
-            <p>Sustainability embedded throughout, from circular build choices to measurable carbon reduction</p>
+            <p>
+              Targeted visitor acquisition backed by verified manufacturing databases and industry
+              associations
+            </p>
           </li>
           <li>
-            <p>Supported by audited ISO standards and our EcoVadis Silver rating</p>
+            <p>
+              Practical, sustainable exhibition operations using modular stands and digital event
+              directories
+            </p>
           </li>
         </ul>
       </>
@@ -62,13 +78,13 @@ const AUTOMOTIVE_SERVICE_ITEMS: ServiceGridItem[] = [
         </h5>
         <ul>
           <li>
-            <p>Sharper launches and media coverage</p>
+            <p>Direct meetings with automotive procurement heads, plant directors and tooling buyers</p>
           </li>
           <li>
-            <p>Higher dealer engagement and learning retention</p>
+            <p>Live machine, die-casting and metrology product demonstrations on the show floor</p>
           </li>
           <li>
-            <p>Better qualified leads, clearer ROI, and post‑event insight</p>
+            <p>Year-round brand visibility across Maxx Business Media’s B2B publishing channels</p>
           </li>
         </ul>
       </>
@@ -81,15 +97,16 @@ export default function AutomotiveServicesSection() {
   return (
     <ServiceGridBlock
       id="block-69ba84042fa07"
-      heading="Automotive events, experiences and exhibitions that move people"
+      heading="Connecting automotive OEMs, Tier-1 suppliers and precision toolmakers"
       headingColor="#ffffff"
       intro={
         <p>
-          From model launches and press drives to dealer conferences and sponsorship activations, we
-          design and deliver Industrial Media &amp; Publishing that put your brand in the driving
-          seat. Our teams combine audience insight, creative direction and meticulous operations to
-          create moments that inform, inspire and convert on the stand, on stage and out on the
-          road. We create powerful human experiences that turn interest into lasting advocacy.
+          Through DIEMEX and IndiaMetExpo, Maxx Business Media brings together automotive
+          manufacturers, EV powertrain engineers, stamping specialists, die-casters and metrology
+          providers across India’s key manufacturing hubs including Pune, Bengaluru and Chennai.
+          From turnkey exhibitor pavilions and technical summits to year-round editorial coverage on
+          ToolingTrends.com, we create high-value commercial connections across the automotive supply
+          chain.
         </p>
       }
       items={AUTOMOTIVE_SERVICE_ITEMS}

@@ -48,7 +48,7 @@ export default function NewsEditorModal({
   const [badge, setBadge] = useState(post?.badge ?? 'NEWS');
   const [status, setStatus] = useState<PostStatus>(post?.status ?? 'DRAFT');
   const [featured, setFeatured] = useState(post?.featured ?? false);
-  const [author, setAuthor] = useState(post?.author ?? 'Maxx Business Media ');
+  const [author, setAuthor] = useState(post?.author ?? 'Maxx Business Media');
   const [publishedAt, setPublishedAt] = useState(
     post ? toDatetimeLocalValue(post.publishedAt) : toDatetimeLocalValue(new Date().toISOString())
   );
@@ -234,14 +234,14 @@ export default function NewsEditorModal({
         if (e.target === e.currentTarget && !saving) onClose();
       }}
     >
-      <div className="my-4 w-full max-w-4xl rounded-2xl border border-white/15 bg-rapier-secondary p-6 text-white shadow-2xl md:p-8">
+      <div className="my-4 w-full max-w-4xl rounded-2xl border border-white/15 bg-maxx-secondary p-6 text-white shadow-2xl md:p-8">
         <div className="mb-6 flex items-center justify-between gap-4 border-b border-white/10 pb-4">
           <div>
             <h2 id="news-editor-title" className="m-0 text-2xl font-bold text-white">
               {isEditing ? 'Edit News Post' : 'Create News Post'}
             </h2>
             {isEditing && post && (
-              <p className="mt-1 mb-0 text-xs text-rapier-whitish/70">
+              <p className="mt-1 mb-0 text-xs text-maxx-whitish/70">
                 ID: {post.id} &middot; Slug: /news/{post.slug}
               </p>
             )}
@@ -266,7 +266,7 @@ export default function NewsEditorModal({
         <form onSubmit={handleSubmit} className="space-y-5">
           <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
             <div className="md:col-span-2">
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Title *
               </label>
               <input
@@ -275,12 +275,12 @@ export default function NewsEditorModal({
                 value={title}
                 onChange={(e) => handleTitleChange(e.target.value)}
                 placeholder="Article headline"
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Slug (URL path)
               </label>
               <input
@@ -291,18 +291,18 @@ export default function NewsEditorModal({
                   setSlug(e.target.value);
                 }}
                 placeholder="auto-generated-from-title"
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Badge / Category
               </label>
               <select
                 value={badge}
                 onChange={(e) => setBadge(e.target.value)}
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white focus:border-rapier-purple focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white focus:border-maxx-purple focus:outline-none"
               >
                 {(BADGE_OPTIONS.includes(badge as (typeof BADGE_OPTIONS)[number])
                   ? BADGE_OPTIONS
@@ -316,13 +316,13 @@ export default function NewsEditorModal({
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Status
               </label>
               <select
                 value={status}
                 onChange={(e) => setStatus(e.target.value as PostStatus)}
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white focus:border-rapier-purple focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white focus:border-maxx-purple focus:outline-none"
               >
                 {STATUS_OPTIONS.map((s) => (
                   <option key={s} value={s}>
@@ -333,27 +333,27 @@ export default function NewsEditorModal({
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Published Date
               </label>
               <input
                 type="datetime-local"
                 value={publishedAt}
                 onChange={(e) => setPublishedAt(e.target.value)}
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white focus:border-rapier-purple focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white focus:border-maxx-purple focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Author
               </label>
               <input
                 type="text"
                 value={author}
                 onChange={(e) => setAuthor(e.target.value)}
-                placeholder="Maxx Business Media "
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                placeholder="Maxx Business Media"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
               />
             </div>
 
@@ -363,14 +363,14 @@ export default function NewsEditorModal({
                   type="checkbox"
                   checked={featured}
                   onChange={(e) => setFeatured(e.target.checked)}
-                  className="h-4 w-4 accent-rapier-warm-yellow"
+                  className="h-4 w-4 accent-maxx-warm-yellow"
                 />
                 <span>Featured article (highlighted at top of /news)</span>
               </label>
             </div>
 
             <div className="md:col-span-2">
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Cover Image URL
               </label>
               <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center">
@@ -378,8 +378,8 @@ export default function NewsEditorModal({
                   type="text"
                   value={coverImage}
                   onChange={(e) => setCoverImage(e.target.value)}
-                  placeholder="/wp-content/uploads/... or https://res.cloudinary.com/..."
-                  className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                  placeholder="/images/... or https://res.cloudinary.com/..."
+                  className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
                 />
                 <label
                   className={`inline-flex shrink-0 cursor-pointer items-center justify-center rounded-full bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] px-5 py-2.5 text-xs font-semibold text-white transition-opacity hover:opacity-90 ${
@@ -398,21 +398,21 @@ export default function NewsEditorModal({
               </div>
 
               {coverImage.trim() && (
-                <div className="mt-3 flex items-center gap-4 rounded-xl border border-white/10 bg-rapier-primary/60 p-3">
+                <div className="mt-3 flex items-center gap-4 rounded-xl border border-white/10 bg-maxx-primary/60 p-3">
                   <img
                     src={coverImage.trim()}
                     alt="Cover preview"
                     className="h-16 w-28 rounded-lg object-cover"
                   />
                   <div className="min-w-0 flex-1">
-                    <p className="m-0 truncate text-xs text-rapier-whitish">
+                    <p className="m-0 truncate text-xs text-maxx-whitish">
                       {coverImage.trim()}
                     </p>
                   </div>
                   <button
                     type="button"
                     onClick={() => setCoverImage('')}
-                    className="cursor-pointer rounded-full border border-white/20 px-3 py-1 text-xs text-rapier-whitish hover:border-white/50 hover:text-white"
+                    className="cursor-pointer rounded-full border border-white/20 px-3 py-1 text-xs text-maxx-whitish hover:border-white/50 hover:text-white"
                   >
                     Clear
                   </button>
@@ -421,7 +421,7 @@ export default function NewsEditorModal({
             </div>
 
             <div className="md:col-span-2">
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Excerpt
               </label>
               <textarea
@@ -429,12 +429,12 @@ export default function NewsEditorModal({
                 value={excerpt}
                 onChange={(e) => setExcerpt(e.target.value)}
                 placeholder="Short summary shown on news listing cards"
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Meta Title (SEO)
               </label>
               <input
@@ -442,12 +442,12 @@ export default function NewsEditorModal({
                 value={metaTitle}
                 onChange={(e) => setMetaTitle(e.target.value)}
                 placeholder="Optional SEO title"
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Tags (comma-separated)
               </label>
               <input
@@ -455,12 +455,12 @@ export default function NewsEditorModal({
                 value={tagsText}
                 onChange={(e) => setTagsText(e.target.value)}
                 placeholder="events, exhibitions, sustainability"
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
               />
             </div>
 
             <div className="md:col-span-2">
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Meta Description (SEO)
               </label>
               <textarea
@@ -468,7 +468,7 @@ export default function NewsEditorModal({
                 value={metaDescription}
                 onChange={(e) => setMetaDescription(e.target.value)}
                 placeholder="Optional SEO description"
-                className="w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                className="w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
               />
             </div>
           </div>

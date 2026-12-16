@@ -143,7 +143,7 @@ export default function TeamManagementTab({ onAuthError }: TeamManagementTabProp
 
   return (
     <section className="space-y-6">
-      <div className="flex flex-col gap-4 rounded-2xl border border-white/10 bg-rapier-secondary p-5 lg:flex-row lg:items-center lg:justify-between">
+      <div className="flex flex-col gap-4 rounded-2xl border border-white/10 bg-maxx-secondary p-5 lg:flex-row lg:items-center lg:justify-between">
         <div className="flex flex-wrap items-center gap-2">
           {(['ALL', 'ACTIVE', 'HIDDEN'] as TeamStatusFilter[]).map((status) => (
             <button
@@ -156,7 +156,7 @@ export default function TeamManagementTab({ onAuthError }: TeamManagementTabProp
               className={`cursor-pointer rounded-full px-4 py-1.5 text-xs font-semibold transition-colors ${
                 statusFilter === status
                   ? 'bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] text-white'
-                  : 'border border-white/15 text-rapier-whitish hover:border-white/40 hover:text-white'
+                  : 'border border-white/15 text-maxx-whitish hover:border-white/40 hover:text-white'
               }`}
             >
               {status}
@@ -171,7 +171,7 @@ export default function TeamManagementTab({ onAuthError }: TeamManagementTabProp
               value={searchInput}
               onChange={(e) => setSearchInput(e.target.value)}
               placeholder="Search name, role, department..."
-              className="w-full rounded-full border border-white/15 bg-rapier-primary px-4 py-2 text-xs text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none sm:w-56"
+              className="w-full rounded-full border border-white/15 bg-maxx-primary px-4 py-2 text-xs text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none sm:w-56"
             />
             <button
               type="submit"
@@ -187,7 +187,7 @@ export default function TeamManagementTab({ onAuthError }: TeamManagementTabProp
                   setActiveSearch('');
                   setPage(1);
                 }}
-                className="cursor-pointer rounded-full border border-white/15 px-3 py-2 text-xs text-rapier-whitish hover:text-white"
+                className="cursor-pointer rounded-full border border-white/15 px-3 py-2 text-xs text-maxx-whitish hover:text-white"
               >
                 Clear
               </button>
@@ -211,11 +211,11 @@ export default function TeamManagementTab({ onAuthError }: TeamManagementTabProp
       )}
 
       {loading ? (
-        <div className="rounded-2xl border border-white/10 bg-rapier-secondary p-10 text-center text-sm text-rapier-whitish">
+        <div className="rounded-2xl border border-white/10 bg-maxx-secondary p-10 text-center text-sm text-maxx-whitish">
           Loading team members...
         </div>
       ) : members.length === 0 ? (
-        <div className="rounded-2xl border border-white/10 bg-rapier-secondary p-10 text-center text-sm text-rapier-whitish">
+        <div className="rounded-2xl border border-white/10 bg-maxx-secondary p-10 text-center text-sm text-maxx-whitish">
           No team members found. Click <strong>+ Add Team Mate</strong> to create your first profile.
         </div>
       ) : (
@@ -226,7 +226,7 @@ export default function TeamManagementTab({ onAuthError }: TeamManagementTabProp
             return (
               <article
                 key={member.id}
-                className="flex flex-col gap-5 rounded-2xl border border-white/10 bg-rapier-secondary p-5 md:flex-row md:items-center md:justify-between"
+                className="flex flex-col gap-5 rounded-2xl border border-white/10 bg-maxx-secondary p-5 md:flex-row md:items-center md:justify-between"
               >
                 <div className="flex min-w-0 items-start gap-4">
                   <img
@@ -240,25 +240,25 @@ export default function TeamManagementTab({ onAuthError }: TeamManagementTabProp
                         className={`rounded-full border px-2.5 py-0.5 text-[0.7rem] font-semibold uppercase ${
                           member.isActive
                             ? 'border-emerald-400/40 bg-emerald-500/15 text-emerald-200'
-                            : 'border-white/25 bg-white/10 text-rapier-whitish/70'
+                            : 'border-white/25 bg-white/10 text-maxx-whitish/70'
                         }`}
                       >
                         {member.isActive ? 'Active' : 'Hidden'}
                       </span>
                       {member.department && (
-                        <span className="rounded-full border border-white/15 bg-rapier-primary px-2.5 py-0.5 text-[0.7rem] text-rapier-whitish">
+                        <span className="rounded-full border border-white/15 bg-maxx-primary px-2.5 py-0.5 text-[0.7rem] text-maxx-whitish">
                           {member.department}
                         </span>
                       )}
-                      <span className="text-xs text-rapier-whitish/65">
+                      <span className="text-xs text-maxx-whitish/65">
                         Order: {member.displayOrder}
                       </span>
                     </div>
                     <h3 className="m-0 text-lg font-bold text-white">{member.name}</h3>
-                    <p className="mt-0.5 mb-1.5 text-xs font-semibold text-rapier-warm-yellow">
+                    <p className="mt-0.5 mb-1.5 text-xs font-semibold text-maxx-warm-yellow">
                       {member.role}
                     </p>
-                    <p className="m-0 line-clamp-2 text-xs text-rapier-whitish/80">
+                    <p className="m-0 line-clamp-2 text-xs text-maxx-whitish/80">
                       {member.bio}
                     </p>
                   </div>
@@ -295,7 +295,7 @@ export default function TeamManagementTab({ onAuthError }: TeamManagementTabProp
                         type="button"
                         disabled={busy}
                         onClick={() => setConfirmDeleteId(null)}
-                        className="cursor-pointer rounded-full border border-white/20 px-3 py-1.5 text-xs text-rapier-whitish hover:text-white"
+                        className="cursor-pointer rounded-full border border-white/20 px-3 py-1.5 text-xs text-maxx-whitish hover:text-white"
                       >
                         Cancel
                       </button>
@@ -317,7 +317,7 @@ export default function TeamManagementTab({ onAuthError }: TeamManagementTabProp
         </div>
       )}
 
-      <div className="flex items-center justify-between text-xs text-rapier-whitish/80">
+      <div className="flex items-center justify-between text-xs text-maxx-whitish/80">
         <span>
           Total teammates: <strong className="text-white">{total}</strong>
         </span>

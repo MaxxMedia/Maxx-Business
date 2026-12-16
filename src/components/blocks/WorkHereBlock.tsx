@@ -74,7 +74,7 @@ export default function WorkHereBlock({
       <div
         key={idx}
         data-slide={card.slideDirection}
-        className="wh-card rounded-xl border border-white/15 bg-rapier-primary/60 p-4 shadow-[0_4px_20px_rgba(0,0,0,0.2)] lg:p-5"
+        className="wh-card rounded-xl border border-white/15 bg-maxx-primary/60 p-4 shadow-[0_4px_20px_rgba(0,0,0,0.2)] lg:p-5"
       >
         <div className="flex h-auto flex-col items-start gap-4 md:h-full md:flex-row md:items-stretch md:gap-0">
           <div className="relative mx-auto h-[100px] w-[100px] shrink-0 overflow-hidden rounded-full md:m-0 md:mr-5 md:h-auto md:min-h-[190px] md:w-[210px] md:self-stretch md:rounded-lg">
@@ -91,8 +91,8 @@ export default function WorkHereBlock({
               <RichText nodes={card.quote} />
             </div>
             <div className="mt-auto">
-              <div className="mb-2 h-[2px] w-8 rounded-[1px] bg-rapier-warm-yellow md:w-9" />
-              <div className="mb-[0.15rem] font-semibold uppercase text-rapier-warm-yellow">
+              <div className="mb-2 h-[2px] w-8 rounded-[1px] bg-maxx-warm-yellow md:w-9" />
+              <div className="mb-[0.15rem] font-semibold uppercase text-maxx-warm-yellow">
                 {card.name}
               </div>
               <div className="text-white/70">{card.role}</div>
@@ -111,7 +111,7 @@ export default function WorkHereBlock({
       style={backgroundColor ? { backgroundColor } : undefined}
     >
       <div className="site-container overflow-visible py-8 md:py-20">
-        <h2 className="mb-5 text-[clamp(1.5rem,5vw,2.5rem)] font-bold leading-[1.2] text-rapier-warm-yellow md:mb-6 lg:mb-8">
+        <h2 className="mb-5 text-[clamp(1.5rem,5vw,2.5rem)] font-bold leading-[1.2] text-maxx-warm-yellow md:mb-6 lg:mb-8">
           {heading}
         </h2>
 

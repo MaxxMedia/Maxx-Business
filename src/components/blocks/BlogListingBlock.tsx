@@ -2,29 +2,24 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
+import NewsletterSubscribeForm from '@/components/NewsletterSubscribeForm';
 import { fetchNewsPosts } from '@/lib/api';
 import type { NewsEntry } from '@/lib/block-types';
 
 export interface NewsletterSubscribePanelProps {
   imageSrc?: string;
   title?: string;
-  formId?: string;
-  portalId?: string;
-  region?: string;
   noteHeading?: string;
 }
 
 export function NewsletterSubscribePanel({
   imageSrc = '/wp-content/uploads/2026/04/globe-1024x922.png',
   title = 'Subscribe and stay up to date',
-  formId = 'feeced22-5daa-4547-8c9f-160c756258c8',
-  portalId = '19610804',
-  region = 'na1',
   noteHeading = 'No spam, we promise! You will only receive essential emails.',
 }: NewsletterSubscribePanelProps) {
   return (
     <section className="mt-12">
-      <div className="relative grid grid-cols-1 items-center gap-7 overflow-hidden bg-rapier-blue px-6 py-8 md:px-11 md:py-12 lg:grid-cols-[minmax(180px,280px)_minmax(0,1fr)] lg:gap-16">
+      <div className="relative grid grid-cols-1 items-center gap-7 overflow-hidden bg-maxx-blue px-6 py-8 md:px-11 md:py-12 lg:grid-cols-[minmax(180px,280px)_minmax(0,1fr)] lg:gap-16">
         <div className="flex min-h-full items-center justify-center self-stretch" aria-hidden="true">
           <img
             src={imageSrc}
@@ -36,25 +31,20 @@ export function NewsletterSubscribePanel({
         </div>
 
         <div className="max-w-[66rem]">
-          <h2 className="m-0 mb-6 text-[clamp(1.9rem,9vw,2.7rem)] font-bold leading-[1.05] tracking-[-0.04em] text-rapier-warm-yellow md:text-[clamp(2.2rem,4vw,3.9rem)]">
+          <h2 className="m-0 mb-6 text-[clamp(1.9rem,9vw,2.7rem)] font-bold leading-[1.05] tracking-[-0.04em] text-maxx-warm-yellow md:text-[clamp(2.2rem,4vw,3.9rem)]">
             {title}
           </h2>
 
           <div className="horizontal-form" id="newsletter-subscribe-form">
-            <div
-              className="hs-form-html"
-              data-region={region}
-              data-form-id={formId}
-              data-portal-id={portalId}
-            />
+            <NewsletterSubscribeForm />
           </div>
 
-          <div className="max-w-[68rem] text-[1rem] text-rapier-whitish">
+          <div className="max-w-[68rem] text-[1rem] text-maxx-whitish">
             <h4 className="mb-3 text-[clamp(1.15rem,1.6vw,1.55rem)] leading-[1.35] text-white">
               {noteHeading}
             </h4>
             <p className="m-0 mb-2.5">
-              Maxx Business Media  uses the contact information you provide to us to contact you about our products and
+              Maxx Business Media uses the contact information you provide to us to contact you about our products and
               services. You may unsubscribe from these communications at any time. For information on how to
               unsubscribe, as well as our privacy practices and commitment to protecting your privacy, please
               review our{' '}
@@ -108,7 +98,7 @@ function NewsCardImage({ src, alt }: { src?: string; alt: string }) {
     >
       <div className="absolute inset-0 flex items-center justify-center opacity-25">
         <span className="font-[Mulish,sans-serif] text-sm font-semibold tracking-[0.22em] text-white uppercase">
-          Maxx Business Media 
+          Maxx Business Media
         </span>
       </div>
     </div>
@@ -224,7 +214,7 @@ export default function BlogListingBlock({
               className={`cursor-pointer rounded-full px-4 py-2 font-[Mulish,sans-serif] text-[0.875rem] font-semibold uppercase tracking-wide transition-all duration-200 ${
                 selectedBadge === ''
                   ? 'border border-transparent bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] text-white'
-                  : 'border border-white/25 bg-rapier-secondary text-rapier-whitish hover:border-white/50 hover:text-white'
+                  : 'border border-white/25 bg-maxx-secondary text-maxx-whitish hover:border-white/50 hover:text-white'
               }`}
             >
               All
@@ -237,7 +227,7 @@ export default function BlogListingBlock({
                 className={`cursor-pointer rounded-full px-4 py-2 font-[Mulish,sans-serif] text-[0.875rem] font-semibold uppercase tracking-wide transition-all duration-200 ${
                   selectedBadge === cat
                     ? 'border border-transparent bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] text-white'
-                    : 'border border-white/25 bg-rapier-secondary text-rapier-whitish hover:border-white/50 hover:text-white'
+                    : 'border border-white/25 bg-maxx-secondary text-maxx-whitish hover:border-white/50 hover:text-white'
                 }`}
               >
                 {cat}
@@ -252,7 +242,7 @@ export default function BlogListingBlock({
               onChange={(e) => setSearchInput(e.target.value)}
               placeholder="Search articles..."
               aria-label="Search news articles"
-              className="w-full rounded-full border border-white/25 bg-rapier-secondary px-4 py-2 text-[0.95rem] text-white placeholder:text-rapier-whitish/60 focus:border-rapier-purple focus:outline-none lg:w-64"
+              className="w-full rounded-full border border-white/25 bg-maxx-secondary px-4 py-2 text-[0.95rem] text-white placeholder:text-maxx-whitish/60 focus:border-maxx-purple focus:outline-none lg:w-64"
             />
             <button
               type="submit"
@@ -264,7 +254,7 @@ export default function BlogListingBlock({
               <button
                 type="button"
                 onClick={handleResetFilters}
-                className="shrink-0 cursor-pointer rounded-full border border-rapier-warm-yellow/60 bg-transparent px-4 py-2 text-[0.875rem] font-medium text-rapier-warm-yellow transition-colors hover:bg-rapier-warm-yellow hover:text-black"
+                className="shrink-0 cursor-pointer rounded-full border border-maxx-warm-yellow/60 bg-transparent px-4 py-2 text-[0.875rem] font-medium text-maxx-warm-yellow transition-colors hover:bg-maxx-warm-yellow hover:text-black"
               >
                 Reset
               </button>
@@ -273,7 +263,7 @@ export default function BlogListingBlock({
         </div>
 
         {errorMsg && (
-          <div className="mb-8 rounded-2xl border border-rapier-lighter-pink/40 bg-rapier-secondary px-6 py-4 text-[1rem] text-white">
+          <div className="mb-8 rounded-2xl border border-maxx-lighter-pink/40 bg-maxx-secondary px-6 py-4 text-[1rem] text-white">
             {errorMsg}
           </div>
         )}
@@ -282,7 +272,7 @@ export default function BlogListingBlock({
           <article className="relative z-[1] mb-[clamp(2.75rem,5vw,4rem)]">
             <Link
               href={`/news/${featuredPost.slug}`}
-              className="grid grid-cols-1 gap-6 overflow-hidden rounded-[1.2rem] border border-transparent bg-[linear-gradient(#05010f,#05010f),linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] bg-origin-border p-4 text-inherit no-underline shadow-[0_24px_60px_rgba(0,0,0,0.28)] transition-all duration-300 [background-clip:padding-box,border-box] hover:-translate-y-1 hover:border-rapier-whitish hover:shadow-[0_28px_72px_rgba(0,0,0,0.38)] md:p-[clamp(1.4rem,2.3vw,1.9rem)] lg:grid-cols-[minmax(0,1.03fr)_minmax(0,1fr)]"
+              className="grid grid-cols-1 gap-6 overflow-hidden rounded-[1.2rem] border border-transparent bg-[linear-gradient(#05010f,#05010f),linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] bg-origin-border p-4 text-inherit no-underline shadow-[0_24px_60px_rgba(0,0,0,0.28)] transition-all duration-300 [background-clip:padding-box,border-box] hover:-translate-y-1 hover:border-maxx-whitish hover:shadow-[0_28px_72px_rgba(0,0,0,0.38)] md:p-[clamp(1.4rem,2.3vw,1.9rem)] lg:grid-cols-[minmax(0,1.03fr)_minmax(0,1fr)]"
             >
               <div className="flex min-h-full min-w-0 flex-col justify-between self-center">
                 <div>
@@ -294,9 +284,9 @@ export default function BlogListingBlock({
                   <h2 className="m-0 mb-[1.4rem] text-[clamp(1.55rem,2vw,2.75rem)] font-semibold text-white">
                     {featuredPost.title}
                   </h2>
-                  <p className="m-0 mb-[2.3rem] text-rapier-whitish">
+                  <p className="m-0 mb-[2.3rem] text-maxx-whitish">
                     {featuredPost.excerpt}{' '}
-                    <span className="ml-1 font-bold uppercase text-rapier-warm-yellow">Read more</span>
+                    <span className="ml-1 font-bold uppercase text-maxx-warm-yellow">Read more</span>
                   </p>
                 </div>
 
@@ -330,14 +320,14 @@ export default function BlogListingBlock({
             {[0, 1, 2].map((skeleton) => (
               <div
                 key={skeleton}
-                className="h-80 animate-pulse rounded-2xl border border-white/10 bg-rapier-secondary"
+                className="h-80 animate-pulse rounded-2xl border border-white/10 bg-maxx-secondary"
               />
             ))}
           </div>
         ) : posts.length === 0 ? (
-          <div className="rounded-2xl border border-white/15 bg-rapier-secondary px-8 py-12 text-center">
+          <div className="rounded-2xl border border-white/15 bg-maxx-secondary px-8 py-12 text-center">
             <h3 className="mb-3 text-white">No articles found</h3>
-            <p className="mb-6 text-rapier-whitish">
+            <p className="mb-6 text-maxx-whitish">
               Try adjusting your category filter or search terms.
             </p>
             {isFiltered && (
@@ -356,7 +346,7 @@ export default function BlogListingBlock({
               <article key={post.slug} className="relative z-[1] h-full">
                 <Link
                   href={`/news/${post.slug}`}
-                  className="flex h-full flex-col overflow-hidden rounded-2xl border border-transparent bg-[linear-gradient(#05010f,#05010f),linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] bg-origin-border text-inherit no-underline transition-all duration-300 [background-clip:padding-box,border-box] hover:-translate-y-1 hover:border-rapier-light-pink/95 hover:bg-rapier-secondary hover:shadow-[0_18px_46px_rgba(0,0,0,0.32)]"
+                  className="flex h-full flex-col overflow-hidden rounded-2xl border border-transparent bg-[linear-gradient(#05010f,#05010f),linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] bg-origin-border text-inherit no-underline transition-all duration-300 [background-clip:padding-box,border-box] hover:-translate-y-1 hover:border-maxx-light-pink/95 hover:bg-maxx-secondary hover:shadow-[0_18px_46px_rgba(0,0,0,0.32)]"
                 >
                   <NewsCardImage src={post.image} alt={post.title} />
                   <div className="flex flex-1 flex-col gap-4 px-[1.55rem] py-[1.45rem]">

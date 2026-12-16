@@ -7,9 +7,20 @@ import {
 } from '@/components/sustainability';
 
 export const metadata: Metadata = {
-  title: "Sustainability | Maxx Business Media 's approach to sustainability",
+  title: 'Sustainability | Maxx Business Media',
   description:
-    'Maxx Business Media  delivers sustainable events with measurable impact through responsible, ethical and environmentally focused practices.',
+    'Discover how Maxx Business Media delivers responsible, resource-conscious trade exhibitions and conferences across DIEMEX, IndiaMetExpo, and Fitness Fest.',
+  openGraph: {
+    title: 'Sustainability | Maxx Business Media',
+    description:
+      'Discover how Maxx Business Media delivers responsible, resource-conscious trade exhibitions and conferences across DIEMEX, IndiaMetExpo, and Fitness Fest.',
+    url: '/sustainability',
+  },
+  twitter: {
+    title: 'Sustainability | Maxx Business Media',
+    description:
+      'Maxx Business Media’s commitment to responsible, resource-efficient exhibitions, conferences, and industry partnerships.',
+  },
 };
 
 export default function SustainabilityPage() {

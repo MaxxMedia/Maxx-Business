@@ -12,9 +12,23 @@ import {
 } from '@/components/our-work/professional-exhibition-organisers';
 
 export const metadata: Metadata = {
-  title: 'UK based Professional Exhibition Organisers',
+  title: 'Professional Exhibition Organisers | Maxx Business Media',
   description:
-    'Professional Exhibition Management with a wealth of experience in managing corporate exhibitions with innovative design, seamless delivery and global expertise across major events.',
+    'Specialised B2B trade exhibitions and industrial shows in India including DIEMEX and IndiaMetExpo, connecting manufacturers, technology providers, and buyers.',
+  openGraph: {
+    title: 'Professional Exhibition Organisers | Maxx Business Media',
+    description:
+      'Specialised B2B trade exhibitions and industrial shows in India including DIEMEX and IndiaMetExpo.',
+    url: '/our-work/professional-exhibition-organisers',
+    images: [{ url: '/images/headder/Exhibition.jpg', alt: 'Maxx Business Media Exhibitions' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Professional Exhibition Organisers | Maxx Business Media',
+    description:
+      'B2B exhibitions and trade shows including DIEMEX and IndiaMetExpo organised by Maxx Business Media.',
+    images: ['/images/headder/Exhibition.jpg'],
+  },
 };
 
 export default function OurWorkProfessionalExhibitionOrganisersPage() {

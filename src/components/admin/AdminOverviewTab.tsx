@@ -154,14 +154,14 @@ export default function AdminOverviewTab({
         {cards.map((card) => (
           <div
             key={card.id}
-            className="flex flex-col justify-between rounded-2xl border border-white/10 bg-rapier-secondary p-6"
+            className="flex flex-col justify-between rounded-2xl border border-white/10 bg-maxx-secondary p-6"
           >
             <div>
-              <p className="mb-1 text-xs font-semibold uppercase tracking-wider text-rapier-warm-yellow">
+              <p className="mb-1 text-xs font-semibold uppercase tracking-wider text-maxx-warm-yellow">
                 {card.title}
               </p>
               <p className="mb-2 text-4xl font-bold text-white">{card.value}</p>
-              <p className="mb-5 text-xs text-rapier-whitish/75">{card.subtitle}</p>
+              <p className="mb-5 text-xs text-maxx-whitish/75">{card.subtitle}</p>
             </div>
             <button
               type="button"
@@ -174,11 +174,11 @@ export default function AdminOverviewTab({
         ))}
       </div>
 
-      <div className="rounded-2xl border border-white/10 bg-rapier-secondary p-6">
+      <div className="rounded-2xl border border-white/10 bg-maxx-secondary p-6">
         <div className="mb-4 flex items-center justify-between gap-3">
           <div>
             <h2 className="m-0 text-lg font-bold text-white">Recent Contact Registrations</h2>
-            <p className="mt-0.5 mb-0 text-xs text-rapier-whitish/70">
+            <p className="mt-0.5 mb-0 text-xs text-maxx-whitish/70">
               Latest submissions from the Contact Us form
             </p>
           </div>
@@ -192,9 +192,9 @@ export default function AdminOverviewTab({
         </div>
 
         {loading ? (
-          <p className="m-0 text-sm text-rapier-whitish/75">Loading recent registrations...</p>
+          <p className="m-0 text-sm text-maxx-whitish/75">Loading recent registrations...</p>
         ) : recentContacts.length === 0 ? (
-          <p className="m-0 text-sm text-rapier-whitish/75">No contact registrations yet.</p>
+          <p className="m-0 text-sm text-maxx-whitish/75">No contact registrations yet.</p>
         ) : (
           <div className="divide-y divide-white/10">
             {recentContacts.map((entry) => (
@@ -205,17 +205,17 @@ export default function AdminOverviewTab({
                 <div className="min-w-0">
                   <p className="m-0 truncate text-sm font-semibold text-white">
                     {entry.name}{' '}
-                    <span className="font-normal text-rapier-whitish/70">({entry.email})</span>
+                    <span className="font-normal text-maxx-whitish/70">({entry.email})</span>
                   </p>
-                  <p className="mt-0.5 mb-0 truncate text-xs text-rapier-whitish/75">
+                  <p className="mt-0.5 mb-0 truncate text-xs text-maxx-whitish/75">
                     {entry.subject || entry.message}
                   </p>
                 </div>
                 <div className="flex shrink-0 items-center gap-2 text-xs">
-                  <span className="rounded-full border border-white/20 px-2.5 py-0.5 text-[0.7rem] font-semibold text-rapier-warm-yellow">
+                  <span className="rounded-full border border-white/20 px-2.5 py-0.5 text-[0.7rem] font-semibold text-maxx-warm-yellow">
                     {entry.status}
                   </span>
-                  <span className="text-rapier-whitish/60">
+                  <span className="text-maxx-whitish/60">
                     {new Date(entry.createdAt).toLocaleDateString()}
                   </span>
                 </div>

@@ -2,7 +2,7 @@ import FullWidthMediaBlock from '@/components/blocks/FullWidthMediaBlock';
 import SingleColumnBlock from '@/components/blocks/SingleColumnBlock';
 import TwoColumnsBlock from '@/components/blocks/TwoColumnsBlock';
 
-/** Introduction to employee ownership, collaboration, and full-width team imagery. */
+/** Introduction to collaboration, teamwork, and full-width team imagery at Maxx Business Media. */
 export default function WorkWithUsIntroSection() {
   return (
     <>
@@ -12,7 +12,7 @@ export default function WorkWithUsIntroSection() {
         </h4>
         <h1>
           <span style={{ color: '#fff' }}>
-            <strong>Join the Maxx Business Media  team</strong>
+            <strong>Join the Maxx Business Media team</strong>
           </span>
         </h1>
       </SingleColumnBlock>
@@ -39,7 +39,7 @@ export default function WorkWithUsIntroSection() {
         innerBorder
         mediaType="image"
         src="/images/team/team-2.jpeg"
-        alt="Maxx Business Media  team members"
+        alt="Maxx Business Media team members"
         width="2048"
         height="745"
         srcSet="/images/team/team-2.jpeg 2048w"

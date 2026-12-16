@@ -11,7 +11,7 @@ export default function WorkWithUsCultureSection() {
       intro={
         <>
           <p>
-            At Maxx Business Media , we’ve listened to our team to understand what makes this a
+            At Maxx Business Media, we’ve listened to our team to understand what makes this a
             great place to work – because happy people create the best experiences for our clients.
             Team feedback tells us it’s our straightforward, fun approach and positive culture that
             make us a joy to work with. We’re committed to creating an environment where people

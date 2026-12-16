@@ -5,14 +5,14 @@ export default function NotFound() {
   const featured = PORTFOLIO.slice(0, 3);
 
   return (
-    <main className="overflow-hidden bg-rapier-primary text-white">
-      <section className="bg-rapier-secondary pt-[116px] pb-[42px] lg:pt-[132px] lg:pb-[54px]">
+    <main className="overflow-hidden bg-maxx-primary text-white">
+      <section className="bg-maxx-secondary pt-[116px] pb-[42px] lg:pt-[132px] lg:pb-[54px]">
         <div className="site-container">
           <div className="mb-5 max-w-[720px]">
             <h1 className="mb-[10px] text-[clamp(2.5rem,4vw,4.5rem)] font-bold leading-none text-white">
               Page not found
             </h1>
-            <p className="mb-0 text-[1rem] leading-[1.5] text-rapier-light-white">
+            <p className="mb-0 text-[1rem] leading-[1.5] text-maxx-light-white">
               The page you are looking for might have been moved or does not exist.
             </p>
           </div>
@@ -27,13 +27,13 @@ export default function NotFound() {
         </div>
       </section>
 
-      <section className="bg-rapier-primary py-[46px] lg:py-[58px] lg:pb-[72px]">
+      <section className="bg-maxx-primary py-[46px] lg:py-[58px] lg:pb-[72px]">
         <div className="site-container">
           <div className="mb-8">
             <h2 className="mb-3 text-[clamp(2rem,3.2vw,3.5rem)] leading-[1.05] text-white">
               Explore our work
             </h2>
-            <p className="mb-0 text-[1rem] leading-[1.5] text-rapier-light-white">
+            <p className="mb-0 text-[1rem] leading-[1.5] text-maxx-light-white">
               Take a look at some of our recent case studies.
             </p>
           </div>
@@ -45,7 +45,7 @@ export default function NotFound() {
                 href={`/portfolio/${item.slug}`}
                 className="block h-full no-underline transition-transform duration-300 hover:-translate-y-[5px]"
               >
-                <div className="flex h-full flex-col overflow-hidden rounded-lg bg-rapier-secondary">
+                <div className="flex h-full flex-col overflow-hidden rounded-lg bg-maxx-secondary">
                   <div className="relative bg-[#111] after:block after:pb-[58%]">
                     <img
                       src={item.cardImage}

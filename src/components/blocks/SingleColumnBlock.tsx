@@ -29,8 +29,8 @@ export default function SingleColumnBlock({
       className={`relative overflow-hidden ${
         noPadding ? 'p-0' : 'py-8 lg:py-16 xl:py-20'
       } ${pb24 ? '!pb-6' : ''} ${
-        whiteBorder ? 'border-t border-b-2 border-rapier-muted-border' : ''
-      } ${bgSecondary ? 'bg-rapier-secondary' : ''} ${
+        whiteBorder ? 'border-t border-b-2 border-maxx-muted-border' : ''
+      } ${bgSecondary ? 'bg-maxx-secondary' : ''} ${
         alignFull ? 'mx-[calc(50%-50vw)] w-screen max-w-[100vw]' : ''
       }`}
       style={backgroundColor ? { backgroundColor } : undefined}
@@ -60,7 +60,7 @@ export default function SingleColumnBlock({
         <div className={`flex flex-wrap ${justifyCenter ? 'justify-center' : ''}`}>
           <div className={`relative z-[1] mb-[30px] w-full md:mb-0 ${colWidthClass}`}>
             <div
-              className={`rapier-prose [&_p+p]:mt-4 ${
+              className={`maxx-prose [&_p+p]:mt-4 ${
                 maxWidth620 ? '[&>div]:max-w-[620px]' : ''
               } ${textCenter ? 'text-center' : ''}`}
             >

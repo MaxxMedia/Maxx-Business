@@ -86,12 +86,12 @@ export default function WorkGridBlock({
         {(heading || description) && (
           <div className="mb-10 text-center">
             {heading && (
-              <h2 className="mb-4 text-[2.25rem] font-bold text-rapier-warm-yellow md:text-[3.5rem]">
+              <h2 className="mb-4 text-[2.25rem] font-bold text-maxx-warm-yellow md:text-[3.5rem]">
                 {heading}
               </h2>
             )}
             {description && (!Array.isArray(description) || description.length > 0) && (
-              <div className="mx-auto max-w-[1000px] leading-[1.6] text-rapier-light-white">
+              <div className="mx-auto max-w-[1000px] leading-[1.6] text-maxx-light-white">
                 <RichText nodes={description} />
               </div>
             )}
@@ -109,7 +109,7 @@ export default function WorkGridBlock({
                   onClick={() => handleFilterClick(btn.value)}
                   className={`cursor-pointer rounded-[50px] border px-6 py-2 text-[0.9rem] transition-all duration-300 ${
                     isActive
-                      ? 'border-white bg-white text-rapier-primary'
+                      ? 'border-white bg-white text-maxx-primary'
                       : 'border-white/30 bg-transparent text-white hover:border-white hover:bg-white/10'
                   }`}
                 >
@@ -125,7 +125,7 @@ export default function WorkGridBlock({
             <div key={item.slug} className="transition-opacity duration-400">
               <Link href={`/portfolio/${item.slug}`} className="group block no-underline">
                 <div className="relative aspect-[4/3] overflow-hidden rounded-lg md:aspect-square">
-                  <div className="relative h-full w-full overflow-hidden bg-rapier-primary">
+                  <div className="relative h-full w-full overflow-hidden bg-maxx-primary">
                     {item.cardImage ? (
                       <Image
                         src={item.cardImage}

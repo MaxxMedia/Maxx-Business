@@ -165,16 +165,16 @@ export default function NewsManagementTab({ onAuthError }: NewsManagementTabProp
       case 'PUBLISHED':
         return 'border-emerald-400/40 bg-emerald-500/15 text-emerald-300';
       case 'DRAFT':
-        return 'border-rapier-warm-yellow/40 bg-rapier-warm-yellow/15 text-rapier-warm-yellow';
+        return 'border-maxx-warm-yellow/40 bg-maxx-warm-yellow/15 text-maxx-warm-yellow';
       case 'ARCHIVED':
-        return 'border-white/20 bg-white/10 text-rapier-whitish';
+        return 'border-white/20 bg-white/10 text-maxx-whitish';
     }
   };
 
   return (
     <section aria-label="News posts management">
       {/* Toolbar */}
-      <div className="mb-6 flex flex-col gap-4 rounded-2xl border border-white/10 bg-rapier-secondary/90 p-5 lg:flex-row lg:items-center lg:justify-between">
+      <div className="mb-6 flex flex-col gap-4 rounded-2xl border border-white/10 bg-maxx-secondary/90 p-5 lg:flex-row lg:items-center lg:justify-between">
         <div className="flex flex-1 flex-col gap-3 sm:flex-row sm:items-center">
           <form onSubmit={handleSearchSubmit} className="flex flex-1 gap-2">
             <input
@@ -183,11 +183,11 @@ export default function NewsManagementTab({ onAuthError }: NewsManagementTabProp
               onChange={(e) => setSearchInput(e.target.value)}
               placeholder="Search news title, slug, or excerpt..."
               aria-label="Search news posts"
-              className="w-full max-w-md rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+              className="w-full max-w-md rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
             />
             <button
               type="submit"
-              className="cursor-pointer rounded-xl border border-white/20 bg-rapier-blue px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-rapier-dark-purple"
+              className="cursor-pointer rounded-xl border border-white/20 bg-maxx-blue px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-maxx-dark-purple"
             >
               Search
             </button>
@@ -195,7 +195,7 @@ export default function NewsManagementTab({ onAuthError }: NewsManagementTabProp
               <button
                 type="button"
                 onClick={handleClearSearch}
-                className="cursor-pointer rounded-xl border border-white/15 px-3 py-2.5 text-xs font-medium text-rapier-whitish hover:bg-white/10"
+                className="cursor-pointer rounded-xl border border-white/15 px-3 py-2.5 text-xs font-medium text-maxx-whitish hover:bg-white/10"
               >
                 Clear
               </button>
@@ -213,8 +213,8 @@ export default function NewsManagementTab({ onAuthError }: NewsManagementTabProp
                 }}
                 className={`cursor-pointer rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors ${
                   statusFilter === st
-                    ? 'bg-rapier-warm-yellow text-rapier-primary'
-                    : 'border border-white/15 bg-rapier-primary/60 text-rapier-whitish hover:border-white/30 hover:text-white'
+                    ? 'bg-maxx-warm-yellow text-maxx-primary'
+                    : 'border border-white/15 bg-maxx-primary/60 text-maxx-whitish hover:border-white/30 hover:text-white'
                 }`}
               >
                 {st}
@@ -239,7 +239,7 @@ export default function NewsManagementTab({ onAuthError }: NewsManagementTabProp
       )}
 
       {/* Results meta */}
-      <div className="mb-3 flex items-center justify-between text-xs text-rapier-whitish/80">
+      <div className="mb-3 flex items-center justify-between text-xs text-maxx-whitish/80">
         <span>
           Showing {posts.length} of {total} news post{total === 1 ? '' : 's'}
           {activeSearch ? ` matching "${activeSearch}"` : ''}
@@ -250,20 +250,20 @@ export default function NewsManagementTab({ onAuthError }: NewsManagementTabProp
       </div>
 
       {/* Table / List */}
-      <div className="overflow-hidden rounded-2xl border border-white/10 bg-rapier-secondary/80">
+      <div className="overflow-hidden rounded-2xl border border-white/10 bg-maxx-secondary/80">
         {loading ? (
-          <div className="p-10 text-center text-sm text-rapier-whitish">
+          <div className="p-10 text-center text-sm text-maxx-whitish">
             Loading news posts...
           </div>
         ) : posts.length === 0 ? (
-          <div className="p-10 text-center text-sm text-rapier-whitish">
+          <div className="p-10 text-center text-sm text-maxx-whitish">
             No news posts found for the selected filter.
           </div>
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-left text-sm">
               <thead>
-                <tr className="border-b border-white/10 bg-rapier-primary/60 text-xs font-semibold uppercase tracking-wider text-rapier-whitish/80">
+                <tr className="border-b border-white/10 bg-maxx-primary/60 text-xs font-semibold uppercase tracking-wider text-maxx-whitish/80">
                   <th className="px-4 py-3.5">Title &amp; Slug</th>
                   <th className="px-4 py-3.5">Badge</th>
                   <th className="px-4 py-3.5">Status</th>
@@ -285,14 +285,14 @@ export default function NewsManagementTab({ onAuthError }: NewsManagementTabProp
                           {post.featured && (
                             <span
                               title="Featured post"
-                              className="mt-0.5 shrink-0 text-rapier-warm-yellow"
+                              className="mt-0.5 shrink-0 text-maxx-warm-yellow"
                             >
                               ★
                             </span>
                           )}
                           <div className="min-w-0">
                             <div className="font-semibold text-white">{post.title}</div>
-                            <div className="mt-0.5 truncate text-xs text-rapier-whitish/65">
+                            <div className="mt-0.5 truncate text-xs text-maxx-whitish/65">
                               /news/{post.slug}
                             </div>
                           </div>
@@ -315,7 +315,7 @@ export default function NewsManagementTab({ onAuthError }: NewsManagementTabProp
                         </span>
                       </td>
 
-                      <td className="whitespace-nowrap px-4 py-3.5 align-top text-xs text-rapier-whitish">
+                      <td className="whitespace-nowrap px-4 py-3.5 align-top text-xs text-maxx-whitish">
                         {post.dateFormatted ||
                           new Date(post.publishedAt).toLocaleDateString('en-GB', {
                             day: 'numeric',
@@ -351,7 +351,7 @@ export default function NewsManagementTab({ onAuthError }: NewsManagementTabProp
                               type="button"
                               disabled={busy}
                               onClick={() => handleTogglePublish(post)}
-                              className="cursor-pointer rounded-lg border border-white/20 px-2.5 py-1 text-xs font-medium text-white hover:border-rapier-warm-yellow hover:text-rapier-warm-yellow disabled:opacity-50"
+                              className="cursor-pointer rounded-lg border border-white/20 px-2.5 py-1 text-xs font-medium text-white hover:border-maxx-warm-yellow hover:text-maxx-warm-yellow disabled:opacity-50"
                             >
                               {post.status === 'PUBLISHED' ? 'Unpublish' : 'Publish'}
                             </button>
@@ -359,7 +359,7 @@ export default function NewsManagementTab({ onAuthError }: NewsManagementTabProp
                               type="button"
                               disabled={busy}
                               onClick={() => handleOpenEdit(post)}
-                              className="cursor-pointer rounded-lg border border-white/20 bg-rapier-blue/70 px-2.5 py-1 text-xs font-medium text-white hover:bg-rapier-blue disabled:opacity-50"
+                              className="cursor-pointer rounded-lg border border-white/20 bg-maxx-blue/70 px-2.5 py-1 text-xs font-medium text-white hover:bg-maxx-blue disabled:opacity-50"
                             >
                               Edit
                             </button>
@@ -368,7 +368,7 @@ export default function NewsManagementTab({ onAuthError }: NewsManagementTabProp
                                 href={`/news/${post.slug}`}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="rounded-lg border border-white/20 px-2.5 py-1 text-xs font-medium text-rapier-whitish no-underline hover:border-white/50 hover:text-white"
+                                className="rounded-lg border border-white/20 px-2.5 py-1 text-xs font-medium text-maxx-whitish no-underline hover:border-white/50 hover:text-white"
                               >
                                 View ↗
                               </a>
@@ -404,7 +404,7 @@ export default function NewsManagementTab({ onAuthError }: NewsManagementTabProp
           >
             ← Previous
           </button>
-          <span className="text-xs text-rapier-whitish">
+          <span className="text-xs text-maxx-whitish">
             Page {page} of {totalPages}
           </span>
           <button

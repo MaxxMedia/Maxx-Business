@@ -6,11 +6,11 @@ export function eventHeroBanner(text: string, level: 1 | 2 | 3 = 1): HeroBannerP
     id: 'block-698a1a2c8ff72',
     aspectRatioClass: 'xl:aspect-[200/49] 2xl:aspect-[40/9]',
     image: {
-      src: '/wp-content/uploads/2026/01/Rectangle-71.png',
-      alt: 'Event',
-      width: '606',
-      height: '444',
-      srcSet: '/wp-content/uploads/2026/01/Rectangle-71.png 606w',
+      src: '/images/headder/Events.jpg',
+      alt: 'Maxx Business Media events and conferences',
+      width: '1728',
+      height: '901',
+      srcSet: '/images/headder/Events.jpg 1728w',
       sizes: '100vw',
     },
     overlayOpacity: 0.7,
@@ -19,16 +19,16 @@ export function eventHeroBanner(text: string, level: 1 | 2 | 3 = 1): HeroBannerP
   };
 }
 
-export function sibosHeroBanner(text: string, level: 1 | 2 | 3 = 2): HeroBannerProps {
+export function exhibitionHeroBanner(text: string, level: 1 | 2 | 3 = 2): HeroBannerProps {
   return {
     id: 'block-6980c9b88db63',
     aspectRatioClass: 'xl:aspect-[200/49] 2xl:aspect-[40/9]',
     image: {
-      src: '/wp-content/uploads/2026/01/Rectangle-10.png',
-      alt: 'Sibos food hall',
+      src: '/images/headder/ourwork.jpg',
+      alt: 'Maxx Business Media exhibitions and industry forums',
       width: '1728',
-      height: '559',
-      srcSet: '/wp-content/uploads/2026/01/Rectangle-10.png 1728w',
+      height: '901',
+      srcSet: '/images/headder/ourwork.jpg 1728w',
       sizes: '100vw',
     },
     overlayOpacity: 0.7,

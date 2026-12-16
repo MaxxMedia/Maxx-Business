@@ -115,14 +115,14 @@ export default function StackedCardsBlock({
                   >
                     <h3
                       className={`mb-3 text-[1.5rem] font-semibold leading-[1.2] transition-colors duration-300 ${
-                        isActive ? 'text-rapier-warm-yellow' : 'text-rapier-light-pink hover:text-white'
+                        isActive ? 'text-maxx-warm-yellow' : 'text-maxx-light-pink hover:text-white'
                       }`}
                     >
                       {panel.title}
                     </h3>
                     <div
                       className={`mb-6 h-px w-full transition-all duration-300 ${
-                        isActive ? 'h-[2px] bg-rapier-warm-yellow' : 'bg-white/10'
+                        isActive ? 'h-[2px] bg-maxx-warm-yellow' : 'bg-white/10'
                       }`}
                     />
                   </li>
@@ -139,13 +139,13 @@ export default function StackedCardsBlock({
                   <div
                     key={idx}
                     data-panel={idx}
-                    className="sc-panel relative mb-12 flex w-full flex-col bg-rapier-primary last:mb-0"
+                    className="sc-panel relative mb-12 flex w-full flex-col bg-maxx-primary last:mb-0"
                   >
                     <div className="flex h-auto flex-col">
                       {panel.imageSrc && (
                         <div
                           className={`border-l-2 transition-colors ${
-                            isActive ? 'border-rapier-warm-yellow' : 'border-transparent'
+                            isActive ? 'border-maxx-warm-yellow' : 'border-transparent'
                           }`}
                         >
                           <Image
@@ -159,11 +159,11 @@ export default function StackedCardsBlock({
                         </div>
                       )}
                       <div
-                        className={`border-l-2 bg-rapier-secondary px-6 py-4 text-[1.1rem] leading-[1.6] text-rapier-whitish transition-colors lg:max-h-[30vh] lg:overflow-y-auto ${
-                          isActive ? 'border-rapier-warm-yellow' : 'border-transparent'
+                        className={`border-l-2 bg-maxx-secondary px-6 py-4 text-[1.1rem] leading-[1.6] text-maxx-whitish transition-colors lg:max-h-[30vh] lg:overflow-y-auto ${
+                          isActive ? 'border-maxx-warm-yellow' : 'border-transparent'
                         }`}
                       >
-                        <div className="rapier-prose">
+                        <div className="maxx-prose">
                           <RichText nodes={panel.content} />
                         </div>
                       </div>

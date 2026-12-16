@@ -5,12 +5,12 @@ import type { ButtonLinkItem, InlineNode, RichNode, RichSlot } from '@/lib/block
 export const BUTTON_VARIANT_MAP: Record<string, string> = {
   'outline-light': 'border border-white text-white hover:bg-white hover:text-black',
   light: 'border border-white bg-white text-black hover:bg-[#d9d9d9]',
-  'rapier-purple':
-    'border border-rapier-purple bg-rapier-purple text-white hover:bg-[#9158bb] hover:border-[#9158bb]',
+  'maxx-purple':
+    'border border-maxx-purple bg-maxx-purple text-white hover:bg-[#9158bb] hover:border-[#9158bb]',
   'outline-purple':
-    'border border-rapier-purple bg-transparent text-white hover:bg-rapier-purple',
+    'border border-maxx-purple bg-transparent text-white hover:bg-maxx-purple',
   'outline-gold':
-    'border border-rapier-warm-yellow bg-transparent text-white hover:bg-rapier-warm-yellow hover:border-transparent',
+    'border border-maxx-warm-yellow bg-transparent text-white hover:bg-maxx-warm-yellow hover:border-transparent',
   'dark-outline-light':
     'border-y border-x-2 border-y-white/50 border-x-white/90 bg-transparent text-white hover:border-y-white/70 hover:border-x-white',
   gradient:
@@ -214,7 +214,7 @@ function renderRichNode(node: RichNode, key: string | number): React.ReactNode {
       return (
         <hr
           key={key}
-          className={`mt-[10px] mb-0 border-0 border-b border-rapier-tertiary opacity-100 ${
+          className={`mt-[10px] mb-0 border-0 border-b border-maxx-tertiary opacity-100 ${
             node.className || ''
           }`.trim()}
         />
@@ -223,7 +223,7 @@ function renderRichNode(node: RichNode, key: string | number): React.ReactNode {
     case 'table':
       return (
         <div key={key} className="mb-6 w-full overflow-x-auto">
-          <table className="w-full border-collapse border border-white/20 bg-rapier-secondary text-white">
+          <table className="w-full border-collapse border border-white/20 bg-maxx-secondary text-white">
             {node.headers.length > 0 && (
               <thead>
                 {node.headers.map((row, rIdx) => (

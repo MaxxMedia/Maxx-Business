@@ -14,9 +14,20 @@ import { fetchJobPostings } from '@/lib/api';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'Work For Us | Maxx Business Media  - Building Empowered Teams',
+  title: 'Work With Us | Maxx Business Media - Careers & Culture',
   description:
-    'We’ve have learned from our team to make Maxx Business Media  a great place to work. Happy employees deliver the best experiences for our clients. Learn more here.',
+    'Explore careers, culture, and current opportunities at Maxx Business Media across B2B exhibitions, conferences, sales, marketing, and industrial media.',
+  openGraph: {
+    title: 'Work With Us | Maxx Business Media - Careers & Culture',
+    description:
+      'Explore careers, culture, and current opportunities at Maxx Business Media across B2B exhibitions, conferences, sales, marketing, and industrial media.',
+    url: '/work-with-us',
+  },
+  twitter: {
+    title: 'Work With Us | Maxx Business Media',
+    description:
+      'Join Maxx Business Media to build impactful B2B exhibitions, conferences, and industrial media platforms.',
+  },
 };
 
 export default async function WorkWithUsPage() {

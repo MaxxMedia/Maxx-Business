@@ -37,7 +37,7 @@ const INITIAL_FORM_STATE: ApplicationFormState = {
 };
 
 const INPUT_CLASS =
-  'w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-warm-yellow focus:outline-none';
+  'w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-warm-yellow focus:outline-none';
 
 function formatBytes(bytes: number): string {
   if (bytes < 1024) return `${bytes} B`;
@@ -167,7 +167,7 @@ export default function JobApplyModal({ job, open, onClose }: JobApplyModalProps
         }
       }}
     >
-      <div className="relative my-8 w-full max-w-2xl overflow-hidden rounded-2xl border border-white/15 bg-rapier-secondary p-6 text-white shadow-2xl md:p-8">
+      <div className="relative my-8 w-full max-w-2xl overflow-hidden rounded-2xl border border-white/15 bg-maxx-secondary p-6 text-white shadow-2xl md:p-8">
         <div className="mb-6 flex items-start justify-between gap-4 border-b border-white/10 pb-5">
           <div>
             <span className="inline-flex bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] px-3 py-1 font-[Mulish,sans-serif] text-[0.72rem] font-semibold uppercase tracking-wider text-white">
@@ -176,7 +176,7 @@ export default function JobApplyModal({ job, open, onClose }: JobApplyModalProps
             <h2 id="apply-modal-title" className="mt-3 mb-1 text-2xl font-bold text-white">
               Apply for {job.title}
             </h2>
-            <p className="m-0 text-xs text-rapier-whitish/75">{job.location}</p>
+            <p className="m-0 text-xs text-maxx-whitish/75">{job.location}</p>
           </div>
 
           <button
@@ -192,10 +192,10 @@ export default function JobApplyModal({ job, open, onClose }: JobApplyModalProps
 
         {submittedApplicant ? (
           <div className="rounded-xl border border-emerald-400/35 bg-emerald-500/10 p-6 text-center">
-            <h3 className="mb-2 text-xl font-bold text-rapier-warm-yellow">
+            <h3 className="mb-2 text-xl font-bold text-maxx-warm-yellow">
               Application received!
             </h3>
-            <p className="mb-6 text-sm leading-relaxed text-rapier-whitish">
+            <p className="mb-6 text-sm leading-relaxed text-maxx-whitish">
               Thank you, <strong className="text-white">{submittedApplicant}</strong>. Your
               application and resume for <strong className="text-white">{job.title}</strong> have
               been submitted to our recruitment team.
@@ -225,7 +225,7 @@ export default function JobApplyModal({ job, open, onClose }: JobApplyModalProps
                   htmlFor="apply-fullName"
                   className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-white/80"
                 >
-                  Full Name <span className="text-rapier-warm-yellow">*</span>
+                  Full Name <span className="text-maxx-warm-yellow">*</span>
                 </label>
                 <input
                   id="apply-fullName"
@@ -233,7 +233,7 @@ export default function JobApplyModal({ job, open, onClose }: JobApplyModalProps
                   required
                   value={form.fullName}
                   onChange={handleFieldChange('fullName')}
-                  placeholder="Jane Doe"
+                  placeholder="Your full name"
                   className={INPUT_CLASS}
                 />
               </div>
@@ -243,7 +243,7 @@ export default function JobApplyModal({ job, open, onClose }: JobApplyModalProps
                   htmlFor="apply-email"
                   className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-white/80"
                 >
-                  Email Address <span className="text-rapier-warm-yellow">*</span>
+                  Email Address <span className="text-maxx-warm-yellow">*</span>
                 </label>
                 <input
                   id="apply-email"
@@ -251,7 +251,7 @@ export default function JobApplyModal({ job, open, onClose }: JobApplyModalProps
                   required
                   value={form.email}
                   onChange={handleFieldChange('email')}
-                  placeholder="jane@example.com"
+                  placeholder="you@example.com"
                   className={INPUT_CLASS}
                 />
               </div>
@@ -263,7 +263,7 @@ export default function JobApplyModal({ job, open, onClose }: JobApplyModalProps
                   htmlFor="apply-phone"
                   className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-white/80"
                 >
-                  Phone Number <span className="text-rapier-warm-yellow">*</span>
+                  Phone Number <span className="text-maxx-warm-yellow">*</span>
                 </label>
                 <input
                   id="apply-phone"
@@ -271,7 +271,7 @@ export default function JobApplyModal({ job, open, onClose }: JobApplyModalProps
                   required
                   value={form.phone}
                   onChange={handleFieldChange('phone')}
-                  placeholder="+44 7700 900000"
+                  placeholder="+91 98765 43210"
                   className={INPUT_CLASS}
                 />
               </div>
@@ -288,7 +288,7 @@ export default function JobApplyModal({ job, open, onClose }: JobApplyModalProps
                   type="text"
                   value={form.location}
                   onChange={handleFieldChange('location')}
-                  placeholder="London, UK"
+                  placeholder="Bengaluru, India"
                   className={INPUT_CLASS}
                 />
               </div>
@@ -389,11 +389,11 @@ export default function JobApplyModal({ job, open, onClose }: JobApplyModalProps
                 className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-white/80"
               >
                 Resume / CV (PDF, DOC, DOCX, etc. — max 10 MB){' '}
-                <span className="text-rapier-warm-yellow">*</span>
+                <span className="text-maxx-warm-yellow">*</span>
               </label>
               <label
                 htmlFor="apply-resume"
-                className="flex cursor-pointer flex-col items-center justify-center rounded-xl border border-dashed border-white/30 bg-rapier-primary/60 px-4 py-5 text-center transition-colors hover:border-rapier-warm-yellow"
+                className="flex cursor-pointer flex-col items-center justify-center rounded-xl border border-dashed border-white/30 bg-maxx-primary/60 px-4 py-5 text-center transition-colors hover:border-maxx-warm-yellow"
               >
                 <input
                   id="apply-resume"
@@ -404,10 +404,10 @@ export default function JobApplyModal({ job, open, onClose }: JobApplyModalProps
                 />
                 {resumeFile ? (
                   <div>
-                    <p className="m-0 text-sm font-semibold text-rapier-warm-yellow">
+                    <p className="m-0 text-sm font-semibold text-maxx-warm-yellow">
                       {resumeFile.name}
                     </p>
-                    <p className="mt-1 mb-0 text-xs text-rapier-whitish/75">
+                    <p className="mt-1 mb-0 text-xs text-maxx-whitish/75">
                       {formatBytes(resumeFile.size)} • Click to replace file
                     </p>
                   </div>
@@ -416,7 +416,7 @@ export default function JobApplyModal({ job, open, onClose }: JobApplyModalProps
                     <p className="m-0 text-sm font-medium text-white">
                       Click to choose your resume file
                     </p>
-                    <p className="mt-1 mb-0 text-xs text-rapier-whitish/65">
+                    <p className="mt-1 mb-0 text-xs text-maxx-whitish/65">
                       Supports PDF, Word (.doc / .docx), RTF, TXT, ODT
                     </p>
                   </div>

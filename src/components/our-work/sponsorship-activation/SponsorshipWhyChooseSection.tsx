@@ -8,7 +8,7 @@ export default function SponsorshipWhyChooseSection() {
     <>
       <SingleColumnBlock id="block-6989aee90018d" backgroundColor="#1e1a27">
         <h2 className="text-center">
-          <span style={{ color: '#ffffff' }}>Why Choose Maxx Business Media  for Sponsorship?</span>
+          <span style={{ color: '#ffffff' }}>Why Choose Maxx Business Media for Sponsorship?</span>
         </h2>
       </SingleColumnBlock>
 
@@ -40,7 +40,7 @@ export default function SponsorshipWhyChooseSection() {
             </h4>
             <p className="text-center">
               We build lasting relationships with exhibitors, sponsors, industry associations and
-              business partners to support mutual growth and industry development.als.
+              business partners to support mutual growth and industry development.
             </p>
           </>,
         ]}

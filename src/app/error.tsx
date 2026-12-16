@@ -9,10 +9,10 @@ export default function ErrorPage({
   reset: () => void;
 }) {
   return (
-    <main className="min-h-[60vh] bg-rapier-primary pt-32 pb-20 text-white">
+    <main className="min-h-[60vh] bg-maxx-primary pt-32 pb-20 text-white">
       <div className="site-container flex flex-col items-center justify-center gap-6 text-center">
         <h1 className="heading-1 font-bold text-white">Something went wrong</h1>
-        <p className="max-w-xl text-rapier-whitish">
+        <p className="max-w-xl text-maxx-whitish">
           An unexpected error occurred while loading this page.
         </p>
         <div className="flex flex-wrap justify-center gap-4">

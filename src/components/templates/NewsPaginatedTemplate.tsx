@@ -62,11 +62,11 @@ export default function NewsPaginatedTemplate({
         id="block-696e663bd1ea1"
         aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
         image={{
-          src: '/wp-content/uploads/2026/03/Rapiergroup_Services.jpg',
-          alt: 'Sibos closing event',
+          src: '/images/headder/news.jpg',
+          alt: 'Maxx Business Media news and insights',
           width: '2072',
           height: '1000',
-          srcSet: '/wp-content/uploads/2026/03/Rapiergroup_Services.jpg 2072w',
+          srcSet: '/images/headder/news.jpg 2072w',
           sizes: '100vw',
         }}
         overlayOpacity={0.7}
@@ -80,7 +80,7 @@ export default function NewsPaginatedTemplate({
       <section className="text-white">
         <div className="site-container py-20">
           {errorMsg && (
-            <div className="mb-8 rounded-2xl border border-rapier-lighter-pink/40 bg-rapier-secondary px-6 py-4 text-[1rem] text-white">
+            <div className="mb-8 rounded-2xl border border-maxx-lighter-pink/40 bg-maxx-secondary px-6 py-4 text-[1rem] text-white">
               {errorMsg}
             </div>
           )}
@@ -90,7 +90,7 @@ export default function NewsPaginatedTemplate({
               <article key={post.slug} className="relative z-[1] h-full">
                 <Link
                   href={`/news/${post.slug}`}
-                  className="flex h-full flex-col overflow-hidden rounded-2xl border border-transparent bg-[linear-gradient(#05010f,#05010f),linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] bg-origin-border text-inherit no-underline transition-all duration-300 [background-clip:padding-box,border-box] hover:-translate-y-1 hover:border-rapier-light-pink/95 hover:bg-rapier-secondary hover:shadow-[0_18px_46px_rgba(0,0,0,0.32)]"
+                  className="flex h-full flex-col overflow-hidden rounded-2xl border border-transparent bg-[linear-gradient(#05010f,#05010f),linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] bg-origin-border text-inherit no-underline transition-all duration-300 [background-clip:padding-box,border-box] hover:-translate-y-1 hover:border-maxx-light-pink/95 hover:bg-maxx-secondary hover:shadow-[0_18px_46px_rgba(0,0,0,0.32)]"
                 >
                   {post.image ? (
                     <div className="relative overflow-hidden before:block before:pb-[61%]">

@@ -100,7 +100,7 @@ export type RichNode =
       variant?:
         | 'outline-light'
         | 'light'
-        | 'rapier-purple'
+        | 'maxx-purple'
         | 'outline-purple'
         | 'outline-gold'
         | 'dark-outline-light'
@@ -139,7 +139,7 @@ export interface ButtonLinkItem {
   variant?:
     | 'outline-light'
     | 'light'
-    | 'rapier-purple'
+    | 'maxx-purple'
     | 'outline-purple'
     | 'outline-gold'
     | 'dark-outline-light'

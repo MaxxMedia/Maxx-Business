@@ -15,10 +15,10 @@ type StatusFilter = 'ALL' | ContactStatus;
 const PAGE_SIZE = 20;
 
 const STATUS_BADGE_CLASSES: Record<ContactStatus, string> = {
-  NEW: 'border-rapier-warm-yellow/45 bg-rapier-warm-yellow/15 text-rapier-warm-yellow',
+  NEW: 'border-maxx-warm-yellow/45 bg-maxx-warm-yellow/15 text-maxx-warm-yellow',
   READ: 'border-sky-400/40 bg-sky-500/15 text-sky-200',
   REPLIED: 'border-emerald-400/40 bg-emerald-500/15 text-emerald-200',
-  ARCHIVED: 'border-white/25 bg-white/10 text-rapier-whitish/75',
+  ARCHIVED: 'border-white/25 bg-white/10 text-maxx-whitish/75',
 };
 
 const CONTACT_STATUSES: ContactStatus[] = ['NEW', 'READ', 'REPLIED', 'ARCHIVED'];
@@ -142,7 +142,7 @@ export default function ContactManagementTab({ onAuthError }: ContactManagementT
 
   return (
     <section className="space-y-6">
-      <div className="flex flex-col gap-4 rounded-2xl border border-white/10 bg-rapier-secondary p-5 md:flex-row md:items-center md:justify-between">
+      <div className="flex flex-col gap-4 rounded-2xl border border-white/10 bg-maxx-secondary p-5 md:flex-row md:items-center md:justify-between">
         <div className="flex flex-wrap items-center gap-2">
           {(['ALL', ...CONTACT_STATUSES] as StatusFilter[]).map((status) => (
             <button
@@ -155,7 +155,7 @@ export default function ContactManagementTab({ onAuthError }: ContactManagementT
               className={`cursor-pointer rounded-full px-4 py-1.5 text-xs font-semibold transition-colors ${
                 statusFilter === status
                   ? 'bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] text-white'
-                  : 'border border-white/15 text-rapier-whitish hover:border-white/40 hover:text-white'
+                  : 'border border-white/15 text-maxx-whitish hover:border-white/40 hover:text-white'
               }`}
             >
               {status}
@@ -169,7 +169,7 @@ export default function ContactManagementTab({ onAuthError }: ContactManagementT
             value={searchInput}
             onChange={(e) => setSearchInput(e.target.value)}
             placeholder="Search name, email, company..."
-            className="w-full rounded-full border border-white/15 bg-rapier-primary px-4 py-2 text-xs text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none md:w-64"
+            className="w-full rounded-full border border-white/15 bg-maxx-primary px-4 py-2 text-xs text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none md:w-64"
           />
           <button
             type="submit"
@@ -185,7 +185,7 @@ export default function ContactManagementTab({ onAuthError }: ContactManagementT
                 setActiveSearch('');
                 setPage(1);
               }}
-              className="cursor-pointer rounded-full border border-white/15 px-3 py-2 text-xs text-rapier-whitish hover:text-white"
+              className="cursor-pointer rounded-full border border-white/15 px-3 py-2 text-xs text-maxx-whitish hover:text-white"
             >
               Clear
             </button>
@@ -200,11 +200,11 @@ export default function ContactManagementTab({ onAuthError }: ContactManagementT
       )}
 
       {loading ? (
-        <div className="rounded-2xl border border-white/10 bg-rapier-secondary p-10 text-center text-sm text-rapier-whitish">
+        <div className="rounded-2xl border border-white/10 bg-maxx-secondary p-10 text-center text-sm text-maxx-whitish">
           Loading contact enquiries...
         </div>
       ) : items.length === 0 ? (
-        <div className="rounded-2xl border border-white/10 bg-rapier-secondary p-10 text-center text-sm text-rapier-whitish">
+        <div className="rounded-2xl border border-white/10 bg-maxx-secondary p-10 text-center text-sm text-maxx-whitish">
           No contact enquiries match the current filter.
         </div>
       ) : (
@@ -216,7 +216,7 @@ export default function ContactManagementTab({ onAuthError }: ContactManagementT
             return (
               <article
                 key={item.id}
-                className="rounded-2xl border border-white/10 bg-rapier-secondary p-5 md:p-6"
+                className="rounded-2xl border border-white/10 bg-maxx-secondary p-5 md:p-6"
               >
                 <div className="mb-3 flex flex-col gap-3 md:flex-row md:items-start md:justify-between">
                   <div>
@@ -226,20 +226,20 @@ export default function ContactManagementTab({ onAuthError }: ContactManagementT
                       >
                         {item.status}
                       </span>
-                      <span className="rounded-full border border-white/15 px-2.5 py-0.5 text-[0.7rem] text-rapier-whitish/80">
+                      <span className="rounded-full border border-white/15 px-2.5 py-0.5 text-[0.7rem] text-maxx-whitish/80">
                         {item.source}
                       </span>
-                      <span className="text-xs text-rapier-whitish/65">
+                      <span className="text-xs text-maxx-whitish/65">
                         {new Date(item.createdAt).toLocaleString()}
                       </span>
                     </div>
                     <h3 className="m-0 text-lg font-bold text-white">
                       {item.name}{' '}
-                      <span className="text-sm font-normal text-rapier-whitish/80">
+                      <span className="text-sm font-normal text-maxx-whitish/80">
                         &lt;{item.email}&gt;
                       </span>
                     </h3>
-                    <p className="mt-1 mb-0 text-xs text-rapier-whitish/75">
+                    <p className="mt-1 mb-0 text-xs text-maxx-whitish/75">
                       {[item.company, item.phone, item.subject].filter(Boolean).join(' • ') ||
                         'General enquiry'}
                     </p>
@@ -253,7 +253,7 @@ export default function ContactManagementTab({ onAuthError }: ContactManagementT
                       onChange={(e) =>
                         handleStatusChange(item.id, e.target.value as ContactStatus)
                       }
-                      className="rounded-full border border-white/20 bg-rapier-primary px-3 py-1.5 text-xs text-white focus:border-rapier-purple focus:outline-none"
+                      className="rounded-full border border-white/20 bg-maxx-primary px-3 py-1.5 text-xs text-white focus:border-maxx-purple focus:outline-none"
                     >
                       {CONTACT_STATUSES.map((s) => (
                         <option key={s} value={s}>
@@ -276,7 +276,7 @@ export default function ContactManagementTab({ onAuthError }: ContactManagementT
                           type="button"
                           disabled={busy}
                           onClick={() => setConfirmDeleteId(null)}
-                          className="cursor-pointer rounded-full border border-white/20 px-3 py-1.5 text-xs text-rapier-whitish hover:text-white"
+                          className="cursor-pointer rounded-full border border-white/20 px-3 py-1.5 text-xs text-maxx-whitish hover:text-white"
                         >
                           Cancel
                         </button>
@@ -294,7 +294,7 @@ export default function ContactManagementTab({ onAuthError }: ContactManagementT
                   </div>
                 </div>
 
-                <p className="mb-4 whitespace-pre-wrap rounded-xl border border-white/10 bg-rapier-primary/60 p-4 text-sm leading-relaxed text-rapier-whitish">
+                <p className="mb-4 whitespace-pre-wrap rounded-xl border border-white/10 bg-maxx-primary/60 p-4 text-sm leading-relaxed text-maxx-whitish">
                   {item.message}
                 </p>
 
@@ -306,14 +306,14 @@ export default function ContactManagementTab({ onAuthError }: ContactManagementT
                         value={notesDraft}
                         onChange={(e) => setNotesDraft(e.target.value)}
                         placeholder="Add internal follow-up notes..."
-                        className="w-full rounded-xl border border-white/15 bg-rapier-primary px-3 py-2 text-xs text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+                        className="w-full rounded-xl border border-white/15 bg-maxx-primary px-3 py-2 text-xs text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
                       />
                       <div className="flex gap-2">
                         <button
                           type="button"
                           disabled={busy}
                           onClick={() => handleSaveNotes(item.id)}
-                          className="cursor-pointer rounded-full bg-rapier-purple px-4 py-1.5 text-xs font-semibold text-white disabled:opacity-50"
+                          className="cursor-pointer rounded-full bg-maxx-purple px-4 py-1.5 text-xs font-semibold text-white disabled:opacity-50"
                         >
                           Save Notes
                         </button>
@@ -321,14 +321,14 @@ export default function ContactManagementTab({ onAuthError }: ContactManagementT
                           type="button"
                           disabled={busy}
                           onClick={() => setEditingNotesId(null)}
-                          className="cursor-pointer rounded-full border border-white/20 px-4 py-1.5 text-xs text-rapier-whitish"
+                          className="cursor-pointer rounded-full border border-white/20 px-4 py-1.5 text-xs text-maxx-whitish"
                         >
                           Cancel
                         </button>
                       </div>
                     </div>
                   ) : (
-                    <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-rapier-whitish/75">
+                    <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-maxx-whitish/75">
                       <span>
                         <strong className="text-white">Notes:</strong>{' '}
                         {item.notes || 'No internal notes yet.'}
@@ -352,7 +352,7 @@ export default function ContactManagementTab({ onAuthError }: ContactManagementT
         </div>
       )}
 
-      <div className="flex items-center justify-between text-xs text-rapier-whitish/80">
+      <div className="flex items-center justify-between text-xs text-maxx-whitish/80">
         <span>
           Total enquiries: <strong className="text-white">{total}</strong>
         </span>

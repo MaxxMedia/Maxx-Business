@@ -1,7 +1,7 @@
 import WorkGridBlock from '@/components/blocks/WorkGridBlock';
 import { WORK_CATEGORY_FILTERS } from '@/data/shared';
 
-const FINANCIAL_CASE_STUDIES = [
+const INDUSTRIAL_FORUM_CASE_STUDIES = [
   {
     slug: 'diemex-industrial-media-hub',
     title: 'DIEMEX & ToolingTrends – Industrial Media Hub',
@@ -9,22 +9,22 @@ const FINANCIAL_CASE_STUDIES = [
     cardAlt: 'DIEMEX and ToolingTrends Industrial Media Hub',
   },
   {
-    slug: 'wise',
-    title: 'Wise',
-    cardImage: '/wp-content/uploads/2026/11/Wise5-1024x676.jpg',
-    cardAlt: 'Wise exhibition stand st Sibos Miami',
+    slug: 'diemex-custom-mould-engineering-pavilion',
+    title: 'DIEMEX Custom Mould & Precision Engineering Pavilion',
+    cardImage: '/images/casestudy/Exhibition/Casestudy5.jpg',
+    cardAlt: 'DIEMEX pavilion showcasing precision dies and custom industrial moulds',
   },
   {
     slug: 'diemex-flagship-pavilion',
-    title: 'DIEMEX Flagship Industrial Pavilion & Live Zone',
+    title: 'DIEMEX Flagship Industrial Pavilion',
     cardImage: '/images/casestudy/Exhibition/Casestudy6.jpg',
-    cardAlt: 'DIEMEX Flagship Industrial Pavilion',
+    cardAlt: 'IndiaMetExpo and DIEMEX flagship industrial exhibition floor',
   },
   {
-    slug: 'pri-in-person-conference',
-    title: 'PRI in Person – Conference',
-    cardImage: '/wp-content/uploads/2026/03/PRI-in-Person-Conference7-1024x789.jpg',
-    cardAlt: 'PRI-in-Person Conference',
+    slug: 'diemex-technical-conference-precision-tooling',
+    title: 'DIEMEX Technical Conference – Precision Tooling & Die Engineering',
+    cardImage: '/images/casestudy/Conference/Casestudy2.jpg',
+    cardAlt: 'DIEMEX Technical Conference',
   },
   {
     slug: 'toolingtrends-digital-platform',
@@ -33,16 +33,16 @@ const FINANCIAL_CASE_STUDIES = [
     cardAlt: 'ToolingTrends.com Industrial Media Platform',
   },
   {
-    slug: 'societe-generale',
-    title: 'Société Générale',
-    cardImage: '/wp-content/uploads/2025/10/Societe-Generale-3-1024x789.jpg',
-    cardAlt: 'Société Générale exhibition stand',
+    slug: 'indiametexpo-quality-inspection-cmm-zone',
+    title: 'IndiaMetExpo Quality Inspection & CMM Zone',
+    cardImage: '/images/casestudy/Exhibition/Casestudy7.jpg',
+    cardAlt: 'IndiaMetExpo coordinate measuring machine inspection zone',
   },
   {
-    slug: 'sibos-food-hall-closing-event',
-    title: 'Sibos Food Hall & Closing Event',
-    cardImage: '/wp-content/uploads/2026/03/Party-1024x789.jpg',
-    cardAlt: 'Sibos closing event',
+    slug: 'maxx-awards-gala-industry-networking',
+    title: 'Maxx Business Media Awards, Gala & Industry Networking',
+    cardImage: '/images/casestudy/Events/Casestudy6.jpg',
+    cardAlt: 'Maxx Business Media awards ceremony and industry networking gala',
   },
   {
     slug: 'diemex-outdoor-venue-branding',
@@ -57,32 +57,31 @@ const FINANCIAL_CASE_STUDIES = [
     cardAlt: 'Maxx Industrial Magazines Print and Digital Publishing',
   },
   {
-    slug: 'banco-keve-bci',
-    title: 'Banco KEVE & BCI',
-    cardImage: '/wp-content/uploads/2025/10/Banco-KEVE-and-BCI-4-1024x789.jpg',
-    cardAlt: 'BCI exhibition stand',
+    slug: 'diemex-global-machinery-trade-partnerships-pavilion',
+    title: 'DIEMEX Global Machinery & Trade Partnerships Pavilion',
+    cardImage: '/images/casestudy/Exhibition/Casestudy9.jpg',
+    cardAlt: 'DIEMEX global machinery and international trade partnerships pavilion',
   },
 ];
 
-/** Filterable financial services case studies grid section for `/our-work/financial-services`. */
+/** Filterable industrial business forums case studies grid section for `/our-work/financial-services`. */
 export default function FinancialServicesCaseStudiesSection() {
   return (
     <WorkGridBlock
       id="block-696e663bd202b"
       backgroundColor="#05010f"
-      heading="Financial Services Event Management"
+      heading="Industrial Business Forums & Trade Programmes"
       description={
         <p>
-          Our work across financial services brings complex ideas, stakeholder needs and high‑value
-          conversations into clear, confident and well‑structured experiences. These examples
-          highlight how we support global banks, payment companies and fintechs in creating secure,
-          insight‑rich events that build trust and deliver measurable value.
+          Our B2B forums, flagship exhibition pavilions and publishing initiatives bring OEMs,
+          institutional buyers, association heads and technology leaders together. Explore how Maxx
+          Business Media builds commercial momentum across manufacturing and engineering markets.
         </p>
       }
       initialCategory="all"
       filterSectors={['35']}
       filters={WORK_CATEGORY_FILTERS}
-      initialItems={FINANCIAL_CASE_STUDIES}
+      initialItems={INDUSTRIAL_FORUM_CASE_STUDIES}
     />
   );
 }

@@ -26,13 +26,13 @@ export default function CareerDetailView({ job }: { job: JobPostingItem }) {
     .filter(Boolean);
 
   return (
-    <main className="bg-rapier-primary text-white">
+    <main className="bg-maxx-primary text-white">
       {/* Header */}
       <section className="relative overflow-hidden bg-[linear-gradient(180deg,#262154_0%,#1e1a27_55%,#05010f_100%)] pt-32 pb-14 lg:pt-40 lg:pb-16">
         <div className="site-container">
           <Link
             href="/careers"
-            className="mb-6 inline-flex items-center gap-2 text-[0.95rem] font-medium text-rapier-whitish no-underline transition-colors hover:text-white"
+            className="mb-6 inline-flex items-center gap-2 text-[0.95rem] font-medium text-maxx-whitish no-underline transition-colors hover:text-white"
           >
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <path d="M15 18l-6-6 6-6" strokeLinecap="round" strokeLinejoin="round" />
@@ -44,14 +44,14 @@ export default function CareerDetailView({ job }: { job: JobPostingItem }) {
             <span className="inline-flex bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] px-3.5 py-1.5 font-[Mulish,sans-serif] text-[0.82rem] font-semibold tracking-wider text-white uppercase">
               {job.department}
             </span>
-            <span className="inline-flex rounded-full border border-white/25 bg-rapier-dark-blue px-3.5 py-1 text-[0.85rem] font-medium text-white">
+            <span className="inline-flex rounded-full border border-white/25 bg-maxx-dark-blue px-3.5 py-1 text-[0.85rem] font-medium text-white">
               {typeLabel}
             </span>
-            <span className="inline-flex rounded-full border border-white/25 bg-rapier-secondary px-3.5 py-1 text-[0.85rem] font-medium text-rapier-whitish">
+            <span className="inline-flex rounded-full border border-white/25 bg-maxx-secondary px-3.5 py-1 text-[0.85rem] font-medium text-maxx-whitish">
               {job.workplaceType}
             </span>
             {job.featured && (
-              <span className="inline-flex rounded-full border border-rapier-warm-yellow/60 bg-rapier-warm-yellow/10 px-3.5 py-1 text-[0.82rem] font-semibold text-rapier-warm-yellow uppercase">
+              <span className="inline-flex rounded-full border border-maxx-warm-yellow/60 bg-maxx-warm-yellow/10 px-3.5 py-1 text-[0.82rem] font-semibold text-maxx-warm-yellow uppercase">
                 Featured role
               </span>
             )}
@@ -61,14 +61,14 @@ export default function CareerDetailView({ job }: { job: JobPostingItem }) {
             {job.title}
           </h1>
 
-          <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[1rem] text-rapier-whitish">
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[1rem] text-maxx-whitish">
             <span>
               <strong className="text-white">Location:</strong> {job.location}
             </span>
             {job.salaryRange && (
               <span>
                 <strong className="text-white">Compensation:</strong>{' '}
-                <span className="text-rapier-warm-yellow">{job.salaryRange}</span>
+                <span className="text-maxx-warm-yellow">{job.salaryRange}</span>
               </span>
             )}
             {publishedDate && (
@@ -90,8 +90,8 @@ export default function CareerDetailView({ job }: { job: JobPostingItem }) {
         <div className="site-container">
           <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-[minmax(0,1fr)_360px]">
             <div className="space-y-10">
-              <div className="rounded-2xl border border-white/12 bg-rapier-secondary p-7 md:p-8">
-                <h2 className="mb-4 text-[1.45rem] font-semibold text-rapier-warm-yellow">
+              <div className="rounded-2xl border border-white/12 bg-maxx-secondary p-7 md:p-8">
+                <h2 className="mb-4 text-[1.45rem] font-semibold text-maxx-warm-yellow">
                   Role overview
                 </h2>
                 <p className="mb-0 text-[1.1rem] leading-[1.65] text-white">
@@ -103,7 +103,7 @@ export default function CareerDetailView({ job }: { job: JobPostingItem }) {
                 <h2 className="mb-4 text-[1.65rem] font-semibold text-white">
                   About the role
                 </h2>
-                <div className="space-y-4 text-[1.05rem] leading-[1.7] text-rapier-whitish">
+                <div className="space-y-4 text-[1.05rem] leading-[1.7] text-maxx-whitish">
                   {descriptionParagraphs.map((paragraph, idx) => (
                     <p key={idx} className="whitespace-pre-line">
                       {paragraph}
@@ -117,7 +117,7 @@ export default function CareerDetailView({ job }: { job: JobPostingItem }) {
                   <h2 className="mb-4 text-[1.65rem] font-semibold text-white">
                     What we&apos;re looking for
                   </h2>
-                  <ul className="space-y-3 pl-5 text-[1.05rem] leading-[1.6] text-rapier-whitish">
+                  <ul className="space-y-3 pl-5 text-[1.05rem] leading-[1.6] text-maxx-whitish">
                     {job.requirements.map((item, idx) => (
                       <li key={idx}>{item}</li>
                     ))}
@@ -130,7 +130,7 @@ export default function CareerDetailView({ job }: { job: JobPostingItem }) {
                   <h2 className="mb-4 text-[1.65rem] font-semibold text-white">
                     Benefits &amp; perks
                   </h2>
-                  <ul className="space-y-3 pl-5 text-[1.05rem] leading-[1.6] text-rapier-whitish">
+                  <ul className="space-y-3 pl-5 text-[1.05rem] leading-[1.6] text-maxx-whitish">
                     {job.benefits.map((item, idx) => (
                       <li key={idx}>{item}</li>
                     ))}
@@ -139,34 +139,34 @@ export default function CareerDetailView({ job }: { job: JobPostingItem }) {
               )}
             </div>
 
-            <aside className="rounded-2xl border border-white/15 bg-rapier-dark-blue p-7 lg:sticky lg:top-28">
-              <h3 className="mb-3 text-[1.35rem] font-bold text-rapier-warm-yellow">
+            <aside className="rounded-2xl border border-white/15 bg-maxx-dark-blue p-7 lg:sticky lg:top-28">
+              <h3 className="mb-3 text-[1.35rem] font-bold text-maxx-warm-yellow">
                 Interested in this role?
               </h3>
-              <p className="mb-6 text-[0.98rem] leading-[1.6] text-rapier-whitish">
-                Maxx Business Media  is an Employee Ownership Trust where every team member shares in our success.
+              <p className="mb-6 text-[0.98rem] leading-[1.6] text-maxx-whitish">
+                At Maxx Business Media Pvt. Ltd., our team collaborates across DIEMEX, IndiaMetExpo, Fitness Fest, and industrial media portals to create high-impact business connections.
               </p>
 
               <div className="mb-6 space-y-2.5 border-y border-white/15 py-4 text-[0.95rem]">
                 <div className="flex justify-between gap-3">
-                  <span className="text-rapier-whitish/75">Department</span>
+                  <span className="text-maxx-whitish/75">Department</span>
                   <span className="text-right font-medium text-white">{job.department}</span>
                 </div>
                 <div className="flex justify-between gap-3">
-                  <span className="text-rapier-whitish/75">Employment</span>
+                  <span className="text-maxx-whitish/75">Employment</span>
                   <span className="text-right font-medium text-white">{typeLabel}</span>
                 </div>
                 <div className="flex justify-between gap-3">
-                  <span className="text-rapier-whitish/75">Workplace</span>
+                  <span className="text-maxx-whitish/75">Workplace</span>
                   <span className="text-right font-medium text-white">{job.workplaceType}</span>
                 </div>
                 <div className="flex justify-between gap-3">
-                  <span className="text-rapier-whitish/75">Location</span>
+                  <span className="text-maxx-whitish/75">Location</span>
                   <span className="text-right font-medium text-white">{job.location}</span>
                 </div>
                 {closingDate && (
                   <div className="flex justify-between gap-3">
-                    <span className="text-rapier-whitish/75">Closing date</span>
+                    <span className="text-maxx-whitish/75">Closing date</span>
                     <span className="text-right font-medium text-white">{closingDate}</span>
                   </div>
                 )}
@@ -180,7 +180,7 @@ export default function CareerDetailView({ job }: { job: JobPostingItem }) {
                     href={job.applyUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex w-full items-center justify-center rounded-full border border-white/25 px-6 py-2.5 text-[0.9rem] font-medium text-rapier-whitish no-underline transition-colors hover:border-white hover:text-white"
+                    className="inline-flex w-full items-center justify-center rounded-full border border-white/25 px-6 py-2.5 text-[0.9rem] font-medium text-maxx-whitish no-underline transition-colors hover:border-white hover:text-white"
                   >
                     External application link ↗
                   </a>

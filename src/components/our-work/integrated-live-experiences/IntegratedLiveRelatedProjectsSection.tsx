@@ -2,22 +2,22 @@ import ProjectGridBlock from '@/components/blocks/ProjectGridBlock';
 
 const RELATED_INTEGRATED_LIVE_PROJECTS = [
   {
-    slug: '',
-    title: 'Sibos',
+    slug: 'diemex-industrial-media-hub',
+    title: 'DIEMEX & ToolingTrends – Industrial Media Hub',
     image: '/images/casestudy/Indusrtial Media/Casestudy1.jpg',
-    alt: 'Sibos',
+    alt: 'DIEMEX and ToolingTrends Industrial Media Hub',
   },
   {
-    slug: '',
-    title: 'Swift Stand at Sibos',
-    image: '/images/casestudy/Indusrtial Media/Casestudy2.jpg',
-    alt: 'Swift stand at Sibos',
-  },
-  {
-    slug: '',
-    title: 'Sibos',
+    slug: 'toolingtrends-digital-platform',
+    title: 'ToolingTrends.com – Global Die & Mould Media Platform',
     image: '/images/casestudy/Indusrtial Media/Casestudy3.jpg',
-    alt: 'Sibos exhibitor stage',
+    alt: 'ToolingTrends.com Industrial Media Platform',
+  },
+  {
+    slug: 'metrologyupdate-digital-platform',
+    title: 'MetrologyUpdate.com – Precision Measurement & Quality Media',
+    image: '/images/casestudy/Indusrtial Media/Casestudy4.jpg',
+    alt: 'MetrologyUpdate.com Precision Measurement Media',
   },
 ];
 

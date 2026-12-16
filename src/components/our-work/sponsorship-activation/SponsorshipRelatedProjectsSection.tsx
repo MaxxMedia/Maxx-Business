@@ -2,22 +2,22 @@ import ProjectGridBlock from '@/components/blocks/ProjectGridBlock';
 
 const RELATED_SPONSORSHIP_PROJECTS = [
   {
-    slug: '',
-    title: 'Diemex - Sponsorship',
+    slug: 'diemex-title-sponsorship',
+    title: 'DIEMEX Title & Presenting Exhibition Sponsorship',
     image: '/images/casestudy/sponsorship/Casestudy1.jpg',
-    alt: 'Diemex sponsorship',
+    alt: 'DIEMEX Title and Presenting Sponsorship',
   },
   {
-    slug: '',
-    title: 'Diemex – Outdoor Sponsorship',
+    slug: 'diemex-outdoor-venue-branding',
+    title: 'DIEMEX Outdoor, Registration & Venue Brand Activation',
     image: '/images/casestudy/sponsorship/Casestudy2.jpg',
-    alt: 'Diemex outdoor sponsorship',
+    alt: 'DIEMEX Venue and Registration Brand Activation',
   },
   {
-    slug: '',
-    title: 'Indiamet – Sponsorship',
+    slug: 'indiametexpo-conference-sponsorship',
+    title: 'IndiaMetExpo Conference & Stage Sponsorship',
     image: '/images/casestudy/sponsorship/Casestudy3.jpg',
-    alt: 'Indiamet sponsorship',
+    alt: 'IndiaMetExpo Conference and Stage Sponsorship',
   },
 ];
 

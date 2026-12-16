@@ -10,7 +10,7 @@ export default function SponsorshipHeroSection() {
         aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
         image={{
           src: '/images/headder/sponsorship.jpg',
-          alt: '',
+          alt: 'DIEMEX and IndiaMetExpo sponsorship activation',
           width: '2048',
           height: '1352',
           srcSet: '/images/headder/sponsorship.jpg 2048w',

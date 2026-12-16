@@ -13,16 +13,18 @@ const FINANCIAL_SERVICES_ITEMS: ServiceGridItem[] = [
         </h5>
         <ul>
           <li>
-            <p>Flagship forums, leadership summits and investor events</p>
+            <p>Executive manufacturing summits, OEM leadership forums and association roundtables</p>
           </li>
           <li>
-            <p>Branded environments for global exhibitions and conferences</p>
+            <p>International machinery pavilions and hosted buyer-supplier matchmaking programmes</p>
           </li>
           <li>
-            <p>Networking and hospitality that strengthen connections</p>
+            <p>Awards ceremonies, gala evenings and VIP stakeholder networking</p>
           </li>
           <li>
-            <p>Secure registration, data stewardship and compliant audience journeys</p>
+            <p>
+              Streamlined delegate registration, sponsor fulfilment and integrated media coverage
+            </p>
           </li>
         </ul>
       </>
@@ -39,17 +41,18 @@ const FINANCIAL_SERVICES_ITEMS: ServiceGridItem[] = [
         <ul>
           <li>
             <p>
-              Our <Link href="/our-approach">Proven Process</Link> guides every project to success
+              Our <Link href="/our-approach">structured delivery approach</Link> aligns every forum
+              with measurable commercial outcomes
             </p>
           </li>
           <li>
-            <p>Disciplined delivery ensures seamless, governed execution</p>
+            <p>Close collaboration with trade associations, chambers of commerce and OEM leaders</p>
           </li>
           <li>
-            <p>Sustainability and accessibility run through every decision</p>
+            <p>Sustainable venue practices and digital-first delegate communications</p>
           </li>
           <li>
-            <p>Transparent reporting and open‑book processes</p>
+            <p>Transparent sponsorship deliverables and post-event engagement reporting</p>
           </li>
         </ul>
       </>
@@ -65,13 +68,13 @@ const FINANCIAL_SERVICES_ITEMS: ServiceGridItem[] = [
         </h5>
         <ul>
           <li>
-            <p>Stronger stakeholder relationships and reputation</p>
+            <p>High-value partnerships between industrial investors, OEMs and suppliers</p>
           </li>
           <li>
-            <p>Higher quality conversations and investor confidence</p>
+            <p>Stronger cross-border trade ties and international delegation participation</p>
           </li>
           <li>
-            <p>Sponsor value proven by data, not just visibility</p>
+            <p>Demonstrable sponsor visibility across live stages, print and digital portals</p>
           </li>
         </ul>
       </>
@@ -79,20 +82,20 @@ const FINANCIAL_SERVICES_ITEMS: ServiceGridItem[] = [
   },
 ];
 
-/** Financial services overview grid section for `/our-work/financial-services`. */
+/** Industrial business forums overview grid section for `/our-work/financial-services`. */
 export default function FinancialServicesOverviewSection() {
   return (
     <ServiceGridBlock
       id="block-69ba84042fa07"
-      heading="Financial services event management, conferences and forums that build trust"
+      heading="Industrial business forums, executive summits and trade partnerships that drive growth"
       headingColor="#ffffff"
       intro={
         <p>
-          We help global banks, payment companies and fintechs convene their most important
-          conversations, securely, accessibly and at scale. From C‑suite forums and investor summits
-          to global industry conferences, we design content‑rich programmes, craft environments that
-          invite dialogue, and orchestrate seamless production across exhibitions, conferences and
-          events. Our approach is human‑first, expertly simple, and focused on measurable outcomes.
+          Maxx Business Media convenes manufacturing leaders, institutional buyers, machinery
+          investors and industry associations across DIEMEX, IndiaMetExpo and dedicated B2B
+          summits. From keynote leadership forums and international buyer delegations to industry
+          awards galas and multi-channel media campaigns, we create structured environments where
+          strategic partnerships and capital investments take shape.
         </p>
       }
       items={FINANCIAL_SERVICES_ITEMS}

@@ -13,7 +13,7 @@ export default function TableBlock({ id, backgroundColor, content, children }: T
   return (
     <section
       id={id}
-      className="bg-rapier-secondary py-6"
+      className="bg-maxx-secondary py-6"
       style={backgroundColor ? { backgroundColor } : undefined}
     >
       <div className="site-container">

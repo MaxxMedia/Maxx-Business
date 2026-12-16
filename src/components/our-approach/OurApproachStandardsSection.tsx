@@ -1,7 +1,7 @@
 import CompanyHistoryBlock from '@/components/blocks/CompanyHistoryBlock';
 import { OUR_APPROACH_STANDARDS_SECTIONS } from '@/data/our-approach';
 
-/** Two-card overview of Sustainability (isla/TRACE) and ISO Quality standards. */
+/** Two-card overview of Sustainability and Quality standards. */
 export default function OurApproachStandardsSection() {
   return (
     <CompanyHistoryBlock

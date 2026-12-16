@@ -13,26 +13,25 @@ const DEFENCE_SERVICE_ITEMS: ServiceGridItem[] = [
         <ul>
           <li>
             <p>
-              International air show activations, exhibition booth design and build, chalet &amp;
-              pavilion design, fit out and management
+              High-tolerance tooling, composite mould and precision machining showcases at DIEMEX
             </p>
           </li>
           <li>
             <p>
-              Leadership conferences, stakeholder engagement events, capability showcases and
-              executive briefings
+              Coordinate measuring machines (CMM), 3D laser scanning and NDT inspection zones at
+              IndiaMetExpo
             </p>
           </li>
           <li>
             <p>
-              VIP hospitality, chalet management, hosted buyer programmes and customer engagement
-              experiences
+              Invite-only executive industry seminars, VIP networking evenings and buyer-supplier
+              roundtables
             </p>
           </li>
           <li>
             <p>
-              Integrated digital solutions including registration, event apps, lead capture, live
-              content and audience engagement
+              Technical media spotlights and editorial coverage across MetrologyUpdate.com and
+              ToolingTrends.com
             </p>
           </li>
         </ul>
@@ -50,18 +49,21 @@ const DEFENCE_SERVICE_ITEMS: ServiceGridItem[] = [
         <ul>
           <li>
             <p>
-              Simple, human and results-driven agency delivering strategic thinking, creative
-              excellence and flawless execution in complex, security-conscious environments
+              Structured, detail-oriented exhibition and seminar management tailored to high-precision
+              engineering brands
             </p>
           </li>
           <li>
             <p>
-              Sustainability embedded throughout, from responsible build methodologies and material
-              reuse to measurable carbon reduction initiatives
+              Curated B2B matchmaking connecting aerospace Tier-1 contractors, tooling suppliers and
+              calibration specialists
             </p>
           </li>
           <li>
-            <p>Supported by audited ISO standards and our EcoVadis Silver rating</p>
+            <p>
+              Responsible modular booth infrastructure, digital lead capture and streamlined venue
+              operations
+            </p>
           </li>
         </ul>
       </>
@@ -77,13 +79,22 @@ const DEFENCE_SERVICE_ITEMS: ServiceGridItem[] = [
         </h5>
         <ul>
           <li>
-            <p>Increased engagement with government, military and industry decision-makers</p>
+            <p>
+              Direct engagement with aerospace, defence and precision engineering procurement
+              decision-makers
+            </p>
           </li>
           <li>
-            <p>Stronger brand presence at major air shows and defence exhibitions</p>
+            <p>
+              Credible technical visibility for mission-critical tooling, inspection and calibration
+              capabilities
+            </p>
           </li>
           <li>
-            <p>Better qualified opportunities, measurable business outcomes and post-event intelligence</p>
+            <p>
+              Qualified commercial pipelines and ongoing media presence after the exhibition floor
+              closes
+            </p>
           </li>
         </ul>
       </>
@@ -96,25 +107,20 @@ export default function DefenceServicesSection() {
   return (
     <ServiceGridBlock
       id="block-69ba84042fa07"
-      heading="Aerospace & Defence Events, Exhibitions and Experiences Built for Complex Environments"
+      heading="Precision Tooling, Metrology & Manufacturing Forums for Aerospace & Defence"
       headingColor="#ffffff"
       intro={
         <>
           <p>
-            From international air shows and defence exhibitions to leadership conferences, VIP
-            hospitality programmes and stakeholder engagement events, we design and deliver
-            Industrial Media &amp; Publishing for the aerospace, defence and aviation sectors
-            worldwide.
+            Aerospace and defence manufacturing demands zero-defect tolerances, traceable
+            calibration and specialist tooling partnerships. Across DIEMEX and IndiaMetExpo, Maxx
+            Business Media connects precision toolmakers, multi-axis CNC innovators and dimensional
+            metrology leaders with aerospace and defence supply-chain buyers.
           </p>
           <p>
-            Our heritage is firmly rooted in aerospace and defence. Originally focused on
-            exhibition stand design and project management, we supported industry-leading
-            organisations at some of the world’s most respected industry events, including
-            Farnborough International Airshow, Paris Air Show, DSEI, IDEX, AUSA and Dubai Airshow.
-          </p>
-          <p>
-            Today, we continue to create powerful human experiences that help aerospace and defence
-            organisations engage customers, partners, stakeholders and decision-makers.
+            From high-specification exhibition zones and live 3D inspection demonstrations to
+            executive seminars and leadership networking evenings, we provide trusted B2B platforms
+            that accelerate indigenous manufacturing and global technology exchange.
           </p>
         </>
       }

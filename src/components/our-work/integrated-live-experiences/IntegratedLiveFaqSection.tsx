@@ -23,7 +23,7 @@ const INTEGRATED_LIVE_FAQ_ITEMS: FaqItem[] = [
     ),
   },
   {
-    question: 'Can Maxx Business Media  manage large-scale international live experiences?',
+    question: 'Can Maxx Business Media manage large-scale international live experiences?',
     answer: (
       <p>
         Yes. We deliver complex multi-day, multi-venue and international programmes, supported by a
@@ -32,7 +32,7 @@ const INTEGRATED_LIVE_FAQ_ITEMS: FaqItem[] = [
     ),
   },
   {
-    question: 'How does Maxx Business Media  measure the success of a live experience?',
+    question: 'How does Maxx Business Media measure the success of a live experience?',
     answer: (
       <p>
         We measure attendee engagement, participation, lead generation, sustainability performance,
@@ -51,7 +51,7 @@ const INTEGRATED_LIVE_FAQ_ITEMS: FaqItem[] = [
     ),
   },
   {
-    question: 'Why choose Maxx Business Media  for Industrial Media & Publishing?',
+    question: 'Why choose Maxx Business Media for Industrial Media & Publishing?',
     answer: (
       <p>
         Clients choose Maxx Business Media because we bring strategy, creativity, technology and
@@ -61,7 +61,7 @@ const INTEGRATED_LIVE_FAQ_ITEMS: FaqItem[] = [
   },
   {
     question:
-      'How does Maxx Business Media  manage an integrated live experience from brief to delivery?',
+      'How does Maxx Business Media manage an integrated live experience from brief to delivery?',
     answer: (
       <p>
         We bring strategy, creative, production, technology and logistics together within one
@@ -81,13 +81,14 @@ const INTEGRATED_LIVE_FAQ_ITEMS: FaqItem[] = [
     ),
   },
   {
-    question: 'How does Maxx Business Media ’s Human First approach shape Industrial Media & Publishing?',
+    question: 'How does Maxx Business Media’s audience-first approach shape Industrial Media & Publishing?',
     answer: (
       <p>
-        Our Human First approach starts with what audiences need to think, feel and do, then
-        connects strategy, creative, production, technology and delivery around that journey. This
-        ensures every touchpoint works together with purpose, creating experiences that feel
-        coherent, intuitive and relevant rather than simply combining multiple services.
+        Our audience- and industry-focused approach starts with what manufacturing professionals,
+        buyers, and partners need to explore, evaluate, and act on, then connects editorial content,
+        digital portals, and live trade show programmes around that journey. This ensures every
+        touchpoint works together with purpose, creating B2B media and exhibition experiences that
+        deliver measurable commercial value.
       </p>
     ),
   },

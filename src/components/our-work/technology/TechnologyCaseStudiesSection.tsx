@@ -16,16 +16,16 @@ const TECHNOLOGY_CASE_STUDIES = [
     cardAlt: 'MetrologyUpdate.com Precision Measurement Media',
   },
   {
-    slug: 'jabra-at-integrated-systems-europe-ise',
-    title: 'Jabra at Integrated Systems Europe (ISE)',
-    cardImage: '/wp-content/uploads/2026/04/Jabra-3-1024x789.jpg',
-    cardAlt: 'Jabra exhibition stand',
+    slug: 'toolingtrends-metrologyupdate-smart-tech-showcase',
+    title: 'ToolingTrends & MetrologyUpdate Smart Tech Showcase',
+    cardImage: '/images/casestudy/Exhibition/Casestudy8.jpg',
+    cardAlt: 'ToolingTrends and MetrologyUpdate smart technology showcase at DIEMEX and IndiaMetExpo',
   },
   {
-    slug: 'cisco-world-of-solutions-live-theatres',
-    title: 'Cisco World of Solutions – Live Theatres',
-    cardImage: '/wp-content/uploads/2026/03/Cisco-Theatres-6-1024x789.jpg',
-    cardAlt: 'Cisco Event Theatres',
+    slug: 'indiametexpo-technical-seminars-metrology-theatre',
+    title: 'IndiaMetExpo Technical Seminars – Metrology & Quality Theatre',
+    cardImage: '/images/casestudy/Conference/Casestudy4.jpg',
+    cardAlt: 'IndiaMetExpo Technical Seminars Theatre',
   },
   {
     slug: 'indiametexpo-conference-sponsorship',
@@ -41,13 +41,12 @@ export default function TechnologyCaseStudiesSection() {
     <WorkGridBlock
       id="block-696e663bd202b"
       backgroundColor="#05010f"
-      heading="Technology Events Agency"
+      heading="Industrial Technology & Metrology Case Studies"
       description={
         <p>
-          Our work in the technology sector turns complex products, ecosystems and communities into
-          human-first experiences that inform, energise and scale. These projects demonstrate how
-          we help tech brands connect with developers, partners and customers through clear
-          storytelling and seamless digital integration.
+          Explore how IndiaMetExpo, DIEMEX, MetrologyUpdate.com and ToolingTrends.com connect
+          precision measurement, automation and software innovators with industrial engineers and
+          buyers.
         </p>
       }
       initialCategory="all"

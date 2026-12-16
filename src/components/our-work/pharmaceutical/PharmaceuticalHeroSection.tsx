@@ -7,16 +7,16 @@ export default function PharmaceuticalHeroSection() {
       id="block-696e663bd1ea1"
       aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
       image={{
-        src: '/wp-content/uploads/2026/03/RCOG.jpg',
-        alt: 'RCOG',
-        width: '2000',
-        height: '1334',
-        srcSet: '/wp-content/uploads/2026/03/RCOG.jpg 2000w',
+        src: '/images/headder/Industral.jpg',
+        alt: 'Medical device tooling, pharma packaging moulds and precision metrology at DIEMEX and IndiaMetExpo',
+        width: '2072',
+        height: '1596',
+        srcSet: '/images/headder/Industral.jpg 2072w',
         sizes: '100vw',
       }}
-      overlayOpacity={0.5}
+      overlayOpacity={0.65}
       wideCol
-      heading={{ level: 2, text: 'Pharmaceutical & Healthcare' }}
+      heading={{ level: 1, text: 'Medical & Pharma Tooling' }}
     />
   );
 }

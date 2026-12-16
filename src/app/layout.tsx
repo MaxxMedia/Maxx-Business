@@ -1,12 +1,11 @@
 import type { Metadata, Viewport } from 'next';
-import Script from 'next/script';
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
 import SiteRuntime from '@/components/SiteRuntime';
 import 'swiper/css/bundle';
 import './globals.css';
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://maxx-business.vercel.app';
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.maxxmedia.in';
 
 export const viewport: Viewport = {
   themeColor: '#05010f',
@@ -14,9 +13,9 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: 'Maxx Business Media  | Creating Powerful Business Connections',
+  title: 'Maxx Business Media | Creating Powerful Business Connections',
   description:
-    'Maxx Business Media  Creating Powerful Business Connections by connecting industries and brands. We deliver events, exhibitions, virtual events and more.',
+    'Maxx Business Media connects industries and decision-makers through B2B exhibitions, conferences, live experiences, and industrial media including DIEMEX, IndiaMetExpo, and Fitness Fest.',
   manifest: '/manifest.webmanifest',
   icons: {
     icon: [
@@ -37,9 +36,12 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'website',
+    siteName: 'Maxx Business Media',
+    locale: 'en_IN',
+    url: '/',
     title: 'Maxx Business Media | Creating Powerful Business Connections',
     description:
-      'Maxx Business Media creates powerful human experiences by connecting people and brands. We deliver events, exhibitions, virtual events and more.',
+      'Maxx Business Media connects industries and decision-makers through B2B exhibitions, conferences, live experiences, and industrial media including DIEMEX, IndiaMetExpo, and Fitness Fest.',
     images: [
       {
         url: '/og-image.png',
@@ -53,7 +55,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Maxx Business Media | Creating Powerful Business Connections',
     description:
-      'Maxx Business Media creates powerful human experiences by connecting people and brands.',
+      'Maxx Business Media connects industries and brands through B2B exhibitions, conferences, live events, and industrial media.',
     images: ['/og-image.png'],
   },
   other: {
@@ -68,7 +70,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en-gb">
+    <html lang="en">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
@@ -77,8 +79,8 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
         />
       </head>
-      <body className="wp-theme-rapier-theme">
-        <div id="body-container" className="bg-rapier-primary">
+      <body className="maxx-theme">
+        <div id="body-container" className="bg-maxx-primary">
           <SiteHeader />
           <div id="smooth-wrapper">
             <div id="smooth-content">
@@ -88,10 +90,6 @@ export default function RootLayout({
           </div>
           <SiteRuntime />
         </div>
-        <Script
-          src="https://js.hsforms.net/forms/embed/developer/19610804.js"
-          strategy="afterInteractive"
-        />
       </body>
     </html>
   );

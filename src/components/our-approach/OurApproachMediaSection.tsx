@@ -1,6 +1,6 @@
 import FullWidthMediaBlock from '@/components/blocks/FullWidthMediaBlock';
 
-/** Full-width parallax Sibos foodhall media interlude. */
+/** Full-width parallax exhibition and industry showcase media interlude. */
 export default function OurApproachMediaSection() {
   return (
     <FullWidthMediaBlock
@@ -8,7 +8,7 @@ export default function OurApproachMediaSection() {
       minHeight
       mediaType="image"
       src="/wp-content/uploads/2026/Events/Awards and Recognition.webp"
-      alt="Sibos foodhall"
+      alt="Maxx Business Media exhibitions and industry events"
       width="2048"
       height="1152"
       srcSet="/wp-content/uploads/2026/Events/Awards and Recognition.webp 2048w"

@@ -9,7 +9,7 @@ export default function IntegratedLiveHighlightsSection() {
       media={{
         type: 'image',
         src: '/images/highlights/Industrialmedia.jpg',
-        alt: 'Renault Dealer Conference',
+        alt: 'ToolingTrends.com and MetrologyUpdate.com Industrial Media',
         srcSet: '/images/highlights/Industrialmedia.jpg 1024w',
         sizes: 'auto, (min-width: 992px) 50vw, 100vw',
         parallaxSpeed: '.8',

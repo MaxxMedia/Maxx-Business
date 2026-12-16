@@ -24,7 +24,7 @@ const EVENTS_PANELS: StackedCardPanel[] = [
     imageAlt: 'Corporate event and professional gathering',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/Events/Corporate Events.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/Events/Corporate%20Events.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>
@@ -45,7 +45,7 @@ const EVENTS_PANELS: StackedCardPanel[] = [
     imageAlt: 'Business event and industry networking',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/Events/develop sponsorship.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/Events/develop%20sponsorship.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>
@@ -67,7 +67,7 @@ const EVENTS_PANELS: StackedCardPanel[] = [
     imageAlt: 'Professional event production and management',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/Events/Venue and Logistics.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/Events/Venue%20and%20Logistics.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>
@@ -87,7 +87,7 @@ const EVENTS_PANELS: StackedCardPanel[] = [
     imageAlt: 'Corporate event audience engagement',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/Events/support events.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/Events/support%20events.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>
@@ -104,7 +104,7 @@ const EVENTS_PANELS: StackedCardPanel[] = [
     imageAlt: 'Corporate sponsorship and business partnerships',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/Events/develop sponsorship.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/Events/develop%20sponsorship.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>

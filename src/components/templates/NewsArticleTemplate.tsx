@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import NewsletterSubscribeForm from '@/components/NewsletterSubscribeForm';
 import RichText from '@/components/RichText';
 import type { NewsEntry } from '@/lib/site-data';
 
@@ -9,19 +10,19 @@ const SHARE_PLATFORMS = [
     name: 'Facebook',
     url: 'https://www.facebook.com/sharer/sharer.php',
     params: { u: 'u' } as Record<string, string>,
-    icon: '/wp-content/themes/rapier-theme/assets/img/logos/facebook.svg',
+    icon: '/images/icons/facebook.svg',
   },
   {
     name: 'X',
     url: 'https://twitter.com/intent/tweet',
     params: { url: 'url', text: 'text' } as Record<string, string>,
-    icon: '/wp-content/themes/rapier-theme/assets/img/logos/x.svg',
+    icon: '/images/icons/x.svg',
   },
   {
     name: 'LinkedIn',
     url: 'https://www.linkedin.com/shareArticle',
     params: { mini: 'mini', url: 'url', title: 'title' } as Record<string, string>,
-    icon: '/wp-content/themes/rapier-theme/assets/img/logos/linkedin.svg',
+    icon: '/images/icons/linkedin.svg',
   },
 ];
 
@@ -38,7 +39,7 @@ export default function NewsArticleTemplate({ post }: { post: NewsEntry }) {
       url: window.location.href,
       title: document.title,
       text: document.title,
-      via: 'Maxx Business Media ',
+      via: 'Maxx Business Media',
     };
     const query = Object.entries(paramsDef)
       .map(([k, paramName]) => (values[k] ? `${paramName}=${encodeURIComponent(values[k])}` : ''))
@@ -81,7 +82,7 @@ export default function NewsArticleTemplate({ post }: { post: NewsEntry }) {
                   {post.badge}
                 </span>
               </div>
-              <div className="flex flex-wrap items-center justify-between gap-[0.35rem] text-[1rem] leading-[1.5] text-rapier-whitish">
+              <div className="flex flex-wrap items-center justify-between gap-[0.35rem] text-[1rem] leading-[1.5] text-maxx-whitish">
                 <time dateTime={post.dateIso}>{post.dateFormatted}</time>
               </div>
             </div>
@@ -89,19 +90,19 @@ export default function NewsArticleTemplate({ post }: { post: NewsEntry }) {
         </header>
 
         {/* Share bar */}
-        <section className="relative z-[2] flex min-h-24 items-center justify-between bg-rapier-secondary px-6 py-5">
+        <section className="relative z-[2] flex min-h-24 items-center justify-between bg-maxx-secondary px-6 py-5">
           <div className="site-container">
             <div className="flex flex-col items-start justify-between gap-4 md:flex-row md:items-center">
               <div />
               <div className="flex flex-wrap items-center gap-[0.65rem]" aria-label="Post social links">
                 <span>Share </span>
                 <a
-                  href={`mailto:?body=https://Maxx Business Media .com/news/${post.slug}/`}
+                  href={`mailto:?body=https://www.maxxmedia.in/news/${post.slug}/`}
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center transition-all duration-200 hover:-translate-y-0.5 hover:opacity-90"
                 >
                   <img
-                    src="/wp-content/themes/rapier-theme/assets/img/logos/mail.svg"
+                    src="/images/icons/mail.svg"
                     alt="Mail"
                     loading="lazy"
                     decoding="async"
@@ -131,11 +132,11 @@ export default function NewsArticleTemplate({ post }: { post: NewsEntry }) {
         </section>
 
         {/* Body & Sidebar */}
-        <section className="bg-rapier-primary py-[clamp(2.5rem,5vw,4rem)] pb-[clamp(4rem,7vw,6rem)]">
+        <section className="bg-maxx-primary py-[clamp(2.5rem,5vw,4rem)] pb-[clamp(4rem,7vw,6rem)]">
           <div className="site-container">
             <div className="grid grid-cols-1 items-start gap-[clamp(2rem,3vw,3rem)] lg:grid-cols-[minmax(0,1fr)_minmax(280px,380px)]">
               <div className="min-w-0">
-                <div className="rapier-article-prose text-[1rem] leading-[1.72] md:text-[1.1875rem] md:leading-[1.5]">
+                <div className="maxx-article-prose text-[1rem] leading-[1.72] md:text-[1.1875rem] md:leading-[1.5]">
                   <RichText nodes={post.body} />
                 </div>
 
@@ -159,7 +160,7 @@ export default function NewsArticleTemplate({ post }: { post: NewsEntry }) {
                               />
                             </svg>
                           </span>
-                          <span className="text-[1.1rem] leading-[1.2] text-rapier-whitish">
+                          <span className="text-[1.1rem] leading-[1.2] text-maxx-whitish">
                             Previous post
                           </span>
                         </Link>
@@ -181,7 +182,7 @@ export default function NewsArticleTemplate({ post }: { post: NewsEntry }) {
                           href={`/news/${post.nextPost.slug}`}
                           className="inline-flex items-center gap-[0.85rem] text-white/90 no-underline transition-all duration-200 hover:-translate-y-px hover:text-white"
                         >
-                          <span className="text-[1.1rem] leading-[1.2] text-rapier-whitish">
+                          <span className="text-[1.1rem] leading-[1.2] text-maxx-whitish">
                             Next post
                           </span>
                           <span className="inline-flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-white/40">
@@ -205,7 +206,7 @@ export default function NewsArticleTemplate({ post }: { post: NewsEntry }) {
               {/* Sidebar Subscribe */}
               <aside className="static lg:sticky lg:top-28">
                 <section className="m-0">
-                  <div className="relative grid grid-cols-1 items-center gap-[1.1rem] overflow-hidden bg-rapier-blue px-6 py-7">
+                  <div className="relative grid grid-cols-1 items-center gap-[1.1rem] overflow-hidden bg-maxx-blue px-6 py-7">
                     <div className="flex items-center justify-center" aria-hidden="true">
                       <img
                         src="/wp-content/uploads/2026/04/globe-1024x922.png"
@@ -216,21 +217,16 @@ export default function NewsArticleTemplate({ post }: { post: NewsEntry }) {
                       />
                     </div>
                     <div className="grid gap-4">
-                      <h2 className="m-0 mb-2 text-[clamp(2rem,2.8vw,2.8rem)] font-bold leading-[1.08] tracking-[-0.04em] text-rapier-warm-yellow">
+                      <h2 className="m-0 mb-2 text-[clamp(2rem,2.8vw,2.8rem)] font-bold leading-[1.08] tracking-[-0.04em] text-maxx-warm-yellow">
                         Subscribe and stay up to date
                       </h2>
                       <div className="mb-2" id="newsletter-subscribe-form">
-                        <div
-                          className="hs-form-html"
-                          data-region="na1"
-                          data-form-id="feeced22-5daa-4547-8c9f-160c756258c8"
-                          data-portal-id="19610804"
-                        />
+                        <NewsletterSubscribeForm />
                       </div>
-                      <div className="text-[0.92rem] leading-[1.6] text-rapier-whitish [&_a]:font-bold [&_a]:text-white [&_a]:underline [&_h4]:mb-3 [&_h4]:text-[1.05rem] [&_h4]:leading-[1.35] [&_h4]:text-white">
+                      <div className="text-[0.92rem] leading-[1.6] text-maxx-whitish [&_a]:font-bold [&_a]:text-white [&_a]:underline [&_h4]:mb-3 [&_h4]:text-[1.05rem] [&_h4]:leading-[1.35] [&_h4]:text-white">
                         <h4>No spam, we promise! You will only receive essential emails.</h4>
                         <p>
-                          Maxx Business Media  uses the contact information you provide to us to contact you about
+                          Maxx Business Media uses the contact information you provide to us to contact you about
                           our products and services. You may unsubscribe from these communications at any
                           time. For information on how to unsubscribe, as well as our privacy practices and
                           commitment to protecting your privacy, please review our{' '}
@@ -247,7 +243,7 @@ export default function NewsArticleTemplate({ post }: { post: NewsEntry }) {
 
         {/* Recommended Reading */}
         {post.relatedPosts.length > 0 && (
-          <section className="bg-rapier-secondary py-[clamp(3.5rem,6vw,5rem)]">
+          <section className="bg-maxx-secondary py-[clamp(3.5rem,6vw,5rem)]">
             <div className="site-container">
               <div className="mb-[1.6rem]">
                 <h2 className="m-0 text-[clamp(1.8rem,3vw,2.7rem)] font-semibold tracking-[-0.03em] text-white">
@@ -260,7 +256,7 @@ export default function NewsArticleTemplate({ post }: { post: NewsEntry }) {
                   <article key={card.slug} className="h-full">
                     <Link
                       href={`/news/${card.slug}`}
-                      className="flex h-full flex-col overflow-hidden rounded-2xl border border-transparent bg-[linear-gradient(#05010f,#05010f),linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] bg-origin-border text-inherit no-underline transition-all duration-300 [background-clip:padding-box,border-box] hover:-translate-y-1 hover:border-rapier-light-pink/95 hover:bg-rapier-secondary hover:shadow-[0_18px_46px_rgba(0,0,0,0.32)]"
+                      className="flex h-full flex-col overflow-hidden rounded-2xl border border-transparent bg-[linear-gradient(#05010f,#05010f),linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] bg-origin-border text-inherit no-underline transition-all duration-300 [background-clip:padding-box,border-box] hover:-translate-y-1 hover:border-maxx-light-pink/95 hover:bg-maxx-secondary hover:shadow-[0_18px_46px_rgba(0,0,0,0.32)]"
                     >
                       {card.image && (
                         <div className="relative overflow-hidden before:block before:pb-[61%]">

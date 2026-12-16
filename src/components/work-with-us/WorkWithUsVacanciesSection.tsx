@@ -63,14 +63,14 @@ export default function WorkWithUsVacanciesSection({
                   <span className="inline-flex bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] px-3 py-1 font-[Mulish,sans-serif] text-[0.78rem] font-semibold tracking-wider text-white uppercase">
                     {job.department}
                   </span>
-                  <span className="inline-flex rounded-full border border-white/25 px-3 py-0.5 text-[0.82rem] text-rapier-whitish">
+                  <span className="inline-flex rounded-full border border-white/25 px-3 py-0.5 text-[0.82rem] text-maxx-whitish">
                     {typeLabel}
                   </span>
-                  <span className="text-[0.9rem] text-rapier-whitish">
+                  <span className="text-[0.9rem] text-maxx-whitish">
                     {job.location} • {job.workplaceType}
                   </span>
                   {job.salaryRange && (
-                    <span className="text-[0.9rem] font-semibold text-rapier-warm-yellow">
+                    <span className="text-[0.9rem] font-semibold text-maxx-warm-yellow">
                       • {job.salaryRange}
                     </span>
                   )}
@@ -78,16 +78,16 @@ export default function WorkWithUsVacanciesSection({
                 <h3 className="mb-2 text-[1.4rem] font-bold text-white">
                   <Link
                     href={`/careers/${job.slug}`}
-                    className="text-white no-underline hover:text-rapier-warm-yellow"
+                    className="text-white no-underline hover:text-maxx-warm-yellow"
                   >
                     {job.title}
                   </Link>
                 </h3>
-                <p className="mb-3 text-rapier-whitish">{job.summary}</p>
+                <p className="mb-3 text-maxx-whitish">{job.summary}</p>
                 <p className="mb-0">
                   <Link
                     href={`/careers/${job.slug}`}
-                    className="font-semibold text-rapier-warm-yellow underline"
+                    className="font-semibold text-maxx-warm-yellow underline"
                   >
                     View role details
                   </Link>
@@ -102,7 +102,7 @@ export default function WorkWithUsVacanciesSection({
               <>
                 <p>
                   Our live vacancies feed is temporarily unavailable. Please visit our{' '}
-                  <Link href="/careers" className="font-semibold text-rapier-warm-yellow underline">
+                  <Link href="/careers" className="font-semibold text-maxx-warm-yellow underline">
                     Careers page
                   </Link>{' '}
                   or check back shortly.
@@ -131,7 +131,7 @@ export default function WorkWithUsVacanciesSection({
         description={
           <>
             <p>
-              Join a team where creativity meets collaboration. At Maxx Business Media , we’re
+              Join a team where creativity meets collaboration. At Maxx Business Media, we’re
               passionate about delivering exceptional experiences and empowering our people to thrive.
             </p>
             <div className="mt-5">

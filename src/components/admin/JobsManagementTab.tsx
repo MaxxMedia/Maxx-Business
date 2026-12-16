@@ -173,7 +173,7 @@ export default function JobsManagementTab({ onAuthError }: JobsManagementTabProp
   return (
     <section aria-label="Job postings management">
       {/* Toolbar */}
-      <div className="mb-6 flex flex-col gap-4 rounded-2xl border border-white/10 bg-rapier-secondary/90 p-5 lg:flex-row lg:items-center lg:justify-between">
+      <div className="mb-6 flex flex-col gap-4 rounded-2xl border border-white/10 bg-maxx-secondary/90 p-5 lg:flex-row lg:items-center lg:justify-between">
         <div className="flex flex-1 flex-col gap-3 sm:flex-row sm:items-center">
           <form onSubmit={handleSearchSubmit} className="flex flex-1 gap-2">
             <input
@@ -182,11 +182,11 @@ export default function JobsManagementTab({ onAuthError }: JobsManagementTabProp
               onChange={(e) => setSearchInput(e.target.value)}
               placeholder="Search title, department, or location..."
               aria-label="Search job postings"
-              className="w-full max-w-md rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none"
+              className="w-full max-w-md rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none"
             />
             <button
               type="submit"
-              className="cursor-pointer rounded-xl border border-white/20 bg-rapier-blue px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-rapier-dark-purple"
+              className="cursor-pointer rounded-xl border border-white/20 bg-maxx-blue px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-maxx-dark-purple"
             >
               Search
             </button>
@@ -194,7 +194,7 @@ export default function JobsManagementTab({ onAuthError }: JobsManagementTabProp
               <button
                 type="button"
                 onClick={handleClearSearch}
-                className="cursor-pointer rounded-xl border border-white/15 px-3 py-2.5 text-xs font-medium text-rapier-whitish hover:bg-white/10"
+                className="cursor-pointer rounded-xl border border-white/15 px-3 py-2.5 text-xs font-medium text-maxx-whitish hover:bg-white/10"
               >
                 Clear
               </button>
@@ -212,8 +212,8 @@ export default function JobsManagementTab({ onAuthError }: JobsManagementTabProp
                 }}
                 className={`cursor-pointer rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors ${
                   statusFilter === st
-                    ? 'bg-rapier-warm-yellow text-rapier-primary'
-                    : 'border border-white/15 bg-rapier-primary/60 text-rapier-whitish hover:border-white/30 hover:text-white'
+                    ? 'bg-maxx-warm-yellow text-maxx-primary'
+                    : 'border border-white/15 bg-maxx-primary/60 text-maxx-whitish hover:border-white/30 hover:text-white'
                 }`}
               >
                 {st}
@@ -238,7 +238,7 @@ export default function JobsManagementTab({ onAuthError }: JobsManagementTabProp
       )}
 
       {/* Results meta */}
-      <div className="mb-3 flex items-center justify-between text-xs text-rapier-whitish/80">
+      <div className="mb-3 flex items-center justify-between text-xs text-maxx-whitish/80">
         <span>
           Showing {jobs.length} of {total} job posting{total === 1 ? '' : 's'}
           {activeSearch ? ` matching "${activeSearch}"` : ''}
@@ -249,20 +249,20 @@ export default function JobsManagementTab({ onAuthError }: JobsManagementTabProp
       </div>
 
       {/* Table */}
-      <div className="overflow-hidden rounded-2xl border border-white/10 bg-rapier-secondary/80">
+      <div className="overflow-hidden rounded-2xl border border-white/10 bg-maxx-secondary/80">
         {loading ? (
-          <div className="p-10 text-center text-sm text-rapier-whitish">
+          <div className="p-10 text-center text-sm text-maxx-whitish">
             Loading job postings...
           </div>
         ) : jobs.length === 0 ? (
-          <div className="p-10 text-center text-sm text-rapier-whitish">
+          <div className="p-10 text-center text-sm text-maxx-whitish">
             No job postings found for the selected filter.
           </div>
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-left text-sm">
               <thead>
-                <tr className="border-b border-white/10 bg-rapier-primary/60 text-xs font-semibold uppercase tracking-wider text-rapier-whitish/80">
+                <tr className="border-b border-white/10 bg-maxx-primary/60 text-xs font-semibold uppercase tracking-wider text-maxx-whitish/80">
                   <th className="px-4 py-3.5">Role &amp; Slug</th>
                   <th className="px-4 py-3.5">Department &amp; Location</th>
                   <th className="px-4 py-3.5">Type</th>
@@ -284,14 +284,14 @@ export default function JobsManagementTab({ onAuthError }: JobsManagementTabProp
                           {job.featured && (
                             <span
                               title="Featured role"
-                              className="mt-0.5 shrink-0 text-rapier-warm-yellow"
+                              className="mt-0.5 shrink-0 text-maxx-warm-yellow"
                             >
                               ★
                             </span>
                           )}
                           <div className="min-w-0">
                             <div className="font-semibold text-white">{job.title}</div>
-                            <div className="mt-0.5 truncate text-xs text-rapier-whitish/65">
+                            <div className="mt-0.5 truncate text-xs text-maxx-whitish/65">
                               /careers/{job.slug}
                             </div>
                           </div>
@@ -300,7 +300,7 @@ export default function JobsManagementTab({ onAuthError }: JobsManagementTabProp
 
                       <td className="px-4 py-3.5 align-top">
                         <div className="font-medium text-white">{job.department}</div>
-                        <div className="mt-0.5 text-xs text-rapier-whitish/75">
+                        <div className="mt-0.5 text-xs text-maxx-whitish/75">
                           {job.location} &middot; {job.workplaceType}
                         </div>
                       </td>
@@ -316,7 +316,7 @@ export default function JobsManagementTab({ onAuthError }: JobsManagementTabProp
                           className={`inline-flex rounded-full border px-2.5 py-0.5 text-xs font-semibold ${
                             job.isActive
                               ? 'border-emerald-400/40 bg-emerald-500/15 text-emerald-300'
-                              : 'border-white/20 bg-white/10 text-rapier-whitish'
+                              : 'border-white/20 bg-white/10 text-maxx-whitish'
                           }`}
                         >
                           {job.isActive ? 'ACTIVE' : 'INACTIVE'}
@@ -350,7 +350,7 @@ export default function JobsManagementTab({ onAuthError }: JobsManagementTabProp
                               type="button"
                               disabled={busy}
                               onClick={() => handleToggleActive(job)}
-                              className="cursor-pointer rounded-lg border border-white/20 px-2.5 py-1 text-xs font-medium text-white hover:border-rapier-warm-yellow hover:text-rapier-warm-yellow disabled:opacity-50"
+                              className="cursor-pointer rounded-lg border border-white/20 px-2.5 py-1 text-xs font-medium text-white hover:border-maxx-warm-yellow hover:text-maxx-warm-yellow disabled:opacity-50"
                             >
                               {job.isActive ? 'Deactivate' : 'Activate'}
                             </button>
@@ -358,7 +358,7 @@ export default function JobsManagementTab({ onAuthError }: JobsManagementTabProp
                               type="button"
                               disabled={busy}
                               onClick={() => handleOpenEdit(job)}
-                              className="cursor-pointer rounded-lg border border-white/20 bg-rapier-blue/70 px-2.5 py-1 text-xs font-medium text-white hover:bg-rapier-blue disabled:opacity-50"
+                              className="cursor-pointer rounded-lg border border-white/20 bg-maxx-blue/70 px-2.5 py-1 text-xs font-medium text-white hover:bg-maxx-blue disabled:opacity-50"
                             >
                               Edit
                             </button>
@@ -367,7 +367,7 @@ export default function JobsManagementTab({ onAuthError }: JobsManagementTabProp
                                 href={`/careers/${job.slug}`}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="rounded-lg border border-white/20 px-2.5 py-1 text-xs font-medium text-rapier-whitish no-underline hover:border-white/50 hover:text-white"
+                                className="rounded-lg border border-white/20 px-2.5 py-1 text-xs font-medium text-maxx-whitish no-underline hover:border-white/50 hover:text-white"
                               >
                                 View ↗
                               </a>
@@ -403,7 +403,7 @@ export default function JobsManagementTab({ onAuthError }: JobsManagementTabProp
           >
             ← Previous
           </button>
-          <span className="text-xs text-rapier-whitish">
+          <span className="text-xs text-maxx-whitish">
             Page {page} of {totalPages}
           </span>
           <button

@@ -10,11 +10,10 @@ export default function EventsHeroSection() {
         aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
         image={{
           src: '/images/headder/Events.jpg',
-          alt: 'Audi Pro Track and Graduation',
+          alt: 'Fitness Fest Expo and Maxx Business Media Corporate Events',
           width: '2072',
           height: '1596',
-          srcSet:
-            '/images/headder/Events.jpg 2072w, /wp-content/uploads/2026/Events/Corporate Events.webp 1024w',
+          srcSet: '/images/headder/Events.jpg 2072w',
           sizes: '100vw',
         }}
         overlayOpacity={0.7}

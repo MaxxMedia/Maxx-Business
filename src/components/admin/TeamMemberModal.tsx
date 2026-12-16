@@ -17,7 +17,7 @@ export interface TeamMemberModalProps {
 }
 
 const INPUT_CLASS =
-  'w-full rounded-xl border border-white/15 bg-rapier-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-rapier-purple focus:outline-none';
+  'w-full rounded-xl border border-white/15 bg-maxx-primary px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:border-maxx-purple focus:outline-none';
 
 function isUnauthenticatedError(err: unknown): boolean {
   return (
@@ -189,13 +189,13 @@ export default function TeamMemberModal({
         if (e.target === e.currentTarget && !saving && !uploadingImage) onClose();
       }}
     >
-      <div className="my-4 w-full max-w-3xl rounded-2xl border border-white/15 bg-rapier-secondary p-6 text-white shadow-2xl md:p-8">
+      <div className="my-4 w-full max-w-3xl rounded-2xl border border-white/15 bg-maxx-secondary p-6 text-white shadow-2xl md:p-8">
         <div className="mb-6 flex items-center justify-between gap-4 border-b border-white/10 pb-4">
           <div>
             <h2 id="team-editor-title" className="m-0 text-2xl font-bold text-white">
               {isEditing ? 'Edit Team Mate' : 'Add Team Mate'}
             </h2>
-            <p className="mt-1 mb-0 text-xs text-rapier-whitish/70">
+            <p className="mt-1 mb-0 text-xs text-maxx-whitish/70">
               Displayed on /team with portrait left and details card right.
             </p>
           </div>
@@ -218,7 +218,7 @@ export default function TeamMemberModal({
         <form onSubmit={handleSubmit} className="space-y-5">
           <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Full Name *
               </label>
               <input
@@ -226,13 +226,13 @@ export default function TeamMemberModal({
                 required
                 value={name}
                 onChange={(e) => setName(e.target.value)}
-                placeholder="e.g. Sarah Jenkins"
+                placeholder="e.g. Mullai Santhya"
                 className={INPUT_CLASS}
               />
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Role / Designation *
               </label>
               <input
@@ -246,7 +246,7 @@ export default function TeamMemberModal({
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Department
               </label>
               <input
@@ -259,7 +259,7 @@ export default function TeamMemberModal({
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Display Order
               </label>
               <input
@@ -277,14 +277,14 @@ export default function TeamMemberModal({
                   type="checkbox"
                   checked={isActive}
                   onChange={(e) => setIsActive(e.target.checked)}
-                  className="h-4 w-4 accent-rapier-warm-yellow"
+                  className="h-4 w-4 accent-maxx-warm-yellow"
                 />
                 <span>Active (visible on public /team page)</span>
               </label>
             </div>
 
             <div className="md:col-span-2">
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Teammate Portrait Image *
               </label>
               <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center">
@@ -315,14 +315,14 @@ export default function TeamMemberModal({
               </div>
 
               {imageUrl.trim() && (
-                <div className="mt-3 flex items-center gap-4 rounded-xl border border-white/10 bg-rapier-primary/60 p-3">
+                <div className="mt-3 flex items-center gap-4 rounded-xl border border-white/10 bg-maxx-primary/60 p-3">
                   <img
                     src={imageUrl.trim()}
                     alt={name || 'Teammate preview'}
                     className="h-20 w-20 rounded-xl object-cover object-top"
                   />
                   <div className="min-w-0 flex-1">
-                    <p className="m-0 truncate text-xs text-rapier-whitish">
+                    <p className="m-0 truncate text-xs text-maxx-whitish">
                       {imageUrl.trim()}
                     </p>
                   </div>
@@ -332,7 +332,7 @@ export default function TeamMemberModal({
                       setImageUrl('');
                       setImagePublicId('');
                     }}
-                    className="cursor-pointer rounded-full border border-white/20 px-3 py-1 text-xs text-rapier-whitish hover:border-white/50 hover:text-white"
+                    className="cursor-pointer rounded-full border border-white/20 px-3 py-1 text-xs text-maxx-whitish hover:border-white/50 hover:text-white"
                   >
                     Clear
                   </button>
@@ -341,7 +341,7 @@ export default function TeamMemberModal({
             </div>
 
             <div className="md:col-span-2">
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Description / Bio *
               </label>
               <textarea
@@ -355,7 +355,7 @@ export default function TeamMemberModal({
             </div>
 
             <div className="md:col-span-2">
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Key Focus / Highlights (one per line)
               </label>
               <textarea
@@ -368,7 +368,7 @@ export default function TeamMemberModal({
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Mobile Number (optional)
               </label>
               <input
@@ -381,7 +381,7 @@ export default function TeamMemberModal({
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Email (optional)
               </label>
               <input
@@ -394,7 +394,7 @@ export default function TeamMemberModal({
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 LinkedIn URL (optional)
               </label>
               <input
@@ -407,7 +407,7 @@ export default function TeamMemberModal({
             </div>
 
             <div>
-              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-rapier-whitish">
+              <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-maxx-whitish">
                 Instagram URL (optional)
               </label>
               <input

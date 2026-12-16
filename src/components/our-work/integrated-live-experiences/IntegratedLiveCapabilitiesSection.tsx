@@ -7,7 +7,7 @@ const INTEGRATED_LIVE_PANELS: StackedCardPanel[] = [
     imageAlt: 'Industrial media and publishing',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/Exhibitions/develop focused.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/Exhibitions/develop%20focused.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>
@@ -24,7 +24,7 @@ const INTEGRATED_LIVE_PANELS: StackedCardPanel[] = [
     imageAlt: 'Tooling, die and mould manufacturing technology',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/Exhibitions/industry Coverage.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/Exhibitions/industry%20Coverage.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>
@@ -46,7 +46,7 @@ const INTEGRATED_LIVE_PANELS: StackedCardPanel[] = [
     imageAlt: 'Precision metrology and industrial measurement',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/Exhibitions/Metrology and Measurement.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/Exhibitions/Metrology%20and%20Measurement.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>
@@ -68,7 +68,7 @@ const INTEGRATED_LIVE_PANELS: StackedCardPanel[] = [
     imageAlt: 'Industrial magazine and publishing',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/Exhibitions/Industry Publications.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/Exhibitions/Industry%20Publications.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>
@@ -90,7 +90,7 @@ const INTEGRATED_LIVE_PANELS: StackedCardPanel[] = [
     imageAlt: 'Industrial business promotion and marketing',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/Exhibitions/Digital Advertising.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/Exhibitions/Digital%20Advertising.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>
@@ -112,7 +112,7 @@ const INTEGRATED_LIVE_PANELS: StackedCardPanel[] = [
     imageAlt: 'Industrial business networking and industry connections',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/Exhibitions/Industry Engagement.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/Exhibitions/Industry%20Engagement.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>

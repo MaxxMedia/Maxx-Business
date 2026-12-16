@@ -94,7 +94,7 @@ export default function TwoColumnContentMedia({
               : 'px-6 py-8 sm:px-[calc((100%-518px)/2)] md:px-[calc((100%-698px)/2)] lg:px-[calc((100%-938px)/2)] lg:py-24 xl:py-24 xl:pr-3 xl:pl-[calc((100%-1118px)/2)] 2xl:pl-[calc((100%-1370px)/2)]'
         }
       >
-        <div className="rapier-prose [&_h3:first-of-type]:mb-6 lg:[&_h3:first-of-type]:mb-8 [&_h3]:font-semibold [&_ul]:pl-6 [&_ul]:font-semibold">
+        <div className="maxx-prose [&_h3:first-of-type]:mb-6 lg:[&_h3:first-of-type]:mb-8 [&_h3]:font-semibold [&_ul]:pl-6 [&_ul]:font-semibold">
           {content ? <RichText nodes={content} /> : children}
         </div>
       </div>

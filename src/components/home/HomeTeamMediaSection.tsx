@@ -8,7 +8,7 @@ export default function HomeTeamMediaSection() {
       innerBorder
       mediaType="image"
       src="/images/team/teamwork.jpeg"
-      alt="Maxx Business Media  team members"
+      alt="Maxx Business Media team members"
       width="2048"
       height="745"
       srcSet="/images/team/teamwork.jpeg 2048w"

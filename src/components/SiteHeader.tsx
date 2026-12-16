@@ -77,14 +77,14 @@ export default function SiteHeader() {
     <>
       {activeMegaMenu !== null && (
         <div
-          className="fixed inset-0 z-[1018] hidden h-screen w-screen bg-rapier-primary/50 transition-opacity duration-150 xl:block"
+          className="fixed inset-0 z-[1018] hidden h-screen w-screen bg-maxx-primary/50 transition-opacity duration-150 xl:block"
           onClick={() => setActiveMegaMenu(null)}
           aria-hidden="true"
         />
       )}
 
       <header ref={headerRef} id="main-header" className="fixed inset-x-0 top-0 z-[1030]">
-        <div className="relative bg-rapier-primary">
+        <div className="relative bg-maxx-primary">
           <div className="site-container-xl">
             <nav className="relative flex flex-wrap items-center justify-between py-[1.313rem] xl:flex-nowrap xl:py-0">
               <Link
@@ -178,7 +178,7 @@ export default function SiteHeader() {
               {mobileOpen && (
                 <div id="main-navigation" className="w-full basis-full pt-6 xl:hidden">
                   <div className="flex max-h-[75vh] flex-col overflow-y-auto pb-4">
-                    <div className="mb-4 bg-rapier-primary">
+                    <div className="mb-4 bg-maxx-primary">
                       <button
                         type="button"
                         aria-expanded={mobileAccordion === 'what-we-do'}
@@ -214,7 +214,7 @@ export default function SiteHeader() {
                       )}
                     </div>
 
-                    <div className="mb-4 bg-rapier-primary">
+                    <div className="mb-4 bg-maxx-primary">
                       <Link
                         href="/our-work"
                         onClick={() => setMobileOpen(false)}
@@ -224,7 +224,7 @@ export default function SiteHeader() {
                       </Link>
                     </div>
 
-                    <div className="mb-4 bg-rapier-primary">
+                    <div className="mb-4 bg-maxx-primary">
                       <button
                         type="button"
                         aria-expanded={mobileAccordion === 'who-we-are'}
@@ -260,7 +260,7 @@ export default function SiteHeader() {
                       )}
                     </div>
 
-                    <div className="mb-4 bg-rapier-primary">
+                    <div className="mb-4 bg-maxx-primary">
                       <Link
                         href="/news"
                         onClick={() => setMobileOpen(false)}
@@ -289,7 +289,7 @@ export default function SiteHeader() {
           {activeMegaMenu === 'what-we-do' && (
             <div
               id="what-we-do-0-menu"
-              className="absolute left-0 top-full z-[1019] hidden max-h-[calc(100vh-6.25rem)] w-full overflow-y-auto bg-rapier-secondary xl:block"
+              className="absolute left-0 top-full z-[1019] hidden max-h-[calc(100vh-6.25rem)] w-full overflow-y-auto bg-maxx-secondary xl:block"
             >
               <div className="site-container">
                 <div className="flex flex-wrap items-center justify-end gap-x-16 gap-y-2 py-1">
@@ -298,7 +298,7 @@ export default function SiteHeader() {
                       key={item.href}
                       href={item.href}
                       onClick={() => setActiveMegaMenu(null)}
-                      className="inline-block py-3 text-[1.125rem] font-semibold text-rapier-whitish no-underline transition-colors hover:text-rapier-whitish/90"
+                      className="inline-block py-3 text-[1.125rem] font-semibold text-maxx-whitish no-underline transition-colors hover:text-maxx-whitish/90"
                     >
                       {item.label}
                     </Link>
@@ -311,7 +311,7 @@ export default function SiteHeader() {
           {activeMegaMenu === 'who-we-are' && (
             <div
               id="who-we-are-2-menu"
-              className="absolute left-0 top-full z-[1019] hidden max-h-[calc(100vh-6.25rem)] w-full overflow-y-auto bg-rapier-secondary xl:block"
+              className="absolute left-0 top-full z-[1019] hidden max-h-[calc(100vh-6.25rem)] w-full overflow-y-auto bg-maxx-secondary xl:block"
             >
               <div className="site-container">
                 <div className="flex flex-wrap items-center justify-end gap-x-16 gap-y-2 py-1">
@@ -320,7 +320,7 @@ export default function SiteHeader() {
                       key={item.href}
                       href={item.href}
                       onClick={() => setActiveMegaMenu(null)}
-                      className="inline-block py-3 text-[1.125rem] font-semibold text-rapier-whitish no-underline transition-colors hover:text-rapier-whitish/90"
+                      className="inline-block py-3 text-[1.125rem] font-semibold text-maxx-whitish no-underline transition-colors hover:text-maxx-whitish/90"
                     >
                       {item.label}
                     </Link>

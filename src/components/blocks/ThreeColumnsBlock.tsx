@@ -41,7 +41,7 @@ export default function ThreeColumnsBlock({
         <div className="grid grid-cols-1 gap-x-6 md:grid-cols-3">
           {columns.map((col, idx) => (
             <div key={idx} className="relative z-[1] mb-[30px] md:mb-0">
-              <div className="rapier-prose">
+              <div className="maxx-prose">
                 <RichText nodes={col} />
               </div>
             </div>

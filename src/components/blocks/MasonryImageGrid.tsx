@@ -58,7 +58,7 @@ function renderColumn(items: MasonryItem[], side: 'left' | 'right') {
           )}
 
           {item.caption && (!Array.isArray(item.caption) || item.caption.length > 0) && (
-            <div className="mt-4 pb-4 text-rapier-light-teal">
+            <div className="mt-4 pb-4 text-maxx-light-teal">
               <RichText nodes={item.caption} />
             </div>
           )}
@@ -88,7 +88,7 @@ export default function MasonryImageGrid({
     >
       <div className="site-container pt-20">
         {heading && (
-          <h2 className="mb-0 text-center text-[2.25rem] font-bold leading-[1.1] text-rapier-warm-yellow lg:text-[clamp(2rem,5vw,3.5rem)]">
+          <h2 className="mb-0 text-center text-[2.25rem] font-bold leading-[1.1] text-maxx-warm-yellow lg:text-[clamp(2rem,5vw,3.5rem)]">
             {heading}
           </h2>
         )}
@@ -96,7 +96,7 @@ export default function MasonryImageGrid({
         {(introTitle || introTagline || introBody) && (
           <div className="grid grid-cols-1 gap-8 pb-8 lg:grid-cols-2">
             <div>
-              {introTitle && <h4 className="text-rapier-warm-yellow">{introTitle}</h4>}
+              {introTitle && <h4 className="text-maxx-warm-yellow">{introTitle}</h4>}
               {introTagline && (
                 <p className="mb-8 text-[clamp(1.75rem,4.5vw,3.125rem)] font-medium leading-[1.2]">
                   {introTagline}
@@ -104,7 +104,7 @@ export default function MasonryImageGrid({
               )}
             </div>
             {introBody && (
-              <div className="rapier-prose">
+              <div className="maxx-prose">
                 <RichText nodes={introBody} />
               </div>
             )}

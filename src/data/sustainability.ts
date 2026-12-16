@@ -29,7 +29,7 @@ export const SUSTAINABILITY_COMMITMENTS: CommitmentBlockProps['commitments'] = [
       {
         type: 'p',
         children: [
-          'Embed sustainability into Maxx Business Media ’s business operations and processes',
+          'Embed sustainability into Maxx Business Media’s business operations and processes',
         ],
       },
     ],
@@ -46,7 +46,7 @@ export const SUSTAINABILITY_COMMITMENTS: CommitmentBlockProps['commitments'] = [
       {
         type: 'p',
         children: [
-          'Maxx Business Media  will prioritise true engagement – two-way conversations, education and collaboration with the Maxx Business Media  ecosystem',
+          'Maxx Business Media will prioritise true engagement – two-way conversations, education and collaboration with the Maxx Business Media ecosystem',
         ],
       },
     ],

@@ -2,22 +2,22 @@ import ProjectGridBlock from '@/components/blocks/ProjectGridBlock';
 
 const RELATED_EVENTS_PROJECTS = [
   {
-    slug: '',
-    title: 'Fitness Fest – Event',
+    slug: 'fitness-fest-expo',
+    title: 'Fitness Fest Expo – Community & Brand Festival',
     image: '/images/casestudy/Events/Casestudy1.jpg',
-    alt: 'Fitness Fest – Event',
+    alt: 'Athletes competing in the Fitness Fest functional fitness arena',
   },
   {
-    slug: '',
-    title: 'Diemex – Exhibition',
+    slug: 'fitness-fest-strength-endurance-showcase',
+    title: 'Fitness Fest Live – Strength, Endurance & Brand Showcase',
     image: '/images/casestudy/Events/Casestudy2.jpg',
-    alt: 'Diemex – Exhibition',
+    alt: 'Fitness Fest Live strength, endurance and sponsor brand activation showcase',
   },
   {
-    slug: '',
-    title: 'Indiamet – Exhibition',
+    slug: 'diemex-vip-exhibitor-networking-evening',
+    title: 'DIEMEX VIP & Exhibitor Networking Evening',
     image: '/images/casestudy/Events/Casestudy3.jpg',
-    alt: 'Indiamet – Exhibition',
+    alt: 'DIEMEX VIP and exhibitor evening networking programme',
   },
 ];
 

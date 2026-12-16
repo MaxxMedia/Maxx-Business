@@ -10,7 +10,7 @@ export default function ConferencesHeroSection() {
         aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
         image={{
           src: '/images/headder/Conference.jpg',
-          alt: 'RCOG World Congress Event',
+          alt: 'DIEMEX and IndiaMetExpo Conference',
           width: '2072',
           height: '1596',
           srcSet: '/images/headder/Conference.jpg 2072w',

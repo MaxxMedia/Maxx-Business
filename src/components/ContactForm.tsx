@@ -26,7 +26,7 @@ const INITIAL_FORM_STATE: ContactFormState = {
 };
 
 const INPUT_CLASS =
-  'w-full border-0 border-b border-white/75 bg-transparent px-0 py-2.5 text-[0.95rem] text-white placeholder:text-white/50 focus:border-rapier-warm-yellow focus:outline-none transition-colors';
+  'w-full border-0 border-b border-white/75 bg-transparent px-0 py-2.5 text-[0.95rem] text-white placeholder:text-white/50 focus:border-maxx-warm-yellow focus:outline-none transition-colors';
 
 /** Footer Contact Us enquiry form persisted to Neon Postgres via NestJS GraphQL. */
 export default function ContactForm({ source = 'footer' }: ContactFormProps) {
@@ -88,10 +88,10 @@ export default function ContactForm({ source = 'footer' }: ContactFormProps) {
         role="status"
         className="rounded-xl border border-emerald-400/35 bg-emerald-500/10 p-6 text-white"
       >
-        <p className="mb-2 text-lg font-semibold text-rapier-warm-yellow">
+        <p className="mb-2 text-lg font-semibold text-maxx-warm-yellow">
           Thank you, {submittedName}!
         </p>
-        <p className="mb-5 text-sm leading-relaxed text-rapier-whitish">
+        <p className="mb-5 text-sm leading-relaxed text-maxx-whitish">
           Your message has been saved and our team will be in touch with you shortly.
         </p>
         <button
@@ -122,7 +122,7 @@ export default function ContactForm({ source = 'footer' }: ContactFormProps) {
             htmlFor="contact-name"
             className="mb-1 block text-xs font-semibold uppercase tracking-wider text-white/80"
           >
-            Name <span className="text-rapier-warm-yellow">*</span>
+            Name <span className="text-maxx-warm-yellow">*</span>
           </label>
           <input
             id="contact-name"
@@ -142,7 +142,7 @@ export default function ContactForm({ source = 'footer' }: ContactFormProps) {
             htmlFor="contact-email"
             className="mb-1 block text-xs font-semibold uppercase tracking-wider text-white/80"
           >
-            Email <span className="text-rapier-warm-yellow">*</span>
+            Email <span className="text-maxx-warm-yellow">*</span>
           </label>
           <input
             id="contact-email"
@@ -221,7 +221,7 @@ export default function ContactForm({ source = 'footer' }: ContactFormProps) {
           htmlFor="contact-message"
           className="mb-1 block text-xs font-semibold uppercase tracking-wider text-white/80"
         >
-          Message <span className="text-rapier-warm-yellow">*</span>
+          Message <span className="text-maxx-warm-yellow">*</span>
         </label>
         <textarea
           id="contact-message"

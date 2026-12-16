@@ -4,34 +4,34 @@ const CONFERENCE_FILTERS = [{ label: 'Conferences', value: 'conferences' }];
 
 const CONFERENCE_CASE_STUDIES = [
   {
-    slug: 'renault-pro-conference',
-    title: 'Fitness Fest Conference',
+    slug: 'fitness-fest-conference-wellness-forum',
+    title: 'Fitness Fest Conference – Wellness, Strength & Industry Forum',
     cardImage: '/images/casestudy/Conference/Casestudy1.jpg',
-    cardAlt: 'Renault Pro Conference',
+    cardAlt: 'Fitness Fest Conference stage and audience',
   },
   {
-    slug: 'pri-in-person-conference',
-    title: 'Diemex Exhibition',
+    slug: 'diemex-technical-conference-precision-tooling',
+    title: 'DIEMEX Technical Conference – Precision Tooling & Die Engineering',
     cardImage: '/images/casestudy/Conference/Casestudy2.jpg',
-    cardAlt: 'PRI-in-Person Conference',
+    cardAlt: 'DIEMEX Technical Conference stage and engineering delegates',
   },
   {
-    slug: 'renault-group-uk-dealer-conference',
-        title: 'Diemex Exhibition',
-        cardImage: '/images/casestudy/Conference/Casestudy3.jpg',
-    cardAlt: 'Renault Group Dealer Conference',
+    slug: 'diemex-industry-summit-oems-toolmakers-buyer-meet',
+    title: 'DIEMEX Industry Summit – OEMs, Toolmakers & Buyer Meet',
+    cardImage: '/images/casestudy/Conference/Casestudy3.jpg',
+    cardAlt: 'DIEMEX Industry Summit keynote and OEM buyer-supplier forum',
   },
   {
-    slug: 'cisco-world-of-solutions-live-theatres',
-    title: 'Diemex Exhibition',
+    slug: 'indiametexpo-technical-seminars-metrology-theatre',
+    title: 'IndiaMetExpo Technical Seminars – Metrology & Quality Theatre',
     cardImage: '/images/casestudy/Conference/Casestudy4.jpg',
-    cardAlt: 'Cisco Event Theatres',
+    cardAlt: 'IndiaMetExpo live metrology seminar theatre and speaker stage',
   },
   {
-    slug: 'later-life-lending-summit',
-    title: 'Diemex Exhibition',
+    slug: 'maxx-manufacturing-leadership-summit',
+    title: 'Maxx Business Media Manufacturing Leadership Summit',
     cardImage: '/images/casestudy/Conference/Casestudy5.jpg',
-    cardAlt: 'Later Life Lending Summit stage',
+    cardAlt: 'Maxx Business Media Manufacturing Leadership Summit stage',
   },
 ];
 

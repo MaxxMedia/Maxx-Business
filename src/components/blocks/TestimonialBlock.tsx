@@ -61,7 +61,7 @@ export default function TestimonialBlock({
     >
       <div className="site-container">
         {heading && (
-          <h2 className="mb-8 text-[clamp(1.5rem,4vw,3.5rem)] font-bold leading-[1.2] text-rapier-gold md:mb-12 lg:mb-16">
+          <h2 className="mb-8 text-[clamp(1.5rem,4vw,3.5rem)] font-bold leading-[1.2] text-maxx-gold md:mb-12 lg:mb-16">
             {heading}
           </h2>
         )}
@@ -71,7 +71,7 @@ export default function TestimonialBlock({
             <div className="swiper-wrapper flex items-stretch">
               {testimonials.map((item, idx) => (
                 <div key={idx} className="swiper-slide !h-auto shrink-0">
-                  <div className="flex h-full flex-col overflow-hidden rounded-[20px] bg-rapier-primary/30 pt-6 md:min-h-[380px] md:flex-row md:items-stretch md:pt-0">
+                  <div className="flex h-full flex-col overflow-hidden rounded-[20px] bg-maxx-primary/30 pt-6 md:min-h-[380px] md:flex-row md:items-stretch md:pt-0">
                     <div className="relative mx-auto h-[110px] w-[110px] shrink-0 overflow-hidden rounded-full sm:h-[130px] sm:w-[130px] md:mx-0 md:h-auto md:min-h-[380px] md:w-[240px] md:rounded-none lg:w-[270px]">
                       <Image
                         src={item.photoSrc}
@@ -88,8 +88,8 @@ export default function TestimonialBlock({
                       </blockquote>
 
                       <div className="mt-auto">
-                        <div className="mx-auto mb-4 h-[3px] w-12 rounded-[2px] bg-rapier-gold md:mx-0 md:w-[60px]" />
-                        <div className="mb-2 text-[0.9375rem] font-bold uppercase text-rapier-gold md:text-[1rem]">
+                        <div className="mx-auto mb-4 h-[3px] w-12 rounded-[2px] bg-maxx-gold md:mx-0 md:w-[60px]" />
+                        <div className="mb-2 text-[0.9375rem] font-bold uppercase text-maxx-gold md:text-[1rem]">
                           {item.clientName}
                         </div>
                         {(item.clientTitle || item.clientCompany) && (
@@ -113,7 +113,7 @@ export default function TestimonialBlock({
                 ref={prevRef}
                 type="button"
                 aria-label="Previous testimonial"
-                className="inline-flex h-11 w-11 cursor-pointer items-center justify-center border-0 bg-transparent p-0 text-white/40 transition-colors duration-200 hover:text-rapier-gold disabled:cursor-default disabled:opacity-35"
+                className="inline-flex h-11 w-11 cursor-pointer items-center justify-center border-0 bg-transparent p-0 text-white/40 transition-colors duration-200 hover:text-maxx-gold disabled:cursor-default disabled:opacity-35"
               >
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M15 18l-6-6 6-6" />
@@ -123,7 +123,7 @@ export default function TestimonialBlock({
                 ref={nextRef}
                 type="button"
                 aria-label="Next testimonial"
-                className="inline-flex h-11 w-11 cursor-pointer items-center justify-center border-0 bg-transparent p-0 text-rapier-gold transition-colors duration-200 hover:text-[#fdd054] disabled:cursor-default disabled:opacity-35"
+                className="inline-flex h-11 w-11 cursor-pointer items-center justify-center border-0 bg-transparent p-0 text-maxx-gold transition-colors duration-200 hover:text-[#fdd054] disabled:cursor-default disabled:opacity-35"
               >
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M9 18l6-6-6-6" />
@@ -135,7 +135,7 @@ export default function TestimonialBlock({
               <div className="text-center sm:ml-auto sm:text-right">
                 <Link
                   href={viewAllLink.href}
-                  className="text-rapier-warm-yellow no-underline transition-opacity duration-300 hover:opacity-80"
+                  className="text-maxx-warm-yellow no-underline transition-opacity duration-300 hover:opacity-80"
                 >
                   {viewAllLink.label}
                 </Link>

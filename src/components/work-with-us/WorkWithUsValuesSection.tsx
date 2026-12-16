@@ -13,7 +13,7 @@ export default function WorkWithUsValuesSection() {
           <p>
             <span style={{ color: '#e6e6e7' }}>
               Our people live and breathe our core values every day, shaping the positive,
-              collaborative culture that makes Maxx Business Media  such a great place to work.
+              collaborative culture that makes Maxx Business Media such a great place to work.
             </span>
           </p>
         </>

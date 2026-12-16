@@ -12,9 +12,23 @@ import {
 } from '@/components/our-work/conferences';
 
 export const metadata: Metadata = {
-  title: "UK's leading Professional Conference Organiser",
+  title: 'Professional Conference Organisers | Maxx Business Media',
   description:
-    "As the UK's leading Professional Conference Organiser we help businesses, organisations and non-profit organisations increase the value and legacy of their conferences.",
+    'Maxx Business Media organises B2B conferences, technical summits, and industry forums across manufacturing, tooling, metrology, and wellness in India.',
+  openGraph: {
+    title: 'Professional Conference Organisers | Maxx Business Media',
+    description:
+      'Maxx Business Media organises B2B conferences, technical summits, and industry forums across manufacturing, tooling, metrology, and wellness.',
+    url: '/our-work/conferences',
+    images: [{ url: '/images/headder/Conference.jpg', alt: 'Maxx Business Media Conferences' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Professional Conference Organisers | Maxx Business Media',
+    description:
+      'Industry-focused conferences, technical summits, and business forums organised by Maxx Business Media.',
+    images: ['/images/headder/Conference.jpg'],
+  },
 };
 
 export default function OurWorkConferencesPage() {

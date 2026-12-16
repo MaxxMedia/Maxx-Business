@@ -7,9 +7,23 @@ import {
 } from '@/components/our-work/financial-services';
 
 export const metadata: Metadata = {
-  title: 'Financial Services Event Management',
+  title: 'Industrial Business Forums & Executive Summits | Maxx Business Media',
   description:
-    'Expert Financial Services Event Management for conferences, seminars and exhibitions. We help financial firms of all sizes deliver high-impact events.',
+    'B2B industrial business forums, OEM leadership summits, investor roundtables, and trade partnerships across DIEMEX, IndiaMetExpo, and Maxx Business Media.',
+  openGraph: {
+    title: 'Industrial Business Forums & Executive Summits | Maxx Business Media',
+    description:
+      'B2B industrial business forums, OEM leadership summits, and trade partnerships across DIEMEX and IndiaMetExpo.',
+    url: '/our-work/financial-services',
+    images: [{ url: '/images/headder/ourwork.jpg', alt: 'Industrial Business Forums and Executive Summits' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Industrial Business Forums & Executive Summits | Maxx Business Media',
+    description:
+      'Executive manufacturing summits, OEM buyer meets, and industrial media forums by Maxx Business Media.',
+    images: ['/images/headder/ourwork.jpg'],
+  },
 };
 
 export default function OurWorkFinancialServicesPage() {

@@ -1,53 +1,47 @@
 import type { PolicyPageData } from '@/components/templates/PolicyPageTemplate';
 import {
+  exhibitionHeroBanner,
   heading,
   link,
   list,
   p,
   policySection,
-  sibosHeroBanner,
   spanColor,
   strong,
 } from './shared';
 
 export const QUALITY_STANDARDS_DATA: PolicyPageData = {
-  hero: sibosHeroBanner('Quality Standards', 2),
+  hero: exhibitionHeroBanner('Quality Standards', 2),
   sections: [
     policySection('block-6977a2aa836ab', [
-      heading(1, spanColor('#ffffff', strong('A leader in the field of quality'))),
+      heading(1, spanColor('#ffffff', strong('Delivering Reliable Exhibition, Conference & Media Quality'))),
       p(
-        'Maxx Business Media  is committed to helping both our event and exhibitor clients as well as our suppliers comply with the regulations and ensure that processes are effective whilst not unnecessarily complicated.'
+        'Maxx Business Media Pvt. Ltd. is committed to maintaining high operational, editorial, and service standards across every exhibition, conference, live activation, and B2B publication we deliver.'
       ),
       p(
-        'Whilst uptake across the industry has been mixed, we pride ourselves as a leader in this field and have taken the decision to apply the principles of the regulations to all of our projects across the globe, with the aim to continually raise the standards within the industry.'
+        'From DIEMEX and IndiaMetExpo to Fitness Fest, ToolingTrends.com, and MetrologyUpdate.com, our workflows combine clear accountability, senior oversight, and structured pre-event and on-site checklists so exhibitors, sponsors, speakers, and visitors experience consistent reliability.'
       ),
-      heading(
-        2,
-        spanColor('#ffffff', 'We’re proud to have achieved and maintained six ISO quality standards')
-      ),
+      heading(2, spanColor('#ffffff', 'Our Core Quality Assurance Pillars')),
       list([
         [
-          'ISO 9001 – Implementing quality management system requirements for all areas of the business, including facilities, people, training, services and equipment.',
+          'Exhibitor & Sponsor Delivery – Clear floor-plan allocation, timely technical manuals, transparent deliverables, and dedicated on-site exhibitor support.',
         ],
         [
-          'ISO 20121 – a management system standard designed to help organisations in the events industry improve the sustainability of their event related activities, products and services.',
+          'Conference & Technical Content – Rigorous agenda curation, speaker coordination, AV readiness, and verified editorial accuracy across our B2B portals and magazines.',
         ],
         [
-          'ISO 14001 – provides assurance to company management and employees as well as external stakeholders that environmental impact is being measured and improved.',
+          'Venue & Build-Up Safety – Structured contractor briefing, electrical and structural compliance checks with exhibition venues, and coordinated move-in/move-out management.',
         ],
         [
-          'ISO 45001 – intended to help organisations control occupational health and safety risks.',
+          'Data Protection & Privacy – Responsible handling of exhibitor, delegate, and subscriber records aligned with applicable Indian data protection laws and our Privacy Policy.',
         ],
         [
-          'ISO 27001 is the international standard for Information Security Management Systems (ISMS), providing security controls and processes to safeguard both our own and clients’ information, data, and other intellectual assets.',
-        ],
-        [
-          'ISO 22301 is the international standard for Business Continuity Management Systems (BCMS), designed to protect businesses from potential disruption due to unforeseen incidents including extreme weather, fire, flood, natural disaster, theft, IT outage, staff illness, and terrorist incident.',
+          'Post-Event Review & Continuous Improvement – Structured exhibitor feedback, attendance verification, and campaign performance reporting to continuously elevate each edition.',
         ],
       ]),
       p(
         'Take a look at ',
-        spanColor('#ffffff', link('/our-work', ['some of our recent work'])),
+        spanColor('#ffffff', link('/our-work', ['our recent exhibitions and industry projects'])),
         '.'
       ),
     ]),

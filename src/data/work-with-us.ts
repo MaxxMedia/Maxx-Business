@@ -7,7 +7,7 @@ export const WORK_WITH_US_HERO: HeroBannerProps = {
   aspectRatioClass: 'xl:aspect-[200/49] 2xl:aspect-[40/9]',
   image: {
     src: '/images/team/teamwork.jpeg',
-    alt: 'Maxx Business Media  team members',
+    alt: 'Maxx Business Media team members',
     width: '2048',
     height: '745',
     srcSet: '/images/team/teamwork.jpeg 2048w',
@@ -15,7 +15,7 @@ export const WORK_WITH_US_HERO: HeroBannerProps = {
   },
   overlayOpacity: 0.5,
   wideCol: true,
-  heading: { level: 2, text: 'Working at Maxx Business Media ' },
+  heading: { level: 2, text: 'Working at Maxx Business Media' },
   cta: { label: 'View our current vacancies', href: '#vacancies' },
 };
 
@@ -30,7 +30,7 @@ export const VACANCY_FILTER_OPTIONS: { value: string; label: string }[] = [
 
 export const WORK_WITH_US_TALENT_SECTIONS: CompanyHistoryCard[] = [
   {
-    borderClass: 'border-rapier-sepia',
+    borderClass: 'border-maxx-sepia',
     bgSecondary: true,
     flexWithBtn: true,
     content: [
@@ -43,22 +43,20 @@ export const WORK_WITH_US_TALENT_SECTIONS: CompanyHistoryCard[] = [
       {
         type: 'p',
         children: [
-          'If there are no roles above that are quite right for you, give us your details by clicking below and we’ll be in touch if we have a position we think you could be perfect for.',
+          'If there are no roles above that are quite right for you, explore our careers portal or share your profile with us and we’ll be in touch when a suitable opportunity opens.',
         ],
       },
       {
         type: 'buttonLink',
-        href: 'https://talent.sage.hr/jobs/5046f6a7-b3cf-4d02-a424-7658363e4afa',
+        href: '/careers',
         label: 'Give us your details',
-        target: '_blank',
-        rel: 'noopener noreferrer',
         variant: 'outline-gold',
         className: 'min-w-[200px]',
       },
     ],
   },
   {
-    borderClass: 'border-rapier-sepia',
+    borderClass: 'border-maxx-sepia',
     bgSecondary: true,
     flexWithBtn: true,
     content: [
@@ -70,15 +68,13 @@ export const WORK_WITH_US_TALENT_SECTIONS: CompanyHistoryCard[] = [
       {
         type: 'p',
         children: [
-          'We’d love to work with you! Add your details to our freelance database and we’ll be in touch when the right opportunity comes along.',
+          'We’d love to work with you! Reach out to our team with your portfolio and expertise and we’ll connect when the right exhibition or event project comes along.',
         ],
       },
       {
         type: 'buttonLink',
-        href: 'https://talent.sage.hr/jobs/07822b6e-8d1c-416b-b6d7-a58603cb16ad',
+        href: '/contact#footer-contact',
         label: 'Join Our Freelance Network',
-        target: '_blank',
-        rel: 'noopener noreferrer',
         variant: 'outline-gold',
         className: 'min-w-[200px]',
       },
@@ -89,8 +85,8 @@ export const WORK_WITH_US_TALENT_SECTIONS: CompanyHistoryCard[] = [
 export const WORK_WITH_US_TEAM_CARDS: WorkHereCardItem[] = [
   {
     slideDirection: 'left',
-    photoSrc: '/wp-content/uploads/2026/03/Kerry-Rapiergroup.jpg',
-    photoAlt: 'Kerry Oldern Mentern',
+    photoSrc: '/images/team/teamwork.jpeg',
+    photoAlt: 'Mullai Santhya, Graphic Designer at Maxx Business Media',
     quote: [
       {
         type: 'p',
@@ -104,8 +100,8 @@ export const WORK_WITH_US_TEAM_CARDS: WorkHereCardItem[] = [
   },
   {
     slideDirection: 'left',
-    photoSrc: '/wp-content/uploads/2026/02/Phil_Armstrong-Rapiergroup.jpg',
-    photoAlt: 'Phil Armstrong',
+    photoSrc: '/images/team/team-2.jpeg',
+    photoAlt: 'Sathish Andra, Senior Sales Manager at Maxx Business Media',
     quote: [
       {
         type: 'p',
@@ -119,8 +115,8 @@ export const WORK_WITH_US_TEAM_CARDS: WorkHereCardItem[] = [
   },
   {
     slideDirection: 'right',
-    photoSrc: '/wp-content/uploads/2026/02/Natalie-Parker.jpg',
-    photoAlt: 'Natalie Parker',
+    photoSrc: '/images/team/team3.jpeg',
+    photoAlt: 'Abhishek P, Sales Manager at Maxx Business Media',
     quote: [
       {
         type: 'p',
@@ -134,8 +130,8 @@ export const WORK_WITH_US_TEAM_CARDS: WorkHereCardItem[] = [
   },
   {
     slideDirection: 'right',
-    photoSrc: '/wp-content/uploads/2026/03/Rajvi-Rapiergroup.jpg',
-    photoAlt: 'Rajvi from Maxx Business Media ',
+    photoSrc: '/images/who-we-are/ourpromise.png',
+    photoAlt: 'Ashwini Arumugam, Digital Marketing Specialist at Maxx Business Media',
     quote: [
       {
         type: 'p',

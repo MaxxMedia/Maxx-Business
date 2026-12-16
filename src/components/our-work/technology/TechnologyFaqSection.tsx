@@ -2,117 +2,51 @@ import FaqAccordionBlock, { type FaqItem } from '@/components/blocks/FaqAccordio
 
 const TECHNOLOGY_FAQ_ITEMS: FaqItem[] = [
   {
-    question: 'What types of technology events does Maxx Business Media  deliver?',
+    question: 'What industrial technologies are showcased at IndiaMetExpo and DIEMEX?',
     answer: (
       <p>
-        Maxx Business Media delivers technology conferences, user events, partner summits, product
-        launches, industry forums, exhibitions, customer events and experiential brand activations.
-        We help technology organisations bring complex innovations to life through engaging
-        experiences that connect with customers, partners and stakeholders.
+        IndiaMetExpo and DIEMEX feature coordinate measuring machines (CMM), 3D laser scanning,
+        optical and vision inspection, calibration instruments, CAD/CAM/CAE software, robotics,
+        additive manufacturing, EDM/wire-cut systems and Industry 4.0 shop-floor automation.
       </p>
     ),
   },
   {
-    question: 'Can Maxx Business Media  manage global technology conferences and events?',
+    question: 'How do MetrologyUpdate.com and ToolingTrends.com support technology brands?',
     answer: (
       <p>
-        Yes. We manage technology events across the UK and internationally, supporting clients with
-        event strategy, venue sourcing, registration, production, content delivery, audience
-        engagement and logistics for programmes of all sizes
+        MetrologyUpdate.com and ToolingTrends.com provide year-round B2B publishing through
+        technical news, product launch announcements, sponsored articles, digital banners and
+        targeted email newsletters reaching manufacturing and quality assurance professionals.
       </p>
     ),
   },
   {
-    question: 'How do you help technology companies launch new products?',
+    question: 'Can technology providers present live demos or technical seminars at IndiaMetExpo?',
     answer: (
       <p>
-        We create launch experiences that showcase innovation, build excitement and generate
-        engagement. From launch strategy and creative concepts to live production, demonstrations
-        and audience engagement, we help technology brands make product announcements clear,
-        engaging and relevant.
+        Yes. Exhibitors and sponsors can run live hardware demonstrations on the exhibition floor
+        and lead technical sessions inside the IndiaMetExpo Metrology &amp; Quality Seminar Theatre.
       </p>
     ),
   },
   {
-    question: 'What event technology solutions do you provide?',
+    question: 'When and where is the next edition of IndiaMetExpo?',
     answer: (
       <p>
-        We provide registration platforms, event apps, audience engagement tools, lead capture
-        systems, reporting dashboards, hybrid event technology and data analytics solutions that
-        enhance attendee experiences and provide valuable event insights.
+        IndiaMetExpo 2027 is scheduled for May 13–15, 2027 at the Auto Cluster Exhibition Centre in
+        Pune, Maharashtra, India—bringing precision metrology, testing and quality engineering
+        brands together with industrial buyers.
       </p>
     ),
   },
   {
-    question: 'Can Maxx Business Media  deliver hybrid and virtual technology events?',
+    question: 'How can companies combine exhibition sponsorship with digital media visibility?',
     answer: (
       <p>
-        Yes. We combine physical events with digital experiences including live streaming, virtual
-        content delivery, networking tools and on-demand access, helping technology organisations
-        reach global audiences.
-      </p>
-    ),
-  },
-  {
-    question: 'How do you simplify complex technology topics for event audiences?',
-    answer: (
-      <p>
-        Our creative, content and production teams help translate complex products, services and
-        technical concepts into engaging presentations, demonstrations and experiences that are easy
-        for audiences to understand and remember.
-      </p>
-    ),
-  },
-  {
-    question: 'Do you organise technology exhibitions and trade show activations?',
-    answer: (
-      <p>
-        Yes. We design and deliver exhibition stands, interactive demonstrations, experiential
-        activations and engagement programmes that help technology brands attract visitors and
-        generate meaningful business conversations.
-      </p>
-    ),
-  },
-  {
-    question: 'How do you measure the success of a technology event?',
-    answer: (
-      <p>
-        Success is measured through attendance, audience engagement, lead generation, content
-        participation, networking activity, sponsor performance and post-event feedback, ensuring
-        events deliver against business objectives.
-      </p>
-    ),
-  },
-  {
-    question: 'Why choose Maxx Business Media  as a technology event agency?',
-    answer: (
-      <p>
-        Maxx Business Media combines strategic thinking, creative expertise, event technology and
-        specialist delivery to help technology brands engage audiences, demonstrate innovation and
-        achieve measurable business outcomes.
-      </p>
-    ),
-  },
-  {
-    question: 'How should I choose an event agency for a technology conference or product launch?',
-    answer: (
-      <p>
-        Look for an agency with relevant sector experience, strong creative and technical
-        capabilities, robust project management and evidence that it can deliver the required format
-        and scale. Maxx Business Media brings these disciplines together to create technology
-        conferences, exhibitions and launch events focused on audience engagement and measurable
-        business outcomes.
-      </p>
-    ),
-  },
-  {
-    question: 'How does Maxx Business Media ’s Human First approach shape technology events?',
-    answer: (
-      <p>
-        Our Human First approach ensures technology supports the experience rather than becoming the
-        experience. We start with the needs, behaviours and expectations of the audience, then use
-        creative thinking, content and technology to make complex ideas easier to understand,
-        interactions more intuitive and every touchpoint more meaningful.
+        Maxx Business Media offers integrated packages combining exhibition booths, conference
+        sponsorships and digital media campaigns across MetrologyUpdate.com, ToolingTrends.com and
+        Maxx Industrial Magazines for continuous pre-show, on-site and post-show reach.
       </p>
     ),
   },

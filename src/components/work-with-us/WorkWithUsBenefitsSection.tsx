@@ -116,7 +116,7 @@ export default function WorkWithUsBenefitsSection() {
         id="block-6a86e38bc4970"
         mediaType="image"
         src="/images/who-we-are/ourpromise.png"
-        alt="Maxx Business Media  team members"
+        alt="Maxx Business Media team members"
         width="2048"
         height="745"
         srcSet="/images/who-we-are/ourpromise.png 2048w"

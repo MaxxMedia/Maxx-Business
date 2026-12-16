@@ -4,23 +4,23 @@ const ICON_RING_CLASS =
   'inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-white/20 bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] text-white shadow-[0_4px_14px_rgba(103,19,210,0.35)]';
 
 const SOCIAL_BADGE_CLASS =
-  'inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] text-white shadow-[0_4px_14px_rgba(103,19,210,0.35)] transition-all duration-200 hover:-translate-y-0.5 hover:border-rapier-warm-yellow hover:text-rapier-warm-yellow';
+  'inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-[linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] text-white shadow-[0_4px_14px_rgba(103,19,210,0.35)] transition-all duration-200 hover:-translate-y-0.5 hover:border-maxx-warm-yellow hover:text-maxx-warm-yellow';
 
 /** Main Contact Us page section combining office contact details and the ContactForm. */
 export default function ContactPageView() {
   return (
-    <section className="bg-rapier-primary py-16 text-white lg:py-24">
+    <section className="bg-maxx-primary py-16 text-white lg:py-24">
       <div className="site-container">
         <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-12">
           {/* Left: Company Contact Details */}
-          <div className="rounded-2xl border border-white/12 bg-rapier-secondary p-7 shadow-[0_18px_46px_rgba(0,0,0,0.28)] md:p-9">
-            <p className="mb-2 font-[Mulish,sans-serif] text-[0.875rem] font-semibold uppercase tracking-[0.14em] text-rapier-warm-yellow">
+          <div className="rounded-2xl border border-white/12 bg-maxx-secondary p-7 shadow-[0_18px_46px_rgba(0,0,0,0.28)] md:p-9">
+            <p className="mb-2 font-[Mulish,sans-serif] text-[0.875rem] font-semibold uppercase tracking-[0.14em] text-maxx-warm-yellow">
               Get in touch
             </p>
             <h2 className="mb-4 text-[clamp(1.75rem,3vw,2.5rem)] font-bold leading-[1.15] tracking-[-0.02em] text-white">
               Let&apos;s create meaningful connections together
             </h2>
-            <p className="mb-8 text-[1rem] leading-[1.7] text-rapier-whitish">
+            <p className="mb-8 text-[1rem] leading-[1.7] text-maxx-whitish">
               Looking to exhibit, sponsor, or partner with Maxx Business Media on exhibitions,
               conferences, and live experiences? Reach out directly or complete the enquiry form
               and our team will respond promptly.
@@ -46,10 +46,10 @@ export default function ContactPageView() {
                   </svg>
                 </span>
                 <div>
-                  <h3 className="mb-1 text-sm font-semibold uppercase tracking-wider text-rapier-warm-yellow">
+                  <h3 className="mb-1 text-sm font-semibold uppercase tracking-wider text-maxx-warm-yellow">
                     Visit us
                   </h3>
-                  <address className="mb-2 text-sm not-italic leading-relaxed text-rapier-whitish">
+                  <address className="mb-2 text-sm not-italic leading-relaxed text-maxx-whitish">
                     T8 &amp; T9, Swastik Manandi Arcade, Subedar Chatram Road,
                     <br />
                     Seshadripuram, Bengaluru 560020, India
@@ -58,7 +58,7 @@ export default function ContactPageView() {
                     href="https://maps.app.goo.gl/ZGPxc4H4zc6NMYmT6"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-xs font-semibold text-white underline transition-colors hover:text-rapier-warm-yellow"
+                    className="text-xs font-semibold text-white underline transition-colors hover:text-maxx-warm-yellow"
                   >
                     Find us on Google Maps ↗
                   </a>
@@ -83,12 +83,12 @@ export default function ContactPageView() {
                   </svg>
                 </span>
                 <div>
-                  <h3 className="mb-1 text-sm font-semibold uppercase tracking-wider text-rapier-warm-yellow">
+                  <h3 className="mb-1 text-sm font-semibold uppercase tracking-wider text-maxx-warm-yellow">
                     Call us
                   </h3>
                   <a
                     href="tel:+919148319993"
-                    className="text-sm font-medium text-white no-underline transition-colors hover:text-rapier-warm-yellow"
+                    className="text-sm font-medium text-white no-underline transition-colors hover:text-maxx-warm-yellow"
                   >
                     +91 9148319993
                   </a>
@@ -114,12 +114,12 @@ export default function ContactPageView() {
                   </svg>
                 </span>
                 <div>
-                  <h3 className="mb-1 text-sm font-semibold uppercase tracking-wider text-rapier-warm-yellow">
+                  <h3 className="mb-1 text-sm font-semibold uppercase tracking-wider text-maxx-warm-yellow">
                     Email us
                   </h3>
                   <a
                     href="mailto:info@maxxmedia.in"
-                    className="text-sm font-medium text-white no-underline transition-colors hover:text-rapier-warm-yellow"
+                    className="text-sm font-medium text-white no-underline transition-colors hover:text-maxx-warm-yellow"
                   >
                     info@maxxmedia.in
                   </a>
@@ -180,7 +180,7 @@ export default function ContactPageView() {
             <h2 className="mb-2 text-2xl font-bold text-white md:text-3xl">
               Send us an enquiry
             </h2>
-            <p className="mb-7 text-sm text-rapier-whitish/80">
+            <p className="mb-7 text-sm text-maxx-whitish/80">
               Fill out the form below and a member of our team will get back to you.
             </p>
             <ContactForm source="contact-page" />

@@ -22,13 +22,13 @@ export default function GlobalNetworkBlock({
   return (
     <section
       id={id}
-      className="overflow-hidden text-rapier-whitish min-[2070px]:overflow-visible"
+      className="overflow-hidden text-maxx-whitish min-[2070px]:overflow-visible"
       style={backgroundColor ? { backgroundColor } : undefined}
     >
       <div className="site-container">
         <div className="grid min-h-0 grid-cols-1 gap-8 lg:grid-cols-12 min-[2070px]:min-h-[500px] min-[2070px]:overflow-visible">
           <div className="relative z-[2] flex items-center lg:col-span-5">
-            <div className="box-border max-w-full break-words rapier-prose [&_a]:text-rapier-warm-yellow [&_a]:underline [&_a]:transition-opacity [&_a:hover]:opacity-85 [&_h1]:mb-[1.2rem] [&_h2]:mb-[1.2rem] [&_h3]:mb-[1.2rem] md:[&_h2]:whitespace-nowrap">
+            <div className="box-border max-w-full break-words maxx-prose [&_a]:text-maxx-warm-yellow [&_a]:underline [&_a]:transition-opacity [&_a:hover]:opacity-85 [&_h1]:mb-[1.2rem] [&_h2]:mb-[1.2rem] [&_h3]:mb-[1.2rem] md:[&_h2]:whitespace-nowrap">
               {content ? <RichText nodes={content} /> : children}
             </div>
           </div>

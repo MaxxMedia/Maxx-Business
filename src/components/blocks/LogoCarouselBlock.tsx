@@ -51,8 +51,8 @@ export default function LogoCarouselBlock({
   return (
     <section
       id={id}
-      className={`relative overflow-hidden bg-rapier-primary py-[56px] ${
-        topBorderWhite ? 'border-t border-rapier-muted-border' : ''
+      className={`relative overflow-hidden bg-maxx-primary py-[56px] ${
+        topBorderWhite ? 'border-t border-maxx-muted-border' : ''
       }`}
     >
       <div className="w-full px-3">

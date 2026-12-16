@@ -1,7 +1,7 @@
 import { CommitmentBlock } from '@/components/blocks/TwoColumnsBlock';
 import { SUSTAINABILITY_COMMITMENTS } from '@/data/sustainability';
 
-/** ISO 20121, EcoVadis Silver, TRACE narrative paired with the five sustainability commitments. */
+/** Sustainability narrative paired with Maxx Business Media's five core commitments. */
 export default function SustainabilityCommitmentSection() {
   return (
     <CommitmentBlock

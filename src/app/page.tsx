@@ -12,9 +12,20 @@ import {
 } from '@/components/home';
 
 export const metadata: Metadata = {
-  title: 'Maxx Business Media  | Creating Powerful Business Connections',
+  title: 'Maxx Business Media | Creating Powerful Business Connections',
   description:
-    'Maxx Business Media  creates powerful human experiences by connecting people and brands. We deliver events, exhibitions, virtual events and more.',
+    'Maxx Business Media delivers B2B trade exhibitions, industry conferences, live events, and industrial publishing across DIEMEX, IndiaMetExpo, Fitness Fest, ToolingTrends.com, and MetrologyUpdate.com.',
+  openGraph: {
+    title: 'Maxx Business Media | Creating Powerful Business Connections',
+    description:
+      'Maxx Business Media delivers B2B trade exhibitions, industry conferences, live events, and industrial publishing across DIEMEX, IndiaMetExpo, Fitness Fest, ToolingTrends.com, and MetrologyUpdate.com.',
+    url: '/',
+  },
+  twitter: {
+    title: 'Maxx Business Media | Creating Powerful Business Connections',
+    description:
+      'B2B trade exhibitions, conferences, and industrial publishing across DIEMEX, IndiaMetExpo, Fitness Fest, ToolingTrends.com, and MetrologyUpdate.com.',
+  },
 };
 
 export default function HomePage() {

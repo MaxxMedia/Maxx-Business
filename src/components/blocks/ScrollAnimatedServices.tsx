@@ -92,15 +92,15 @@ export default function ScrollAnimatedServices({
           <h2 className="mb-6 px-4 font-bold text-white sm:mb-8">{heading}</h2>
         )}
 
-        <div className="sas-container relative border-t-0 p-0 lg:border-t lg:border-rapier-muted-border">
+        <div className="sas-container relative border-t-0 p-0 lg:border-t lg:border-maxx-muted-border">
           {cards.map((card, idx) => (
             <div
               key={idx}
               className="sas-card group relative z-[1] mb-0 w-full translate-y-0 backface-hidden lg:mb-[120px] lg:translate-y-[30px] lg:will-change-transform"
             >
-              <div className="w-full overflow-visible border-b border-white/10 bg-inherit px-5 py-6 transition-shadow duration-300 sm:p-8 lg:bg-rapier-secondary lg:px-0 lg:py-8 lg:group-hover:shadow-[0_8px_12px_rgba(0,0,0,0.2)]">
+              <div className="w-full overflow-visible border-b border-white/10 bg-inherit px-5 py-6 transition-shadow duration-300 sm:p-8 lg:bg-maxx-secondary lg:px-0 lg:py-8 lg:group-hover:shadow-[0_8px_12px_rgba(0,0,0,0.2)]">
                 <div className="flex flex-col-reverse items-start gap-6 md:flex-row-reverse md:items-start lg:gap-8">
-                  <div className="w-full bg-rapier-secondary lg:w-7/12">
+                  <div className="w-full bg-maxx-secondary lg:w-7/12">
                     <div className="mb-4 lg:mb-16">
                       <h3 className="mb-3 text-[clamp(1.125rem,5vw,1.5rem)] font-semibold text-white lg:mb-6 lg:text-[2.319375rem]">
                         <Link href={card.href} className="text-white no-underline hover:text-white">

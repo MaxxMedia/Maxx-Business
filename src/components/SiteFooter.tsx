@@ -66,7 +66,7 @@ export default function SiteFooter() {
     );
 
   return (
-    <footer className="relative bg-rapier-primary" id="main-footer">
+    <footer className="relative bg-maxx-primary" id="main-footer">
       <div className="site-container relative py-4 lg:pt-[6.063rem]">
         <div className="absolute right-[15px] -top-[25px] z-[100] md:right-[30px]">
           <a
@@ -137,10 +137,10 @@ export default function SiteFooter() {
                     <h3 className="mb-4 text-[clamp(1.125rem,2.5vw,1.8125rem)] font-semibold">Call us</h3>
                     <p className="mb-0">
                       <a
-                        href="tel:+44(0)1920 885100"
+                        href="tel:+919148319993"
                         className="text-white no-underline opacity-80 transition-opacity duration-300 hover:opacity-100"
                       >
-                        +91  9148319993
+                        +91 9148319993
                       </a>
                     </p>
                   </div>
@@ -167,12 +167,13 @@ export default function SiteFooter() {
                     <div className="flex gap-4">
                       <a
                         href="https://www.instagram.com/maxx_business_media_pvt_ltd/"
+                        target="_blank"
                         className="text-white opacity-80 transition-all duration-300 hover:-translate-y-[3px] hover:opacity-100"
                         rel="noopener noreferrer"
                         aria-label="Instagram"
                       >
                         <img
-                          src="/wp-content/themes/rapier-theme/assets/img/logos/Instagram.svg"
+                          src="/images/icons/Instagram.svg"
                           alt="Instagram"
                           loading="lazy"
                           decoding="async"
@@ -180,13 +181,14 @@ export default function SiteFooter() {
                       </a>
                       <a
                         href="https://www.linkedin.com/company/maxx-business-media/"
+                        target="_blank"
                         className="text-white opacity-80 transition-all duration-300 hover:-translate-y-[3px] hover:opacity-100"
                         rel="noopener noreferrer"
-                        aria-label="Linkedin"
+                        aria-label="LinkedIn"
                       >
                         <img
-                          src="/wp-content/themes/rapier-theme/assets/img/logos/linkedin.svg"
-                          alt="Linkedin"
+                          src="/images/icons/linkedin.svg"
+                          alt="LinkedIn"
                           loading="lazy"
                           decoding="async"
                         />
@@ -205,12 +207,12 @@ export default function SiteFooter() {
           </div>
           )}
 
-          <div className="w-full border-t border-rapier-tertiary py-8 text-[19px] lg:px-12 lg:pt-12 lg:pb-8 2xl:px-24">
+          <div className="w-full border-t border-maxx-tertiary py-8 text-[19px] lg:px-12 lg:pt-12 lg:pb-8 2xl:px-24">
             <ul className="mb-8 flex list-none flex-wrap justify-center gap-6 p-0 text-center lg:gap-x-10">
               <li>
                 <Link
                   href="/our-work/integrated-live-experiences"
-                  className="text-rapier-whitish no-underline transition-colors duration-300 hover:text-rapier-quinary"
+                  className="text-maxx-whitish no-underline transition-colors duration-300 hover:text-maxx-quinary"
                 >
                   Industrial Media & Publishing
                 </Link>
@@ -218,7 +220,7 @@ export default function SiteFooter() {
               <li>
                 <Link
                   href="/our-work/conferences"
-                  className="text-rapier-whitish no-underline transition-colors duration-300 hover:text-rapier-quinary"
+                  className="text-maxx-whitish no-underline transition-colors duration-300 hover:text-maxx-quinary"
                 >
                   Conferences
                 </Link>
@@ -226,7 +228,7 @@ export default function SiteFooter() {
               <li>
                 <Link
                   href="/our-work/professional-exhibition-organisers"
-                  className="text-rapier-whitish no-underline transition-colors duration-300 hover:text-rapier-quinary"
+                  className="text-maxx-whitish no-underline transition-colors duration-300 hover:text-maxx-quinary"
                 >
                   Exhibitions
                 </Link>
@@ -234,7 +236,7 @@ export default function SiteFooter() {
               <li>
                 <Link
                   href="/our-work/events"
-                  className="text-rapier-whitish no-underline transition-colors duration-300 hover:text-rapier-quinary"
+                  className="text-maxx-whitish no-underline transition-colors duration-300 hover:text-maxx-quinary"
                 >
                   Events
                 </Link>
@@ -242,7 +244,7 @@ export default function SiteFooter() {
               <li>
                 <Link
                   href="/our-work/sponsorship-activation"
-                  className="text-rapier-whitish no-underline transition-colors duration-300 hover:text-rapier-quinary"
+                  className="text-maxx-whitish no-underline transition-colors duration-300 hover:text-maxx-quinary"
                 >
                   Sponsorship &amp; Activations
                 </Link>
@@ -256,7 +258,7 @@ export default function SiteFooter() {
         </div>
       </div>
 
-      <div className="border-t border-white/10 bg-rapier-secondary pt-4 text-[1rem]">
+      <div className="border-t border-white/10 bg-maxx-secondary pt-4 text-[1rem]">
         <div className="site-container">
           <ul className="mb-0 flex list-none flex-col flex-wrap items-center justify-between gap-y-2 p-0 pb-4 text-center md:flex-row">
             <li className="w-full py-2 md:w-auto md:py-0 md:pr-[0.6rem]">
@@ -265,7 +267,7 @@ export default function SiteFooter() {
             <li className="w-full py-2 md:w-auto md:px-[0.6rem] md:py-0">
               <Link
                 href="/careers"
-                className="text-[#b4b3b7] no-underline transition-colors duration-300 hover:text-rapier-quinary"
+                className="text-[#b4b3b7] no-underline transition-colors duration-300 hover:text-maxx-quinary"
               >
                 Careers
               </Link>
@@ -275,7 +277,7 @@ export default function SiteFooter() {
               <Link
                 href="/privacy-policy"
                 rel="nofollow"
-                className="text-[#b4b3b7] no-underline transition-colors duration-300 hover:text-rapier-quinary"
+                className="text-[#b4b3b7] no-underline transition-colors duration-300 hover:text-maxx-quinary"
               >
                 Privacy Statement
               </Link>
@@ -284,7 +286,7 @@ export default function SiteFooter() {
               <Link
                 href="/cookie-policy"
                 rel="nofollow"
-                className="text-[#b4b3b7] no-underline transition-colors duration-300 hover:text-rapier-quinary"
+                className="text-[#b4b3b7] no-underline transition-colors duration-300 hover:text-maxx-quinary"
               >
                 Cookie Policy
               </Link>
@@ -294,7 +296,7 @@ export default function SiteFooter() {
               <Link
                 href="/terms-and-conditions"
                 rel="nofollow"
-                className="text-[#b4b3b7] no-underline transition-colors duration-300 hover:text-rapier-quinary"
+                className="text-[#b4b3b7] no-underline transition-colors duration-300 hover:text-maxx-quinary"
               >
                 Terms and Conditions
               </Link>

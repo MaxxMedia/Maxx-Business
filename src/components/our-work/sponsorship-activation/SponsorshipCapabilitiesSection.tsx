@@ -7,7 +7,7 @@ const SPONSORSHIP_PANELS: StackedCardPanel[] = [
     imageAlt: 'Sponsorship strategy and customised packages',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/sponsorship/sponsorship activation 1.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/sponsorship/sponsorship%20activation%201.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>
@@ -24,7 +24,7 @@ const SPONSORSHIP_PANELS: StackedCardPanel[] = [
     imageAlt: 'Event sponsorship branding',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/sponsorship/sponsorship activation 2.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/sponsorship/sponsorship%20activation%202.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>
@@ -40,7 +40,7 @@ const SPONSORSHIP_PANELS: StackedCardPanel[] = [
     imageAlt: 'Conference sponsorship',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/sponsorship/sponsorship activation 3.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/sponsorship/sponsorship%20activation%203.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>
@@ -57,7 +57,7 @@ const SPONSORSHIP_PANELS: StackedCardPanel[] = [
     imageAlt: 'Marketing, media and promotional partnerships',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/sponsorship/sponsorship activation 4.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/sponsorship/sponsorship%20activation%204.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>
@@ -74,7 +74,7 @@ const SPONSORSHIP_PANELS: StackedCardPanel[] = [
     imageAlt: 'Industry brand partnership',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/sponsorship/sponsorship activation 5.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/sponsorship/sponsorship%20activation%205.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>

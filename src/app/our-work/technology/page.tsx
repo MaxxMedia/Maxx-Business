@@ -7,9 +7,23 @@ import {
 } from '@/components/our-work/technology';
 
 export const metadata: Metadata = {
-  title: 'Tech Event Agency',
+  title: 'Industrial Technology, Metrology & Automation | Maxx Business Media',
   description:
-    'Technology Event Agency delivering conferences, seminars and exhibitions for global tech brands. We create engaging events that drive impact and results.',
+    'Precision metrology, CMM inspection, robotics, Industry 4.0 automation, and digital media portals IndiaMetExpo, MetrologyUpdate.com, and ToolingTrends.com.',
+  openGraph: {
+    title: 'Industrial Technology, Metrology & Automation | Maxx Business Media',
+    description:
+      'Precision metrology, CMM inspection, robotics, and industrial media portals IndiaMetExpo, MetrologyUpdate.com, and ToolingTrends.com.',
+    url: '/our-work/technology',
+    images: [{ url: '/images/headder/Industral.jpg', alt: 'Industrial Technology and Precision Metrology' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Industrial Technology, Metrology & Automation | Maxx Business Media',
+    description:
+      'Metrology, robotics, automation, and B2B industrial portals by Maxx Business Media.',
+    images: ['/images/headder/Industral.jpg'],
+  },
 };
 
 export default function OurWorkTechnologyPage() {

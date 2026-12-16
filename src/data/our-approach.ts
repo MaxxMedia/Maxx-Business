@@ -7,14 +7,14 @@ import type {
   ProcessStepItem,
   TestimonialItem,
 } from '@/lib/block-types';
-import { CORE_COMPANY_AWARDS, ECOVADIS_2026_AWARD } from '@/data/shared';
+import { CORE_COMPANY_AWARDS, FLAGSHIP_EXHIBITION_MILESTONE } from '@/data/shared';
 
 export const OUR_APPROACH_HERO: HeroBannerProps = {
   id: 'block-6970c47f6701a',
   aspectRatioClass: 'xl:aspect-[200/49] 2xl:aspect-[40/9]',
   image: {
     src: '/images/headder/Ourapproach.jpg',
-    alt: 'Maxx Business Media  team at an event',
+    alt: 'Maxx Business Media team at an industry exhibition',
     width: '1728',
     height: '901',
     srcSet: '/images/headder/Ourapproach.jpg 1728w',
@@ -187,7 +187,7 @@ export const OUR_APPROACH_CORE_VALUES: CoreValueItem[] = [
 
 export const OUR_APPROACH_STANDARDS_SECTIONS: CompanyHistoryCard[] = [
   {
-    borderClass: 'border-rapier-gradient-light',
+    isGradientBorder: true,
     bgSecondary: true,
     flexWithBtn: true,
     content: [
@@ -199,7 +199,8 @@ export const OUR_APPROACH_STANDARDS_SECTIONS: CompanyHistoryCard[] = [
             type: 'span',
             color: '#cdcccf',
             children: [
-              'At Maxx Business Media, we are committed to making the events and exhibition industry more sustainable. Through responsible planning, efficient resource use and waste reduction, we strive to minimise our environmental impact.'],
+              'At Maxx Business Media, we are committed to making the events and exhibition industry more sustainable. Through responsible planning, efficient resource use and waste reduction, we strive to minimise our environmental impact.',
+            ],
           },
         ],
       },
@@ -210,14 +211,15 @@ export const OUR_APPROACH_STANDARDS_SECTIONS: CompanyHistoryCard[] = [
             type: 'span',
             color: '#cdcccf',
             children: [
-              'We believe business growth and environmental responsibility go hand in hand. Our goal is to create impactful events while contributing to a greener, more sustainable future.'],
+              'We believe business growth and environmental responsibility go hand in hand. Our goal is to create impactful events while contributing to a greener, more sustainable future.',
+            ],
           },
         ],
       },
     ],
   },
   {
-    borderClass: 'border-rapier-gradient-light',
+    isGradientBorder: true,
     bgSecondary: true,
     flexWithBtn: true,
     content: [
@@ -230,44 +232,43 @@ export const OUR_APPROACH_STANDARDS_SECTIONS: CompanyHistoryCard[] = [
             type: 'span',
             color: '#cdcccf',
             children: [
-              'Maxx Business Media  is committed to helping both our event and exhibitor clients as well as our suppliers comply with the regulations and ensure that processes are effective whilst not unnecessarily complicated.',
+              'Maxx Business Media is committed to helping both our event and exhibitor clients as well as our suppliers comply with industry regulations and ensure that processes are effective whilst remaining practical and clear.',
             ],
           },
         ],
       },
-     
     ],
   },
 ];
 
 export const OUR_APPROACH_AWARDS: AwardSlide[] = [
-  ECOVADIS_2026_AWARD,
+  FLAGSHIP_EXHIBITION_MILESTONE,
   ...CORE_COMPANY_AWARDS,
 ];
 
 export const OUR_APPROACH_TESTIMONIALS: TestimonialItem[] = [
   {
     photoSrc: '/wp-content/uploads/2026/our-work/Outside1.webp',
-    photoAlt: 'Diemex exhibition stands',
+    photoAlt: 'DIEMEX international die and mould exhibition stands',
     quote:
-      'The strength of the Maxx Business Media  team not only lies in their creativity but also on the work ethic and professionalism. I strongly recommend them to anyone who is looking to take their event to the next level.',
-    clientName: 'Marketing Manager',
-    clientCompany: 'Cisco Live World of Solutions\u200b',
+      'The strength of the Maxx Business Media team lies in their industry insight, work ethic and professionalism. Exhibiting at DIEMEX consistently connects us with serious toolmakers and OEM decision-makers.',
+    clientName: 'Head of Sales & Tooling',
+    clientCompany: 'DIEMEX Exhibitor Partner',
   },
   {
     photoSrc: '/wp-content/uploads/2026/our-work/Outside4.webp',
-    photoAlt: 'Fitness Fest Expo',
+    photoAlt: 'Fitness Fest Expo live event showcase',
     quote:
-      'You really get a sense of being in safe hands when working with Maxx Business Media  and I would not hesitate in recommending them to any event planner.',
-    clientName: 'Event Director',
-    clientTitle: 'Principles for Responsible Investment',
+      'You truly feel in capable hands when working with Maxx Business Media. From sponsorship activation to audience engagement, Fitness Fest delivered high-energy brand visibility and measurable enquiries.',
+    clientName: 'Brand & Partnerships Lead',
+    clientTitle: 'Fitness Fest Expo Sponsor',
   },
   {
-    photoSrc: '/wp-content/uploads/2026/03/Motability-2.jpg',
-    photoAlt: 'Motability Scheme Live',
+    photoSrc: '/wp-content/uploads/2026/our-work/Outside5.webp',
+    photoAlt: 'IndiaMetExpo precision metrology exhibition',
     quote:
-      'Working with Maxx Business Media  has elevated our programme through organised, engaging events, professional attention to detail, and proactive partnership that creates meaningful, accessible experiences.',
-    clientName: 'Events and Marketing Manager',
-    clientTitle: 'Motability Operations',
+      'Partnering with Maxx Business Media at IndiaMetExpo elevated our precision metrology showcase through organised technical forums, targeted buyer footfall, and proactive on-ground support.',
+    clientName: 'Director of Metrology Solutions',
+    clientTitle: 'IndiaMetExpo Exhibitor',
   },
 ];

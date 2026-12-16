@@ -15,12 +15,38 @@ export async function generateMetadata({
   const res = await fetchJobPostingBySlug(slug);
   if (res.backendUnavailable || !res.data) {
     return {
-      title: 'Careers | Maxx Business Media ',
+      title: 'Careers | Maxx Business Media',
+      description:
+        'Explore career opportunities with Maxx Business Media across exhibitions, conferences, sponsorships, and industrial publishing.',
+      openGraph: {
+        title: 'Careers | Maxx Business Media',
+        description:
+          'Explore career opportunities with Maxx Business Media across exhibitions, conferences, sponsorships, and industrial publishing.',
+        url: `/careers/${slug}`,
+      },
+      twitter: {
+        title: 'Careers | Maxx Business Media',
+        description:
+          'Explore career opportunities with Maxx Business Media across exhibitions, conferences, sponsorships, and industrial publishing.',
+      },
     };
   }
+  const title = `${res.data.title} | Careers - Maxx Business Media`;
+  const description =
+    res.data.summary ||
+    `Apply for ${res.data.title} at Maxx Business Media in ${res.data.location}.`;
   return {
-    title: `${res.data.title} | Careers - Maxx Business Media `,
-    description: res.data.summary,
+    title,
+    description,
+    openGraph: {
+      title,
+      description,
+      url: `/careers/${slug}`,
+    },
+    twitter: {
+      title,
+      description,
+    },
   };
 }
 

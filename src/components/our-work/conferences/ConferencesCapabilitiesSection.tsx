@@ -4,10 +4,10 @@ const CONFERENCE_PANELS: StackedCardPanel[] = [
   {
     title: 'End-to-end conference management',
     imageSrc: '/wp-content/uploads/2026/conference/concept development.webp',
-    imageAlt: 'PRI-in-Person Conference',
+    imageAlt: 'DIEMEX and Fitness Fest conference concept and programme planning',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/conference/concept development.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/conference/concept%20development.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>
@@ -21,10 +21,10 @@ const CONFERENCE_PANELS: StackedCardPanel[] = [
   {
     title: 'Strategic Planning, Content & Event Execution',
     imageSrc: '/wp-content/uploads/2026/conference/Strategic Planning.webp',
-    imageAlt: 'PRI in Person',
+    imageAlt: 'Maxx Business Media strategic conference planning and content curation',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/conference/Strategic Planning.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/conference/Strategic%20Planning.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>
@@ -42,10 +42,10 @@ const CONFERENCE_PANELS: StackedCardPanel[] = [
   {
     title: 'Seamless logistics and delegate experience',
     imageSrc: '/wp-content/uploads/2026/conference/Event Logistics.webp',
-    imageAlt: 'Cisco Event Theatres',
+    imageAlt: 'IndiaMetExpo and DIEMEX conference theatre logistics and stage production',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/conference/Event Logistics.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/conference/Event%20Logistics.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>
@@ -61,10 +61,10 @@ const CONFERENCE_PANELS: StackedCardPanel[] = [
   {
     title: 'Post-Event Evaluation & Reporting',
     imageSrc: '/wp-content/uploads/2026/conference/Event Performance.webp',
-    imageAlt: 'PRI in Person',
+    imageAlt: 'Post-event conference performance and delegate engagement analytics',
     imageWidth: '2072',
     imageHeight: '1596',
-    imageSrcSet: '/wp-content/uploads/2026/conference/Event Performance.webp 2072w',
+    imageSrcSet: '/wp-content/uploads/2026/conference/Event%20Performance.webp 2072w',
     imageSizes: 'auto, (min-width: 992px) 66vw, 100vw',
     content: (
       <p>
@@ -80,7 +80,7 @@ const CONFERENCE_PANELS: StackedCardPanel[] = [
   {
     title: 'Sustainable Event Practices',
     imageSrc: '/wp-content/uploads/2026/conference/promote.webp',
-    imageAlt: 'Cisco Event Theatres',
+    imageAlt: 'Sustainable conference delivery and reusable stage architecture',
     imageWidth: '2072',
     imageHeight: '1596',
     imageSrcSet: '/wp-content/uploads/2026/conference/promote.webp 2072w',

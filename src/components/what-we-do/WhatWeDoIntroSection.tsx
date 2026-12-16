@@ -12,7 +12,7 @@ export default function WhatWeDoIntroSection() {
           <h1>
             <span style={{ color: '#ffffff' }}>
               <strong>
-                Bringing strategy,creativity and precision together across every event
+                Bringing strategy, creativity and precision together across every event
               </strong>
             </span>
           </h1>

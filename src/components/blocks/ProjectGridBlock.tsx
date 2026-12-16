@@ -51,12 +51,12 @@ export default function ProjectGridBlock({
   return (
     <section
       id={id}
-      className={isRelated ? 'bg-rapier-secondary py-20' : 'py-12'}
+      className={isRelated ? 'bg-maxx-secondary py-20' : 'py-12'}
       style={backgroundColor ? { backgroundColor } : undefined}
     >
       <div className="site-container">
         {heading && (
-          <h2 className="mb-8 text-center text-[2.5rem] font-bold leading-[1.1] text-rapier-warm-yellow md:text-left md:text-[3.5rem]">
+          <h2 className="mb-8 text-center text-[2.5rem] font-bold leading-[1.1] text-maxx-warm-yellow md:text-left md:text-[3.5rem]">
             {heading}
           </h2>
         )}
@@ -69,7 +69,7 @@ export default function ProjectGridBlock({
               </h2>
             )}
             {introDescription && (
-              <p className="heading-5 font-medium text-rapier-whitish xl:text-[1.313rem]">
+              <p className="heading-5 font-medium text-maxx-whitish xl:text-[1.313rem]">
                 {introDescription}
               </p>
             )}
@@ -83,7 +83,7 @@ export default function ProjectGridBlock({
                 href={`/portfolio/${card.slug}`}
                 className="block h-full no-underline transition-transform duration-300 hover:-translate-y-[5px]"
               >
-                <div className="flex h-full flex-col overflow-hidden rounded-[20px] border-[3px] border-rapier-tertiary bg-rapier-tertiary">
+                <div className="flex h-full flex-col overflow-hidden rounded-[20px] border-[3px] border-maxx-tertiary bg-maxx-tertiary">
                   <div className="relative bg-[#111] after:block after:pb-[66%]">
                     <Image
                       src={card.image}
@@ -110,7 +110,7 @@ export default function ProjectGridBlock({
                 href={`/portfolio/${item.slug}`}
                 className="block h-full no-underline transition-transform duration-300 hover:-translate-y-[5px]"
               >
-                <div className="flex h-full flex-col overflow-hidden rounded-[20px] border-[3px] border-rapier-tertiary bg-rapier-tertiary">
+                <div className="flex h-full flex-col overflow-hidden rounded-[20px] border-[3px] border-maxx-tertiary bg-maxx-tertiary">
                   <div className="relative bg-[#111] after:block after:pb-[66%]">
                     <Image
                       src={item.cardImage}

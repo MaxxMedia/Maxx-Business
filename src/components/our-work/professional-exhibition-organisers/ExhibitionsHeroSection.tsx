@@ -10,11 +10,10 @@ export default function ExhibitionsHeroSection() {
         aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
         image={{
           src: '/images/headder/Exhibition.jpg',
-          alt: 'BCI exhibition stand',
+          alt: 'DIEMEX and IndiaMetExpo international B2B trade exhibitions',
           width: '2072',
           height: '1596',
-          srcSet:
-            '/images/headder/Exhibition.jpg 2072w, /wp-content/uploads/2026/Networking/Sponsorship Development.webp 1024w',
+          srcSet: '/images/headder/Exhibition.jpg 2072w',
           sizes: '100vw',
         }}
         overlayOpacity={0.7}

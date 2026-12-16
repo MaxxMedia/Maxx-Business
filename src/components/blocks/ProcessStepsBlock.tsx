@@ -59,11 +59,11 @@ export default function ProcessStepsBlock({
                 key={idx}
                 className="swiper-slide group relative box-border !flex !h-auto flex-col pr-0"
               >
-                <h3 className="mb-8 flex items-center gap-2 text-[1rem] font-bold uppercase tracking-[0.1em] text-white transition-colors duration-300 group-hover:text-rapier-gold">
+                <h3 className="mb-8 flex items-center gap-2 text-[1rem] font-bold uppercase tracking-[0.1em] text-white transition-colors duration-300 group-hover:text-maxx-gold">
                   <span className="opacity-80">{step.number}</span>
                   <span>{step.title}</span>
                 </h3>
-                <div className="relative mb-3 h-[2px] w-full bg-white/20 transition-colors duration-300 group-hover:bg-rapier-gold" />
+                <div className="relative mb-3 h-[2px] w-full bg-white/20 transition-colors duration-300 group-hover:bg-maxx-gold" />
                 <div className="mb-[0.5625rem] flex h-[193px] items-center">
                   <img
                     src={step.iconSrc}
@@ -80,7 +80,7 @@ export default function ProcessStepsBlock({
                     {step.bullets.map((bullet, bIdx) => (
                       <li
                         key={bIdx}
-                        className="relative mb-2 pl-12 text-[1.3125rem] leading-[1.5] text-rapier-whitish before:absolute before:left-4 before:text-rapier-whitish before:content-['•']"
+                        className="relative mb-2 pl-12 text-[1.3125rem] leading-[1.5] text-maxx-whitish before:absolute before:left-4 before:text-maxx-whitish before:content-['•']"
                       >
                         {bullet}
                       </li>

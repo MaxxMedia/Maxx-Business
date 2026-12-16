@@ -12,9 +12,23 @@ import {
 } from '@/components/our-work/events';
 
 export const metadata: Metadata = {
-  title: 'Professional Events Organisers',
+  title: 'Professional Event Management & Live Experiences | Maxx Business Media',
   description:
-    "The UK's leading Professional Event Organisers and Event Management team that allows you to focus on your business. Allow Maxx Business Media  to manage your events in London and across the UK",
+    'End-to-end corporate events, awards galas, executive seminars, and consumer festivals including Fitness Fest Expo, delivered by Maxx Business Media.',
+  openGraph: {
+    title: 'Professional Event Management & Live Experiences | Maxx Business Media',
+    description:
+      'End-to-end corporate events, awards galas, executive seminars, and consumer festivals including Fitness Fest Expo.',
+    url: '/our-work/events',
+    images: [{ url: '/images/headder/Events.jpg', alt: 'Maxx Business Media Events' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Professional Event Management & Live Experiences | Maxx Business Media',
+    description:
+      'Corporate events, industry galas, and public festivals including Fitness Fest Expo by Maxx Business Media.',
+    images: ['/images/headder/Events.jpg'],
+  },
 };
 
 export default function OurWorkEventsPage() {

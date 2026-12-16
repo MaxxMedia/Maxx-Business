@@ -7,9 +7,20 @@ import NewsBackendNotice from '@/app/news/_components/NewsBackendNotice';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'News - Maxx Business Media ',
+  title: 'News & Insights | Maxx Business Media',
   description:
-    'Latest news, insights and updates from Maxx Business Media  – a global creative agency delivering award‑winning events, exhibitions and live experiences.',
+    'Latest news, industry insights, and announcements from Maxx Business Media — covering DIEMEX, IndiaMetExpo, Fitness Fest, ToolingTrends.com, and MetrologyUpdate.com.',
+  openGraph: {
+    title: 'News & Insights | Maxx Business Media',
+    description:
+      'Latest news, industry insights, and announcements from Maxx Business Media — covering DIEMEX, IndiaMetExpo, Fitness Fest, ToolingTrends.com, and MetrologyUpdate.com.',
+    url: '/news',
+  },
+  twitter: {
+    title: 'News & Insights | Maxx Business Media',
+    description:
+      'Industry updates, event announcements, and manufacturing insights from Maxx Business Media.',
+  },
 };
 
 export default async function NewsPage() {
@@ -34,7 +45,7 @@ export default async function NewsPage() {
         aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
         image={{
           src: '/images/headder/news.jpg',
-          alt: 'Sibos closing event',
+          alt: 'Maxx Business Media news and insights',
           width: '2072',
           height: '1000',
           srcSet: '/images/headder/news.jpg 2072w',

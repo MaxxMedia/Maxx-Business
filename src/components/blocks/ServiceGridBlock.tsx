@@ -47,7 +47,7 @@ export default function ServiceGridBlock({
               key={idx}
               className="relative h-full rounded-[12px] border-2 border-transparent bg-[linear-gradient(var(--item-bg,#000),var(--item-bg,#000)),linear-gradient(105deg,#cc208e_17.27%,#6713d2_84.72%)] bg-origin-border px-4 py-6 transition-all duration-300 [background-clip:padding-box,border-box] hover:-translate-y-[5px]"
             >
-              <div className="m-0 rapier-prose [&_h1]:mb-4 [&_h2]:mb-4 [&_h3]:mb-4 [&_h4]:mb-4 [&_h5]:mb-4 [&_h6]:mb-4">
+              <div className="m-0 maxx-prose [&_h1]:mb-4 [&_h2]:mb-4 [&_h3]:mb-4 [&_h4]:mb-4 [&_h5]:mb-4 [&_h6]:mb-4">
                 <RichText nodes={item.content} />
               </div>
             </div>

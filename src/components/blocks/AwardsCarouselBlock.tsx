@@ -77,7 +77,7 @@ export default function AwardsCarouselBlock({
         <div ref={swiperRef} className="swiper w-full">
           <div className="swiper-wrapper !items-stretch">
             {awards.map((award, idx) => {
-              const colorTw = LEVEL_COLOR_CLASS[award.colorClass] || 'text-rapier-whitish';
+              const colorTw = LEVEL_COLOR_CLASS[award.colorClass] || 'text-maxx-whitish';
               return (
                 <div
                   key={idx}

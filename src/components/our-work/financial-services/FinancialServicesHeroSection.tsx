@@ -7,16 +7,16 @@ export default function FinancialServicesHeroSection() {
       id="block-696e663bd1ea1"
       aspectRatioClass="xl:aspect-[200/49] 2xl:aspect-[40/9]"
       image={{
-        src: '/wp-content/uploads/2026/03/Swift_Sibos_012.jpg',
-        alt: 'Swift stand at Sibos',
+        src: '/images/headder/ourwork.jpg',
+        alt: 'Industrial Business Forums and Executive Leadership Summits by Maxx Business Media',
         width: '2072',
-        height: '1596',
-        srcSet: '/wp-content/uploads/2026/03/Swift_Sibos_012.jpg 2072w',
+        height: '1000',
+        srcSet: '/images/headder/ourwork.jpg 2072w',
         sizes: '100vw',
       }}
       overlayOpacity={0.7}
       wideCol
-      heading={{ level: 2, text: 'Financial Services' }}
+      heading={{ level: 1, text: 'Industrial Business Forums' }}
     />
   );
 }
