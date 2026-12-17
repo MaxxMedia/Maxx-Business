@@ -21,6 +21,7 @@ export const PORTFOLIO: PortfolioEntry[] = (portfolioJson as PortfolioEntry[]).m
     description: override.description,
     cardImage: override.cardImage,
     cardAlt: override.cardAlt,
+    href: override.href,
     eventDate: override.eventDate,
     location: override.location,
     categories: override.categories,

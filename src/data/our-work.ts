@@ -19,6 +19,7 @@ export interface OurWorkCardItem {
   description: string;
   eventDate: string;
   location: string;
+  href?: string;
   cardImage: string;
   cardAlt: string;
   categories: WorkCardCategory[];
@@ -41,11 +42,12 @@ export function pickWorkFilters(values: WorkCategoryValue[]) {
 export const OUR_WORK_CARDS: OurWorkCardItem[] = [
   {
     slug: 'diemex-international-die-mould-exhibition',
-    title: 'Diemex',
+    title: 'Diemex 2027',
     description:
       'International Die & Mould Exhibition bringing together toolmakers, plastic injection mould builders, die-casting specialists, CNC machinery leaders, and automotive OEMs under one roof.',
     eventDate: '24 - 26 March 2027',
     location: 'Auto Cluster Exhibition Centre, Chinchwad, Pune, India',
+    href: 'https://www.diemex.in/',
     cardImage: '/images/casestudy/Exhibition/Casestudy1.jpg',
     cardAlt: 'DIEMEX International Die and Mould Exhibition stage presentation',
     categories: ['conferences', 'exhibitions', 'sponsorship-activation'],
@@ -57,6 +59,7 @@ export const OUR_WORK_CARDS: OurWorkCardItem[] = [
       'IndiaMetExpo spotlights precision metrology, coordinate measuring machines (CMMs), optical inspection, calibration labs, and zero-defect quality engineering for modern manufacturing.',
     eventDate: '13 - 15 May 2027',
     location: 'Pune, India',
+    href: 'https://www.indiametexpo.com/',
     cardImage: '/images/our-events/indiamet-expo.jpeg',
     cardAlt: 'IndiaMetExpo precision coordinate metrology and calibration showcase',
     categories: ['conferences', 'exhibitions', 'sponsorship-activation'],
@@ -79,6 +82,7 @@ export const OUR_WORK_CARDS: OurWorkCardItem[] = [
       'B2B trade fair and industrial media platform connecting manufacturing exhibitors, machinery suppliers, and regional industry buyers through curated exhibitions and trade publishing.',
     eventDate: 'Year-Round B2B Platform',
     location: 'India',
+    href: 'https://www.biztradefairs.com/',
     cardImage: '/images/casestudy/Indusrtial Media/Casestudy6.jpg',
     cardAlt: 'Biztrade Fairs',
     categories: ['integrated-live-experiences', 'sponsorship-activation'],
@@ -90,6 +94,7 @@ export const OUR_WORK_CARDS: OurWorkCardItem[] = [
       'ToolingTrends.com is Maxx Business Media’s dedicated industrial media and publishing platform covering dies, moulds, cutting tools, tool steel, and smart manufacturing insights.',
     eventDate: 'Digital & Print Publishing',
     location: 'Global / ToolingTrends.com',
+    href: 'https://www.toolingtrends.com/',
     cardImage: '/images/our-events/Tooling-Trends-banner.png',
     cardAlt: 'DIEMEX and ToolingTrends Industrial Media Hub',
     categories: ['integrated-live-experiences', 'sponsorship-activation'],

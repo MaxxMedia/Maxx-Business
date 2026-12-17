@@ -424,6 +424,7 @@ export interface PortfolioEntry {
   description: string;
   cardImage: string;
   cardAlt: string;
+  href?: string;
   eventDate?: string;
   location?: string;
   categories: string[];
