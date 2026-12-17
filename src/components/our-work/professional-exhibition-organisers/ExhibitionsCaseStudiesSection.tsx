@@ -23,7 +23,7 @@ const EXHIBITION_CASE_STUDIES = [
   },
   {
     slug: 'diemex-automotive-tooling-casting-pavilion',
-    title: 'DIEMEX Automotive Tooling & Casting Pavilion',
+    title: 'INDIAMET Automotive Tooling & Casting Pavilion',
     cardImage: '/images/casestudy/Exhibition/Casestudy4.jpg',
     cardAlt: 'DIEMEX automotive die-casting, stamping and EV component tooling pavilion',
   },
