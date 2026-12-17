@@ -7,8 +7,8 @@ const INTEGRATED_LIVE_FILTERS = [
 const INTEGRATED_LIVE_CASE_STUDIES = [
   {
     slug: 'diemex-industrial-media-hub',
-    title: 'DIEMEX & ToolingTrends – Industrial Media Hub',
-    cardImage: '/images/casestudy/Indusrtial Media/Casestudy1.jpg',
+    title: 'Tooling Trends',
+    cardImage: '/images/our-events/Tooling-Trends-banner.png',
     cardAlt: 'DIEMEX and ToolingTrends Industrial Media Hub',
   },
   {

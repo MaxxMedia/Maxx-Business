@@ -4,8 +4,8 @@ import { WORK_CATEGORY_FILTERS } from '@/data/shared';
 const INDUSTRIAL_FORUM_CASE_STUDIES = [
   {
     slug: 'diemex-industrial-media-hub',
-    title: 'DIEMEX & ToolingTrends – Industrial Media Hub',
-    cardImage: '/images/casestudy/Indusrtial Media/Casestudy1.jpg',
+    title: 'Tooling Trends',
+    cardImage: '/images/our-events/Tooling-Trends-banner.png',
     cardAlt: 'DIEMEX and ToolingTrends Industrial Media Hub',
   },
   {

@@ -24,7 +24,7 @@ export default function HeroBanner({
   return (
     <section
       id={id}
-      className={`relative isolate flex w-full items-center overflow-hidden pt-[7.563rem] pb-12 text-white xl:pt-28 xl:pb-12 ${
+      className={`relative isolate flex w-full items-center overflow-hidden pt-[7.563rem] pb-12 text-white xl:pt-32 xl:pb-14 ${
         fullHeight ? 'min-h-screen' : aspectRatioClass
       } ${borderBottomWhite ? 'border-b border-maxx-muted-border' : ''} ${
         alignFull ? 'mx-[calc(50%-50vw)] w-screen max-w-[100vw]' : ''

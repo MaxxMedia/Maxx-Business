@@ -3,8 +3,8 @@ import ProjectGridBlock from '@/components/blocks/ProjectGridBlock';
 const RELATED_INTEGRATED_LIVE_PROJECTS = [
   {
     slug: 'diemex-industrial-media-hub',
-    title: 'DIEMEX & ToolingTrends – Industrial Media Hub',
-    image: '/images/casestudy/Indusrtial Media/Casestudy1.jpg',
+    title: 'Tooling Trends',
+    image: '/images/our-events/Tooling-Trends-banner.png',
     alt: 'DIEMEX and ToolingTrends Industrial Media Hub',
   },
   {
